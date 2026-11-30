@@ -1,0 +1,28 @@
+Reporte: blast_local.out
+Pattern: "Mus musculus"
+Hits que coinciden: 21 de 125
+
+Consulta                     Accession       Score    E-value  Descripcion
+NM_004004.6_Frame_+2         Q00977.1          451     2e-154  RecName: Full=Gap junction beta-2 protein; AltName: Full=Connexin-26; Short=Cx26 [Mus musculus]
+NM_004004.6_Frame_+2         P70689.1          385     2e-128  RecName: Full=Gap junction beta-6 protein; AltName: Full=Connexin-30; Short=Cx30 [Mus musculus]
+NM_004004.6_Frame_+2         P28230.3          320     1e-102  RecName: Full=Gap junction beta-1 protein; AltName: Full=Connexin-32; Short=Cx32 [Mus musculus]
+NM_004004.6_Frame_+2         Q02738.1          257      5e-79  RecName: Full=Gap junction beta-4 protein; AltName: Full=Connexin-30.3; Short=Cx30.3 [Mus musculus]
+NM_004004.6_Frame_+2         P28231.1          256      2e-78  RecName: Full=Gap junction beta-3 protein; AltName: Full=Connexin-31; Short=Cx31 [Mus musculus]
+NM_004004.6_Frame_+2         Q02739.1          246      1e-74  RecName: Full=Gap junction beta-5 protein; AltName: Full=Connexin-31.1; Short=Cx31.1 [Mus musculus]
+NM_004004.6_Frame_+2         P28236.2          233      6e-68  RecName: Full=Gap junction alpha-8 protein; AltName: Full=Connexin-50; Short=Cx50; AltName: Full=Lens fiber protein MP70 [Mus musculus]
+NM_004004.6_Frame_+2         Q64448.4          226      3e-65  RecName: Full=Gap junction alpha-3 protein; AltName: Full=Connexin-46; Short=Cx46 [Mus musculus]
+NM_004004.6_Frame_+2         Q9WUS4.2          222      7e-63  RecName: Full=Gap junction alpha-10 protein; AltName: Full=Connexin-57; Short=Cx57 [Mus musculus]
+NM_004004.6_Frame_+2         P28235.2          209      3e-60  RecName: Full=Gap junction alpha-4 protein; AltName: Full=Connexin-37; Short=Cx37 [Mus musculus]
+NM_004004.6_Frame_+2         Q01231.2          208      2e-59  RecName: Full=Gap junction alpha-5 protein; AltName: Full=Connexin-40; Short=Cx40 [Mus musculus]
+NM_004004.6_Frame_+2         Q6S5G4.2          202      2e-58  RecName: Full=Gap junction alpha-6 protein; AltName: Full=Connexin-33; Short=Cx33 [Mus musculus]
+NM_004004.6_Frame_+2         P23242.2          201      1e-56  RecName: Full=Gap junction alpha-1 protein; AltName: Full=Connexin-43; Short=Cx43; AltName: Full=Gap junction 43 kDa heart protein [Mus musculus]
+NM_004004.6_Frame_+2         P28229.1          173      3e-46  RecName: Full=Gap junction gamma-1 protein; AltName: Full=Connexin-45; Short=Cx45; AltName: Full=Gap junction alpha-7 protein [Mus musculus]
+NM_004004.6_Frame_+2         O54851.2          165      3e-44  RecName: Full=Gap junction delta-2 protein; AltName: Full=Connexin-36; Short=Cx36; AltName: Full=Gap junction alpha-9 protein [Mus musculus]
+NM_004004.6_Frame_+2         Q91YD1.1          156      2e-41  RecName: Full=Gap junction delta-3 protein; AltName: Full=Connexin-30.2; Short=Cx30.2; AltName: Full=Gap junction alpha-11 protein; AltName: Full=Gap junction chi-1 protein [Mus musculus]
+NM_004004.6_Frame_+2         Q921C1.2          130      1e-32  RecName: Full=Gap junction gamma-3 protein; AltName: Full=Connexin-29; Short=Cx29; AltName: Full=Gap junction epsilon-1 protein [Mus musculus]
+NM_004004.6_Frame_+2         Q8BSD4.1          119      8e-28  RecName: Full=Gap junction delta-4 protein; AltName: Full=Connexin-39; Short=Cx39 [Mus musculus]
+NM_004004.6_Frame_+2         Q8BQU6.2          115      5e-26  RecName: Full=Gap junction gamma-2 protein; AltName: Full=Connexin-47; Short=Cx47; AltName: Full=Gap junction alpha-12 protein [Mus musculus]
+NM_004004.6_Frame_+2         Q9CX92.1         51.2      5e-06  RecName: Full=Gap junction epsilon-1 protein; AltName: Full=Connexin-23; Short=Cx23 [Mus musculus]
+NM_004004.6_Frame_-1         Q9D024.2         34.3        4.7  RecName: Full=PAT complex subunit CCDC47; AltName: Full=Adipocyte-specific protein 4; AltName: Full=Calumin; AltName: Full=Coiled-coil domain-containing protein 47; Flags: Precursor [Mus musculus]
+
+Accessions unicos (21): Q00977.1 P70689.1 P28230.3 Q02738.1 P28231.1 Q02739.1 P28236.2 Q64448.4 Q9WUS4.2 P28235.2 Q01231.2 Q6S5G4.2 P23242.2 P28229.1 O54851.2 Q91YD1.1 Q921C1.2 Q8BSD4.1 Q8BQU6.2 Q9CX92.1 Q9D024.2

@@ -1,0 +1,16 @@
+Reporte: blast_remoto.out
+Pattern: "Mus Musculus"
+Hits que coinciden: 9 de 65
+
+Consulta                     Accession       Score    E-value  Descripcion
+NM_004004.6_Frame_+2_ORF     Q00977            450     2e-162  CXB2_MOUSE Gap junction beta-2 protein OS=Mus musculus OX=10090 GN=Gjb2 PE=1 SV=1
+NM_004004.6_Frame_+2_ORF     P70689            386     2e-136  CXB6_MOUSE Gap junction beta-6 protein OS=Mus musculus OX=10090 GN=Gjb6 PE=1 SV=1
+NM_004004.6_Frame_+2_ORF     P28230            326     2e-112  CXB1_MOUSE Gap junction beta-1 protein OS=Mus musculus OX=10090 GN=Gjb1 PE=1 SV=3
+NM_004004.6_Frame_+2_ORF     Q02738            259      3e-86  CXB4_MOUSE Gap junction beta-4 protein OS=Mus musculus OX=10090 GN=Gjb4 PE=1 SV=1
+NM_004004.6_Frame_+2_ORF     P28231            258      8e-86  CXB3_MOUSE Gap junction beta-3 protein OS=Mus musculus OX=10090 GN=Gjb3 PE=1 SV=1
+NM_004004.6_Frame_+2_ORF     Q02739            248      7e-82  CXB5_MOUSE Gap junction beta-5 protein OS=Mus musculus OX=10090 GN=Gjb5 PE=2 SV=1
+NM_004004.6_Frame_+2_ORF     P28236            233      5e-74  CXA8_MOUSE Gap junction alpha-8 protein OS=Mus musculus OX=10090 GN=Gja8 PE=1 SV=2
+NM_004004.6_Frame_+2_ORF     Q64448            232      8e-74  CXA3_MOUSE Gap junction alpha-3 protein OS=Mus musculus OX=10090 GN=Gja3 PE=2 SV=4
+NM_004004.6_Frame_+2_ORF     P28235            220      4e-70  CXA4_MOUSE Gap junction alpha-4 protein OS=Mus musculus OX=10090 GN=Gja4 PE=1 SV=2
+
+Accessions unicos (9): Q00977 P70689 P28230 Q02738 P28231 Q02739 P28236 Q64448 P28235

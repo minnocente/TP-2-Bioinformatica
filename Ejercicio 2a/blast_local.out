@@ -1,0 +1,3319 @@
+######################################################################
+# Consulta 1: NM_004004.6_Frame_+1
+######################################################################
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: swissprot
+           482,697 sequences; 183,502,227 total letters
+
+
+
+Query= NM_004004.6_Frame_+1
+
+Length=763
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+Q9Y6V0.5 RecName: Full=Protein piccolo; AltName: Full=Aczonin [Ho...  34.7    4.4  
+
+
+>Q9Y6V0.5 RecName: Full=Protein piccolo; AltName: Full=Aczonin 
+[Homo sapiens]
+Length=5142
+
+ Score = 34.7 bits (78),  Expect = 4.4, Method: Composition-based stats.
+ Identities = 20/66 (30%), Positives = 29/66 (44%), Gaps = 6/66 (9%)
+
+Query  4    PQRPRAPLPDSEPLGGARPRTRLGAQEPQRRDPNAETPAPAPPRFLPTQSKPPRVEDGLG  63
+            PQ+P    P  +  G  +P +    Q+P    P+A+ P+PA P     QS  P  + G G
+Sbjct  511  PQQPGPAKPSPQQPGSTKPPS----QQPGSAKPSAQQPSPAKPS--AQQSTKPVSQTGSG  564
+
+Query  64   HAADDP  69
+                 P
+Sbjct  565  KPLQPP  570
+
+
+ Score = 34.7 bits (78),  Expect = 4.5, Method: Composition-based stats.
+ Identities = 23/84 (27%), Positives = 36/84 (43%), Gaps = 6/84 (7%)
+
+Query  4    PQRPRAPLPDSEPLGGARPRTRLGAQEPQRRDPNAETPAPAPPR-FLPTQSKPPRVEDGL  62
+            PQ+P    P  +  G A+P +    Q+P    P  + P PA P    P  +KPP  + G 
+Sbjct  481  PQQPGPAKPPPQQPGSAKPPS----QQPGSTKPPPQQPGPAKPSPQQPGSTKPPSQQPGS  536
+
+Query  63   GH-AADDPGGCEQTLHQHWKDLAH  85
+               +A  P   + +  Q  K ++ 
+Sbjct  537  AKPSAQQPSPAKPSAQQSTKPVSQ  560
+
+
+ Score = 34.3 bits (77),  Expect = 6.1, Method: Composition-based stats.
+ Identities = 27/93 (29%), Positives = 38/93 (41%), Gaps = 22/93 (24%)
+
+Query  5    QRPRAPLPDSEPLGGARP-RTRLGAQEPQRRDPN--------------AETPAPAPPRFL  49
+            Q P    P ++PLG A+P   + G+++P    P               A+ P PA P   
+Sbjct  354  QPPGTTKPPAQPLGPAKPPAQQTGSEKPSSEQPGPKALAQPPGVGKTPAQQPGPAKP---  410
+
+Query  50   PTQS----KPPRVEDGLGHAADDPGGCEQTLHQ  78
+            PTQ     KP   + GL   A  PG  +  + Q
+Sbjct  411  PTQQVGTPKPLAQQPGLQSPAKAPGPTKTPVQQ  443
+
+
+
+Lambda      K        H        a         alpha
+   0.349    0.154    0.558    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 78579335076
+
+
+  Database: swissprot
+    Posted date:  Oct 16, 2026  9:43 PM
+  Number of letters in database: 183,502,227
+  Number of sequences in database:  482,697
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40
+
+######################################################################
+# Consulta 2: NM_004004.6_Frame_+2
+######################################################################
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: swissprot
+           482,697 sequences; 183,502,227 total letters
+
+
+
+Query= NM_004004.6_Frame_+2
+
+Length=763
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+P29033.3 RecName: Full=Gap junction beta-2 protein; AltName: Full...  473     6e-163
+Q8MIT9.1 RecName: Full=Gap junction beta-2 protein; AltName: Full...  469     8e-162
+Q8MIT8.1 RecName: Full=Gap junction beta-2 protein; AltName: Full...  467     1e-160
+P46691.1 RecName: Full=Gap junction beta-2 protein; AltName: Full...  457     5e-157
+A2VE67.1 RecName: Full=Gap junction beta-2 protein; AltName: Full...  456     2e-156
+P21994.1 RecName: Full=Gap junction beta-2 protein; AltName: Full...  454     1e-155
+Q00977.1 RecName: Full=Gap junction beta-2 protein; AltName: Full...  451     2e-154
+O93533.1 RecName: Full=Gap junction beta-6 protein; AltName: Full...  404     1e-135
+P70689.1 RecName: Full=Gap junction beta-6 protein; AltName: Full...  385     2e-128
+Q5E9Z5.1 RecName: Full=Gap junction beta-6 protein [Bos taurus]       381     1e-126
+O95452.2 RecName: Full=Gap junction beta-6 protein; AltName: Full...  380     2e-126
+P08983.2 RecName: Full=Gap junction beta-1 protein; AltName: Full...  325     5e-105
+Q6WGK6.1 RecName: Full=Gap junction beta-1 protein; AltName: Full...  322     1e-103
+O18968.1 RecName: Full=Gap junction beta-1 protein; AltName: Full...  320     5e-103
+P08033.1 RecName: Full=Gap junction beta-1 protein; AltName: Full...  320     1e-102
+P08034.1 RecName: Full=Gap junction beta-1 protein; AltName: Full...  317     2e-101
+Q60HF7.1 RecName: Full=Gap junction beta-1 protein; AltName: Full...  315     7e-101
+P36380.1 RecName: Full=Gap junction beta-4 protein; AltName: Full...  263     3e-81 
+Q02738.1 RecName: Full=Gap junction beta-4 protein; AltName: Full...  257     5e-79 
+P28231.1 RecName: Full=Gap junction beta-3 protein; AltName: Full...  256     2e-78 
+P25305.1 RecName: Full=Gap junction beta-3 protein; AltName: Full...  256     2e-78 
+Q9NTQ9.1 RecName: Full=Gap junction beta-4 protein; AltName: Full...  254     7e-78 
+O75712.1 RecName: Full=Gap junction beta-3 protein; AltName: Full...  251     1e-76 
+Q58D78.2 RecName: Full=Gap junction beta-3 protein; AltName: Full...  249     9e-76 
+Q02739.1 RecName: Full=Gap junction beta-5 protein; AltName: Full...  246     1e-74 
+O95377.2 RecName: Full=Gap junction beta-5 protein; AltName: Full...  242     3e-73 
+P48165.3 RecName: Full=Gap junction alpha-8 protein; AltName: Ful...  246     2e-72 
+Q6PEY0.1 RecName: Full=Gap junction beta-7 protein; AltName: Full...  230     2e-69 
+P28232.1 RecName: Full=Gap junction beta-5 protein; AltName: Full...  230     1e-68 
+P28236.2 RecName: Full=Gap junction alpha-8 protein; AltName: Ful...  233     6e-68 
+Q8K4Q9.1 RecName: Full=Gap junction alpha-8 protein; AltName: Ful...  232     2e-67 
+Q9TU17.3 RecName: Full=Gap junction alpha-3 protein; AltName: Ful...  230     8e-67 
+P41987.3 RecName: Full=Gap junction alpha-3 protein; AltName: Ful...  227     7e-66 
+P36381.2 RecName: Full=Gap junction alpha-8 protein; AltName: Ful...  226     1e-65 
+P29414.2 RecName: Full=Gap junction alpha-3 protein; AltName: Ful...  226     2e-65 
+Q64448.4 RecName: Full=Gap junction alpha-3 protein; AltName: Ful...  226     3e-65 
+P55917.2 RecName: Full=Gap junction alpha-8 protein; AltName: Ful...  226     6e-65 
+P51914.2 RecName: Full=Gap junction alpha-4 protein; AltName: Ful...  223     7e-65 
+Q0V990.1 RecName: Full=Gap junction alpha-4 protein; AltName: Ful...  221     2e-64 
+Q9Y6H8.4 RecName: Full=Gap junction alpha-3 protein; AltName: Ful...  224     2e-64 
+Q9WUS4.2 RecName: Full=Gap junction alpha-10 protein; AltName: Fu...  222     7e-63 
+P51915.2 RecName: Full=Gap junction Cx32.2 protein; AltName: Full...  211     1e-61 
+P57773.2 RecName: Full=Gap junction alpha-9 protein; AltName: Ful...  218     3e-61 
+Q969M2.1 RecName: Full=Gap junction alpha-10 protein; AltName: Fu...  218     6e-61 
+P16863.2 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  212     1e-60 
+P35212.3 RecName: Full=Gap junction alpha-4 protein; AltName: Ful...  210     1e-60 
+A4IFL1.1 RecName: Full=Gap junction alpha-4 protein; AltName: Ful...  210     2e-60 
+P28235.2 RecName: Full=Gap junction alpha-4 protein; AltName: Ful...  209     3e-60 
+P14154.3 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  211     4e-60 
+Q03190.2 RecName: Full=Gap junction alpha-4 protein; AltName: Ful...  209     5e-60 
+Q0VCR2.1 RecName: Full=Gap junction alpha-5 protein; AltName: Ful...  209     9e-60 
+P28234.2 RecName: Full=Gap junction alpha-5 protein; AltName: Ful...  209     1e-59 
+Q01231.2 RecName: Full=Gap junction alpha-5 protein; AltName: Ful...  208     2e-59 
+P33725.4 RecName: Full=Gap junction alpha-5 protein; AltName: Ful...  206     6e-59 
+Q7T047.4 RecName: Full=Gap junction Cx32.2 protein; AltName: Full...  203     1e-58 
+Q6S5G4.2 RecName: Full=Gap junction alpha-6 protein; AltName: Ful...  202     2e-58 
+P29415.3 RecName: Full=Gap junction alpha-3 protein; AltName: Ful...  209     5e-58 
+O57474.3 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  204     7e-58 
+P18860.2 RecName: Full=Gap junction alpha-5 protein; AltName: Ful...  204     8e-58 
+P16864.1 RecName: Full=Gap junction alpha-2 protein; AltName: Ful...  201     2e-57 
+Q6TYA8.1 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  202     5e-57 
+Q4R4S7.1 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  202     6e-57 
+Q6TYA9.1 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  202     7e-57 
+Q6TYA7.1 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  201     9e-57 
+A6XKM2.1 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  201     9e-57 
+P17302.2 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  201     9e-57 
+P18246.2 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  201     1e-56 
+P23242.2 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  201     1e-56 
+P08050.2 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  201     1e-56 
+Q29101.2 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  201     2e-56 
+Q6S9C0.3 RecName: Full=Gap junction alpha-1 protein; AltName: Ful...  200     2e-56 
+P28233.1 RecName: Full=Gap junction alpha-6 protein; AltName: Ful...  196     1e-55 
+P51916.3 RecName: Full=Gap junction Cx32.7 protein; AltName: Full...  191     6e-54 
+P36382.3 RecName: Full=Gap junction alpha-5 protein; AltName: Ful...  190     6e-53 
+Q7ZXS7.1 RecName: Full=Gap junction gamma-1 protein; AltName: Ful...  184     2e-50 
+Q6NZH5.1 RecName: Full=Gap junction gamma-1 protein; AltName: Ful...  184     2e-50 
+P69998.1 RecName: Full=Gap junction delta-2 protein; AltName: Ful...  180     8e-50 
+Q92052.1 RecName: Full=Gap junction gamma-1 protein; AltName: Ful...  177     6e-48 
+A4GG66.1 RecName: Full=Gap junction gamma-1 protein; AltName: Ful...  173     3e-46 
+A4GVD1.1 RecName: Full=Gap junction gamma-1 protein; AltName: Ful...  172     3e-46 
+Q2HJ66.1 RecName: Full=Gap junction gamma-1 protein; AltName: Ful...  172     5e-46 
+P36383.2 RecName: Full=Gap junction gamma-1 protein; AltName: Ful...  172     6e-46 
+P28228.1 RecName: Full=Gap junction gamma-1 protein; AltName: Ful...  171     1e-45 
+P18861.1 RecName: Full=Gap junction gamma-1 protein; AltName: Ful...  168     1e-44 
+O70610.1 RecName: Full=Gap junction delta-2 protein; AltName: Ful...  165     3e-44 
+O54851.2 RecName: Full=Gap junction delta-2 protein; AltName: Ful...  165     3e-44 
+Q91YD1.1 RecName: Full=Gap junction delta-3 protein; AltName: Ful...  156     2e-41 
+Q29559.1 RecName: Full=Gap junction alpha-4 protein; AltName: Ful...  145     1e-39 
+Q8N144.1 RecName: Full=Gap junction delta-3 protein; AltName: Ful...  150     3e-39 
+Q8NFK1.1 RecName: Full=Gap junction gamma-3 protein; AltName: Ful...  135     2e-34 
+Q96KN9.1 RecName: Full=Gap junction delta-4 protein; AltName: Ful...  137     4e-34 
+Q9N0B3.2 RecName: Full=Gap junction delta-4 protein; AltName: Ful...  135     2e-33 
+Q921C1.2 RecName: Full=Gap junction gamma-3 protein; AltName: Ful...  130     1e-32 
+Q8BSD4.1 RecName: Full=Gap junction delta-4 protein; AltName: Ful...  119     8e-28 
+Q5T442.1 RecName: Full=Gap junction gamma-2 protein; AltName: Ful...  115     4e-26 
+Q8BQU6.2 RecName: Full=Gap junction gamma-2 protein; AltName: Ful...  115     5e-26 
+Q80XF7.2 RecName: Full=Gap junction gamma-2 protein; AltName: Ful...  115     6e-26 
+Q29RK8.1 RecName: Full=Gap junction gamma-2 protein; AltName: Ful...  114     1e-25 
+Q866T7.1 RecName: Full=Gap junction delta-2 protein; AltName: Ful...  111     1e-25 
+Q9UKL4.1 RecName: Full=Gap junction delta-2 protein; AltName: Ful...  111     1e-25 
+A3KN25.1 RecName: Full=Gap junction gamma-3 protein; AltName: Ful...  97.1    5e-21 
+Q9CX92.1 RecName: Full=Gap junction epsilon-1 protein; AltName: F...  51.2    5e-06 
+A6NN92.1 PUTATIVE PSEUDOGENE: RecName: Full=Putative gap junction...  48.9    4e-05 
+U3JA75.1 RecName: Full=Gap junction epsilon-1 protein; AltName: F...  47.8    8e-05 
+C4ZEK2.1 RecName: Full=Carbamoyl phosphate synthase large chain; ...  34.7    3.7   
+P07657.4 RecName: Full=Cytochrome c oxidase subunit 1; AltName: F...  34.3    4.1   
+Q8K585.3 RecName: Full=High mobility group protein HMG-I/HMG-Y; S...  31.6    7.6   
+
+
+>P29033.3 RecName: Full=Gap junction beta-2 protein; AltName: 
+Full=Connexin-26; Short=Cx26 [Homo sapiens] Q7JGL3.1 RecName: 
+Full=Gap junction beta-2 protein; AltName: Full=Connexin-26; 
+Short=Cx26 [Hylobates lar] Q8MHW5.1 RecName: Full=Gap junction 
+beta-2 protein; AltName: Full=Connexin-26; Short=Cx26 
+[Gorilla gorilla gorilla]
+Length=226
+
+ Score = 473 bits (1216),  Expect = 6e-163, Method: Compositional matrix adjust.
+ Identities = 226/226 (100%), Positives = 226/226 (100%), Gaps = 0/226 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC
+Sbjct  1    MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE
+Sbjct  61   KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC
+Sbjct  121  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV  285
+            FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV
+Sbjct  181  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV  226
+
+
+>Q8MIT9.1 RecName: Full=Gap junction beta-2 protein; AltName: 
+Full=Connexin-26; Short=Cx26 [Pongo pygmaeus]
+Length=226
+
+ Score = 469 bits (1208),  Expect = 8e-162, Method: Compositional matrix adjust.
+ Identities = 224/226 (99%), Positives = 225/226 (99%), Gaps = 0/226 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDWG LQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC
+Sbjct  1    MDWGALQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE
+Sbjct  61   KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC
+Sbjct  121  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV  285
+            FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSG+SKKPV
+Sbjct  181  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGRSKKPV  226
+
+
+>Q8MIT8.1 RecName: Full=Gap junction beta-2 protein; AltName: 
+Full=Connexin-26; Short=Cx26 [Macaca mulatta]
+Length=226
+
+ Score = 467 bits (1201),  Expect = 1e-160, Method: Compositional matrix adjust.
+ Identities = 222/226 (98%), Positives = 225/226 (99%), Gaps = 0/226 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDWG LQTILGGVNK+STSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC
+Sbjct  1    MDWGALQTILGGVNKYSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIK+EFKDIEE
+Sbjct  61   KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKNEFKDIEE  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            IKTQKVRIEGSLWWTYTSSIFFRV+FEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC
+Sbjct  121  IKTQKVRIEGSLWWTYTSSIFFRVVFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV  285
+            FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV
+Sbjct  181  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV  226
+
+
+>P46691.1 RecName: Full=Gap junction beta-2 protein; AltName: 
+Full=Connexin-26; Short=Cx26 [Ovis aries]
+Length=226
+
+ Score = 457 bits (1176),  Expect = 5e-157, Method: Compositional matrix adjust.
+ Identities = 217/226 (96%), Positives = 221/226 (98%), Gaps = 0/226 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDW  LQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC
+Sbjct  1    MDWSALQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY RHEKKRKFI+GEIK+EFKDIEE
+Sbjct  61   KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYYRHEKKRKFIRGEIKTEFKDIEE  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            IK QKVRIEGSLWWTYT SIFFRVIFEAAFMYVFYVMYDGF+MQRLVKCNAWPCPNTVDC
+Sbjct  121  IKNQKVRIEGSLWWTYTGSIFFRVIFEAAFMYVFYVMYDGFAMQRLVKCNAWPCPNTVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV  285
+            FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR+CSGKSKKPV
+Sbjct  181  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRFCSGKSKKPV  226
+
+
+>A2VE67.1 RecName: Full=Gap junction beta-2 protein; AltName: 
+Full=Connexin-26; Short=Cx26 [Bos taurus]
+Length=226
+
+ Score = 456 bits (1173),  Expect = 2e-156, Method: Compositional matrix adjust.
+ Identities = 217/226 (96%), Positives = 221/226 (98%), Gaps = 0/226 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDWG L TILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC
+Sbjct  1    MDWGGLHTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY RHEKKRKFI+GEIK+EFKDIEE
+Sbjct  61   KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYYRHEKKRKFIRGEIKTEFKDIEE  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            IK QKVRIEGSLWWTYT SIFFRVIFEAAFMYVFYVMYDGF+MQRLVKCNAWPCPNTVDC
+Sbjct  121  IKKQKVRIEGSLWWTYTGSIFFRVIFEAAFMYVFYVMYDGFAMQRLVKCNAWPCPNTVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV  285
+            FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR+CSGKSKKPV
+Sbjct  181  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRFCSGKSKKPV  226
+
+
+>P21994.1 RecName: Full=Gap junction beta-2 protein; AltName: 
+Full=Connexin-26; Short=Cx26 [Rattus norvegicus]
+Length=226
+
+ Score = 454 bits (1167),  Expect = 1e-155, Method: Compositional matrix adjust.
+ Identities = 212/226 (94%), Positives = 222/226 (98%), Gaps = 0/226 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDWGTLQ+ILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC
+Sbjct  1    MDWGTLQSILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVCYDHYFPISHIRLWALQLI VSTPALLVAMHVAYRRHEKKRKF+KGEIK+EFKDIEE
+Sbjct  61   KNVCYDHYFPISHIRLWALQLIMVSTPALLVAMHVAYRRHEKKRKFMKGEIKNEFKDIEE  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            IKTQKVRIEGSLWWTYT+SIFFRVIFEA FMYVFY+MY+GF MQRLVKCNAWPCPNTVDC
+Sbjct  121  IKTQKVRIEGSLWWTYTTSIFFRVIFEAVFMYVFYIMYNGFFMQRLVKCNAWPCPNTVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV  285
+            F+SRPTEKTVFTVFMI+VSGICILLN+TELCYL IRYCSGKSK+PV
+Sbjct  181  FISRPTEKTVFTVFMISVSGICILLNITELCYLFIRYCSGKSKRPV  226
+
+
+>Q00977.1 RecName: Full=Gap junction beta-2 protein; AltName: 
+Full=Connexin-26; Short=Cx26 [Mus musculus]
+Length=226
+
+ Score = 451 bits (1160),  Expect = 2e-154, Method: Compositional matrix adjust.
+ Identities = 210/226 (93%), Positives = 222/226 (98%), Gaps = 0/226 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDWGTLQ+ILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC
+Sbjct  1    MDWGTLQSILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVCYDH+FPISHIRLWALQLI VSTPALLVAMHVAYRRHEKKRKF+KGEIK+EFKDIEE
+Sbjct  61   KNVCYDHHFPISHIRLWALQLIMVSTPALLVAMHVAYRRHEKKRKFMKGEIKNEFKDIEE  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            IKTQKVRIEGSLWWTYT+SIFFRVIFEA FMYVFY+MY+GF MQRLVKCNAWPCPNTVDC
+Sbjct  121  IKTQKVRIEGSLWWTYTTSIFFRVIFEAVFMYVFYIMYNGFFMQRLVKCNAWPCPNTVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV  285
+            F+SRPTEKTVFTVFMI+VSGICILLN+TELCYL +RYCSGKSK+PV
+Sbjct  181  FISRPTEKTVFTVFMISVSGICILLNITELCYLFVRYCSGKSKRPV  226
+
+
+>O93533.1 RecName: Full=Gap junction beta-6 protein; AltName: 
+Full=Connexin-31; Short=Cx31 [Gallus gallus]
+Length=263
+
+ Score = 404 bits (1038),  Expect = 1e-135, Method: Compositional matrix adjust.
+ Identities = 187/225 (83%), Positives = 205/225 (91%), Gaps = 0/225 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDWG LQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAA+ VWGDEQ DF+CNTLQPGC
+Sbjct  1    MDWGALQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAERVWGDEQDDFICNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVCYDH+FPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKR+F KG+ K E+KDIEE
+Sbjct  61   KNVCYDHFFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRQFRKGDQKCEYKDIEE  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            I+TQ+ RIEG+LWWTYT SIFFR++FEA FMY FY MYDGF M RL+KC+AWPCPNTVDC
+Sbjct  121  IRTQRFRIEGTLWWTYTCSIFFRLVFEAVFMYAFYFMYDGFRMPRLMKCSAWPCPNTVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKP  284
+            FVSRPTEKTVFT+FMIAVS ICILLNV ELCYLL ++   +S+K 
+Sbjct  181  FVSRPTEKTVFTIFMIAVSSICILLNVAELCYLLTKFFLRRSRKA  225
+
+
+>P70689.1 RecName: Full=Gap junction beta-6 protein; AltName: 
+Full=Connexin-30; Short=Cx30 [Mus musculus]
+Length=261
+
+ Score = 385 bits (990),  Expect = 2e-128, Method: Compositional matrix adjust.
+ Identities = 175/224 (78%), Positives = 203/224 (91%), Gaps = 0/224 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDWGTL T++GGVNKHSTSIGK+W+TV+FIFR+MILVVAA+EVWGDEQ DFVCNTLQPGC
+Sbjct  1    MDWGTLHTVIGGVNKHSTSIGKVWITVIFIFRVMILVVAAQEVWGDEQEDFVCNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVCYDH+FP+SHIRLWALQLIFVSTPALLVAMHVAY RHE  RKFI+GE ++EFKD+E+
+Sbjct  61   KNVCYDHFFPVSHIRLWALQLIFVSTPALLVAMHVAYYRHETARKFIRGEKRNEFKDLED  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            IK QKVRIEGSLWWTYTSSIFFR+IFEAAFMYVFY +Y+G+ +  ++KC   PCPN VDC
+Sbjct  121  IKRQKVRIEGSLWWTYTSSIFFRIIFEAAFMYVFYFLYNGYHLPWVLKCGIDPCPNLVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKK  283
+            F+SRPTEKTVFTVFMI+ S IC+LLNV ELCYLL++ C  +SK+
+Sbjct  181  FISRPTEKTVFTVFMISASVICMLLNVAELCYLLLKLCFRRSKR  224
+
+
+>Q5E9Z5.1 RecName: Full=Gap junction beta-6 protein [Bos taurus]
+Length=261
+
+ Score = 381 bits (978),  Expect = 1e-126, Method: Compositional matrix adjust.
+ Identities = 171/224 (76%), Positives = 201/224 (90%), Gaps = 0/224 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDWGTL T +GGVNKHSTSIGK+W+TVLF+FR+MILVVAA+EVWGDEQ DFVCNTLQPGC
+Sbjct  1    MDWGTLHTFVGGVNKHSTSIGKVWVTVLFVFRVMILVVAAQEVWGDEQEDFVCNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            +NVCYDH+FP+SHIRLWALQLIFVSTPALLVAMHVAY RHE  R+F +GE +SEFKD+E+
+Sbjct  61   RNVCYDHFFPVSHIRLWALQLIFVSTPALLVAMHVAYYRHEAARRFRRGETRSEFKDLED  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            IK QKVRIEGSLWWTYTSSIFFR++FEAAFMYVFY +Y+G+ +  ++KC   PCPN VDC
+Sbjct  121  IKRQKVRIEGSLWWTYTSSIFFRIVFEAAFMYVFYFLYNGYHLPWVLKCGIQPCPNLVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKK  283
+            F+SRPTEKTVFT+FMI+ S IC+LLNV ELCYLL++ C  +SK+
+Sbjct  181  FISRPTEKTVFTIFMISASVICMLLNVAELCYLLLKVCFRRSKR  224
+
+
+>O95452.2 RecName: Full=Gap junction beta-6 protein; AltName: 
+Full=Connexin-30; Short=Cx30 [Homo sapiens]
+Length=261
+
+ Score = 380 bits (976),  Expect = 2e-126, Method: Compositional matrix adjust.
+ Identities = 173/224 (77%), Positives = 201/224 (90%), Gaps = 0/224 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDWGTL T +GGVNKHSTSIGK+W+TV+FIFR+MILVVAA+EVWGDEQ DFVCNTLQPGC
+Sbjct  1    MDWGTLHTFIGGVNKHSTSIGKVWITVIFIFRVMILVVAAQEVWGDEQEDFVCNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVCYDH+FP+SHIRLWALQLIFVSTPALLVAMHVAY RHE  RKF +GE +++FKDIE+
+Sbjct  61   KNVCYDHFFPVSHIRLWALQLIFVSTPALLVAMHVAYYRHETTRKFRRGEKRNDFKDIED  120
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            IK QKVRIEGSLWWTYTSSIFFR+IFEAAFMYVFY +Y+G+ +  ++KC   PCPN VDC
+Sbjct  121  IKKQKVRIEGSLWWTYTSSIFFRIIFEAAFMYVFYFLYNGYHLPWVLKCGIDPCPNLVDC  180
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKK  283
+            F+SRPTEKTVFT+FMI+ S IC+LLNV ELCYLL++ C  +SK+
+Sbjct  181  FISRPTEKTVFTIFMISASVICMLLNVAELCYLLLKVCFRRSKR  224
+
+
+>P08983.2 RecName: Full=Gap junction beta-1 protein; AltName: 
+Full=Connexin-30; Short=Cx30 [Xenopus laevis]
+Length=264
+
+ Score = 325 bits (833),  Expect = 5e-105, Method: Compositional matrix adjust.
+ Identities = 143/225 (64%), Positives = 190/225 (84%), Gaps = 3/225 (1%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+W  L  IL GVN+HSTSIG+IWL+V+FIFRIM+LV AA+ VWGDE++ F CNT QPGC
+Sbjct  1    MNWAGLYAILSGVNRHSTSIGRIWLSVVFIFRIMVLVAAAESVWGDEKSAFTCNTQQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKF-IKGEIKSEFKDIE  178
+             +VCYDH+FPISHIRLWALQLI VSTPALLVAMHVA+ +H++K++  +   +K +  ++ 
+Sbjct  61   NSVCYDHFFPISHIRLWALQLIIVSTPALLVAMHVAHLQHQEKKELRLSRHVKDQ--ELA  118
+
+Query  179  EIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVD  238
+            E+K  KV+I G+LWWTY SS+FFR+IFEAAFMY+FY++Y G+SM RL+KC+A+PCPNTVD
+Sbjct  119  EVKKHKVKISGTLWWTYISSVFFRIIFEAAFMYIFYLIYPGYSMIRLLKCDAYPCPNTVD  178
+
+Query  239  CFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKK  283
+            CFVSRPTEKT+FTVFM+  SG+CI+LNV E+ +L+ + C+ ++++
+Sbjct  179  CFVSRPTEKTIFTVFMLVASGVCIVLNVAEVFFLIAQACTRRARR  223
+
+
+>Q6WGK6.1 RecName: Full=Gap junction beta-1 protein; AltName: 
+Full=Connexin-32; Short=Cx32 [Equus caballus]
+Length=283
+
+ Score = 322 bits (826),  Expect = 1e-103, Method: Compositional matrix adjust.
+ Identities = 144/215 (67%), Positives = 185/215 (86%), Gaps = 1/215 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+W  L T+L GVN+HST+IG++WL+V+FIFRIM+LVVAA+ VWGDE++ F+CNTLQPGC
+Sbjct  1    MNWTGLYTLLSGVNRHSTAIGRVWLSVIFIFRIMVLVVAAESVWGDEKSSFICNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+             +VCYDH+FPISH+RLW+LQLI VSTPALLVAMHVA+++H +K K ++ E   +   +EE
+Sbjct  61   NSVCYDHFFPISHVRLWSLQLILVSTPALLVAMHVAHQQHIEK-KMLRLEGHGDPIHLEE  119
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            +K  KV I G+LWWTY  S+ FR++FEAAFMYVFY++Y G++M RLVKC+A+PCPNTVDC
+Sbjct  120  VKRHKVHISGTLWWTYVISVVFRLLFEAAFMYVFYLLYPGYAMVRLVKCDAYPCPNTVDC  179
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLI  274
+            FVSRPTEKTVFTVFM+A SGICI+LNV E+ YL++
+Sbjct  180  FVSRPTEKTVFTVFMLAASGICIILNVAEVVYLIV  214
+
+
+>O18968.1 RecName: Full=Gap junction beta-1 protein; AltName: 
+Full=Connexin-32; Short=Cx32 [Bos taurus]
+Length=284
+
+ Score = 320 bits (821),  Expect = 5e-103, Method: Compositional matrix adjust.
+ Identities = 143/214 (67%), Positives = 184/214 (86%), Gaps = 1/214 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+W  L T+L GVN+HST+IG++WL+V+FIFRIM+LVVAA+ VWGDE++ F+CNTLQPGC
+Sbjct  1    MNWTGLYTLLSGVNRHSTAIGRVWLSVIFIFRIMVLVVAAESVWGDEKSSFICNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+             +VCYDH+FPISH+RLW+LQLI VSTPALLVAMHVA+++H +K K ++ E   +   +EE
+Sbjct  61   NSVCYDHFFPISHVRLWSLQLILVSTPALLVAMHVAHQQHIEK-KMLRLEGHGDPLHLEE  119
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            +K  KV I G+LWWTY  S+ FR++FEAAFMYVFY++Y G++M RLVKC+A+PCPNTVDC
+Sbjct  120  VKRHKVHISGTLWWTYVISVVFRLLFEAAFMYVFYLLYPGYAMVRLVKCDAYPCPNTVDC  179
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLL  273
+            FVSRPTEKT+FTVFM+A SGICI+LNV E+ YL+
+Sbjct  180  FVSRPTEKTIFTVFMLAASGICIILNVAEVVYLI  213
+
+
+>P08033.1 RecName: Full=Gap junction beta-1 protein; AltName: 
+Full=Connexin-32; Short=Cx32; AltName: Full=GAP junction 28 
+kDa liver protein [Rattus norvegicus] P28230.3 RecName: Full=Gap 
+junction beta-1 protein; AltName: Full=Connexin-32; Short=Cx32 
+[Mus musculus]
+Length=283
+
+ Score = 320 bits (819),  Expect = 1e-102, Method: Compositional matrix adjust.
+ Identities = 144/215 (67%), Positives = 183/215 (85%), Gaps = 1/215 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+W  L T+L GVN+HST+IG++WL+V+FIFRIM+LVVAA+ VWGDE++ F+CNTLQPGC
+Sbjct  1    MNWTGLYTLLSGVNRHSTAIGRVWLSVIFIFRIMVLVVAAESVWGDEKSSFICNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+             +VCYDH+FPISH+RLW+LQLI VSTPALLVAMHVA+++H +K K ++ E   +   +EE
+Sbjct  61   NSVCYDHFFPISHVRLWSLQLILVSTPALLVAMHVAHQQHIEK-KMLRLEGHGDPLHLEE  119
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            +K  KV I G+LWWTY  S+ FR++FEA FMYVFY++Y G++M RLVKC A+PCPNTVDC
+Sbjct  120  VKRHKVHISGTLWWTYVISVVFRLLFEAVFMYVFYLLYPGYAMVRLVKCEAFPCPNTVDC  179
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLI  274
+            FVSRPTEKTVFTVFM+A SGICI+LNV E+ YL+I
+Sbjct  180  FVSRPTEKTVFTVFMLAASGICIILNVAEVVYLII  214
+
+
+>P08034.1 RecName: Full=Gap junction beta-1 protein; AltName: 
+Full=Connexin-32; Short=Cx32; AltName: Full=GAP junction 28 
+kDa liver protein [Homo sapiens]
+Length=283
+
+ Score = 317 bits (811),  Expect = 2e-101, Method: Compositional matrix adjust.
+ Identities = 142/215 (66%), Positives = 182/215 (85%), Gaps = 1/215 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+W  L T+L GVN+HST+IG++WL+V+FIFRIM+LVVAA+ VWGDE++ F+CNTLQPGC
+Sbjct  1    MNWTGLYTLLSGVNRHSTAIGRVWLSVIFIFRIMVLVVAAESVWGDEKSSFICNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+             +VCYD +FPISH+RLW+LQLI VSTPALLVAMHVA+++H +K K ++ E   +   +EE
+Sbjct  61   NSVCYDQFFPISHVRLWSLQLILVSTPALLVAMHVAHQQHIEK-KMLRLEGHGDPLHLEE  119
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            +K  KV I G+LWWTY  S+ FR++FEA FMYVFY++Y G++M RLVKC+ +PCPNTVDC
+Sbjct  120  VKRHKVHISGTLWWTYVISVVFRLLFEAVFMYVFYLLYPGYAMVRLVKCDVYPCPNTVDC  179
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLI  274
+            FVSRPTEKTVFTVFM+A SGICI+LNV E+ YL+I
+Sbjct  180  FVSRPTEKTVFTVFMLAASGICIILNVAEVVYLII  214
+
+
+>Q60HF7.1 RecName: Full=Gap junction beta-1 protein; AltName: 
+Full=Connexin-32; Short=Cx32 [Macaca fascicularis]
+Length=283
+
+ Score = 315 bits (807),  Expect = 7e-101, Method: Compositional matrix adjust.
+ Identities = 141/215 (66%), Positives = 181/215 (84%), Gaps = 1/215 (0%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+W  L T+L GVN+HST+IG++WL+V+FIFRIM+LVVAA+ VWGDE++ F+CNTLQPGC
+Sbjct  1    MNWTGLYTLLSGVNRHSTAIGRVWLSVIFIFRIMVLVVAAESVWGDEKSSFICNTLQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+             +VCYD +FPISH+RLW+LQLI VSTPALLVAMHVA+++H +K K ++ E   +   +EE
+Sbjct  61   NSVCYDQFFPISHVRLWSLQLILVSTPALLVAMHVAHQQHIEK-KMLRLEGHGDPLHLEE  119
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            +K  KV I G+LWW Y  S+ FR++FEA FMYVFY++Y G++M RLVKC+ +PCPNTVDC
+Sbjct  120  VKRHKVHISGTLWWAYVISVVFRLLFEAVFMYVFYLLYPGYAMVRLVKCDVYPCPNTVDC  179
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLI  274
+            FVSRPTEKTVFTVFM+A SGICI+LNV E+ YL+I
+Sbjct  180  FVSRPTEKTVFTVFMLAASGICIILNVAEVVYLII  214
+
+
+>P36380.1 RecName: Full=Gap junction beta-4 protein; AltName: 
+Full=Connexin-30.3; Short=Cx30.3 [Rattus norvegicus]
+Length=265
+
+ Score = 263 bits (672),  Expect = 3e-81, Method: Compositional matrix adjust.
+ Identities = 115/218 (53%), Positives = 160/218 (73%), Gaps = 5/218 (2%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+WG LQ IL GVNK+ST++G+IWL+V+FIFR+++ VVAA+EVW DEQ DF+CNT QPGC
+Sbjct  1    MNWGFLQGILSGVNKYSTALGRIWLSVVFIFRVLVYVVAAEEVWDDEQKDFICNTKQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+             NVCYD +FP+SH+RLWALQLI V+ P+LLV MHVAYR   +++  +K        D   
+Sbjct  61   PNVCYDEFFPVSHVRLWALQLILVTCPSLLVVMHVAYREERERKHRLK-----HGPDAPA  115
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            + +   +  G LWWTY  S+ F+   ++ F+Y+F+ +Y  + M R+V C+  PCP+TVDC
+Sbjct  116  LYSNLSKKRGGLWWTYLLSLIFKAAVDSGFLYIFHCIYKDYDMPRVVACSVQPCPHTVDC  175
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYC  277
+            ++SRPTEK VFT FM+  + ICILLN++E+ YL+ + C
+Sbjct  176  YISRPTEKKVFTYFMVVTAAICILLNLSEVAYLVGKRC  213
+
+
+>Q02738.1 RecName: Full=Gap junction beta-4 protein; AltName: 
+Full=Connexin-30.3; Short=Cx30.3 [Mus musculus]
+Length=266
+
+ Score = 257 bits (657),  Expect = 5e-79, Method: Compositional matrix adjust.
+ Identities = 112/218 (51%), Positives = 160/218 (73%), Gaps = 5/218 (2%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+WG LQ IL GVNK+ST++G+IWL+V+FIFR+++ VVAA+EVW D+Q DF+CNT QPGC
+Sbjct  1    MNWGFLQGILSGVNKYSTALGRIWLSVVFIFRVLVYVVAAEEVWDDDQKDFICNTKQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+             NVCYD +FP+SH+RLWALQLI V+ P+LLV MHVAYR   +++  +K        +   
+Sbjct  61   PNVCYDEFFPVSHVRLWALQLILVTCPSLLVVMHVAYREERERKHRLK-----HGPNAPA  115
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            + +   +  G LWWTY  S+ F+   ++ F+Y+F+ +Y  + M R+V C+  PCP+TVDC
+Sbjct  116  LYSNLSKKRGGLWWTYLLSLIFKAAVDSGFLYIFHCIYKDYDMPRVVACSVTPCPHTVDC  175
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYC  277
+            +++RPTEK VFT FM+  + ICILLN++E+ YL+ + C
+Sbjct  176  YIARPTEKKVFTYFMVVTAAICILLNLSEVVYLVGKRC  213
+
+
+>P28231.1 RecName: Full=Gap junction beta-3 protein; AltName: 
+Full=Connexin-31; Short=Cx31 [Mus musculus]
+Length=270
+
+ Score = 256 bits (654),  Expect = 2e-78, Method: Compositional matrix adjust.
+ Identities = 120/226 (53%), Positives = 164/226 (73%), Gaps = 9/226 (4%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDW  LQ +L GVN++ST+ G+IWL+V+F+FR+++ VVAA+ VWGDEQ DF CNT QPGC
+Sbjct  1    MDWKKLQDLLSGVNQYSTAFGRIWLSVVFVFRVLVYVVAAERVWGDEQKDFDCNTRQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRH-EKKRKFIKGEIKSEFKDIE  178
+             NVCYD++FPIS+IRLWALQLIFV+ P++LV +HVAYR   E+K +   GE         
+Sbjct  61   TNVCYDNFFPISNIRLWALQLIFVTCPSMLVILHVAYREERERKHRQKHGE------QCA  114
+
+Query  179  EIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAW-PCPNTV  237
+            ++ +   +  G LWWTY  S+ F++I E  F+YV + ++ GF+M RLV+C +  PCPNTV
+Sbjct  115  KLYSHPGKKHGGLWWTYLFSLIFKLIIELVFLYVLHTLWHGFTMPRLVQCASIVPCPNTV  174
+
+Query  238  DCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLI-RYCSGKSK  282
+            DC+++RPTEK VFT FM+  S +CI+L + E+CYL+  R   G SK
+Sbjct  175  DCYIARPTEKKVFTYFMVGASAVCIILTICEICYLIFHRIMRGISK  220
+
+
+>P25305.1 RecName: Full=Gap junction beta-3 protein; AltName: 
+Full=Connexin-31; Short=Cx31 [Rattus norvegicus]
+Length=270
+
+ Score = 256 bits (653),  Expect = 2e-78, Method: Compositional matrix adjust.
+ Identities = 120/226 (53%), Positives = 164/226 (73%), Gaps = 9/226 (4%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDW  LQ +L GVN++ST+ G+IWL+V+F+FR+++ VVAA+ VWGDEQ DF CNT QPGC
+Sbjct  1    MDWKKLQDLLSGVNQYSTAFGRIWLSVVFVFRVLVYVVAAERVWGDEQKDFDCNTRQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRH-EKKRKFIKGEIKSEFKDIE  178
+             NVCYD++FPIS+IRLWALQLIFV+ P++LV +HVAYR   E+K +   GE         
+Sbjct  61   TNVCYDNFFPISNIRLWALQLIFVTCPSMLVILHVAYREERERKHRQKHGE------HCA  114
+
+Query  179  EIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKC-NAWPCPNTV  237
+            ++ +   +  G LWWTY  S+ F++I E  F+YV + ++ GF+M RLV+C +  PCPNTV
+Sbjct  115  KLYSHPGKKHGGLWWTYLFSLIFKLIIELVFLYVLHTLWHGFTMPRLVQCASVVPCPNTV  174
+
+Query  238  DCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLI-RYCSGKSK  282
+            DC+++RPTEK VFT FM+  S +CI+L + E+CYL+  R   G SK
+Sbjct  175  DCYIARPTEKKVFTYFMVGASAVCIILTICEICYLIFHRIMRGLSK  220
+
+
+>Q9NTQ9.1 RecName: Full=Gap junction beta-4 protein; AltName: 
+Full=Connexin-30.3; Short=Cx30.3 [Homo sapiens]
+Length=266
+
+ Score = 254 bits (649),  Expect = 7e-78, Method: Compositional matrix adjust.
+ Identities = 113/218 (52%), Positives = 156/218 (72%), Gaps = 5/218 (2%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+W  LQ +L GVNK+ST + +IWL+V+FIFR+++ VVAA+EVW DEQ DFVCNT QPGC
+Sbjct  1    MNWAFLQGLLSGVNKYSTVLSRIWLSVVFIFRVLVYVVAAEEVWDDEQKDFVCNTKQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+             NVCYD +FP+SH+RLWALQLI V+ P+LLV MHVAYR   +++  +K        +   
+Sbjct  61   PNVCYDEFFPVSHVRLWALQLILVTCPSLLVVMHVAYREERERKHHLK-----HGPNAPS  115
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            +     +  G LWWTY  S+ F+   +A F+Y+F+ +Y  + M R+V C+  PCP+TVDC
+Sbjct  116  LYDNLSKKRGGLWWTYLLSLIFKAAVDAGFLYIFHRLYKDYDMPRVVACSVEPCPHTVDC  175
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYC  277
+            ++SRPTEK VFT FM+  + ICILLN++E+ YL+ + C
+Sbjct  176  YISRPTEKKVFTYFMVTTAAICILLNLSEVFYLVGKRC  213
+
+
+>O75712.1 RecName: Full=Gap junction beta-3 protein; AltName: 
+Full=Connexin-31; Short=Cx31 [Homo sapiens]
+Length=270
+
+ Score = 251 bits (641),  Expect = 1e-76, Method: Compositional matrix adjust.
+ Identities = 120/216 (56%), Positives = 160/216 (74%), Gaps = 8/216 (4%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDW TLQ +L GVNK+ST+ G+IWL+V+F+FR+++ VVAA+ VWGDEQ DF CNT QPGC
+Sbjct  1    MDWKTLQALLSGVNKYSTAFGRIWLSVVFVFRVLVYVVAAERVWGDEQKDFDCNTKQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIK-GEIKSEFKDIE  178
+             NVCYD+YFPIS+IRLWALQLIFV+ P+LLV +HVAYR   ++R   K G+  ++  D  
+Sbjct  61   TNVCYDNYFPISNIRLWALQLIFVTCPSLLVILHVAYREERERRHRQKHGDQCAKLYDNA  120
+
+Query  179  EIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKC-NAWPCPNTV  237
+              K       G LWWTY  S+ F++I E  F+Y+ + ++ GF+M RLV+C N  PCPN V
+Sbjct  121  GKK------HGGLWWTYLFSLIFKLIIEFLFLYLLHTLWHGFNMPRLVQCANVAPCPNIV  174
+
+Query  238  DCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLL  273
+            DC+++RPTEK +FT FM+  S +CI+L + ELCYL+
+Sbjct  175  DCYIARPTEKKIFTYFMVGASAVCIVLTICELCYLI  210
+
+
+>Q58D78.2 RecName: Full=Gap junction beta-3 protein; AltName: 
+Full=Connexin-31; Short=Cx31 [Bos taurus]
+Length=270
+
+ Score = 249 bits (635),  Expect = 9e-76, Method: Compositional matrix adjust.
+ Identities = 133/284 (47%), Positives = 182/284 (64%), Gaps = 31/284 (11%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            MDW TLQ +L GVNK+ST+ G+IWL+V+F+FR+++ VVAA+ VWGDEQ DF CNT QPGC
+Sbjct  1    MDWKTLQALLSGVNKYSTAFGRIWLSVVFVFRVLVYVVAAERVWGDEQKDFDCNTKQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIK-GEIKSEFKDIE  178
+             NVCYD +FPIS+IRLWALQLIFV+ P+LLV +HVAYR   ++R   K G+  ++  D  
+Sbjct  61   TNVCYDEFFPISNIRLWALQLIFVTCPSLLVILHVAYREERERRHRQKHGDQCTKLYDDT  120
+
+Query  179  EIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKC-NAWPCPNTV  237
+              K       G LWWTY  S+ F+++ E  F+Y+ + ++ GF M RLV+C N  PCPNTV
+Sbjct  121  GKK------HGGLWWTYLLSLVFKLLIEFLFLYLLHTLWYGFGMPRLVQCANVAPCPNTV  174
+
+Query  238  DCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV*RIAQLLD*EID  297
+            DC+++RPTEK +FT FM+  S +CI+L   E+CYL+             R+       + 
+Sbjct  175  DCYIARPTEKKLFTYFMVGASAVCIVLTFCEICYLIFH-----------RV-------VR  216
+
+Query  298  SMRGMRQPVLSCQGSVASISQHKDSDLKCNHLKPL*ASGETPDA  341
+            S+   RQP     G   + S  + S  +C+H K L A   +PD+
+Sbjct  217  SLHRKRQP----GGRGHAPSASRASTCRCHH-KLLEAGDLSPDS  255
+
+
+>Q02739.1 RecName: Full=Gap junction beta-5 protein; AltName: 
+Full=Connexin-31.1; Short=Cx31.1 [Mus musculus]
+Length=271
+
+ Score = 246 bits (627),  Expect = 1e-74, Method: Compositional matrix adjust.
+ Identities = 110/220 (50%), Positives = 156/220 (71%), Gaps = 9/220 (4%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+W   + +L GVNK+ST+ G+IWL+++F+FR+++ +V A+ VWGD+Q DF CNT QPGC
+Sbjct  1    MNWSVFEGLLSGVNKYSTAFGRIWLSLVFVFRVLVYLVTAERVWGDDQKDFDCNTRQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRR-HEKKRKFIKGEIKSEFKDIE  178
+             NVCYD +FP+SH+RLWALQLI V+ P+LLV MHVAYR+  EKK +   GE         
+Sbjct  61   TNVCYDEFFPVSHVRLWALQLILVTCPSLLVVMHVAYRKAREKKYQEKIGE--------G  112
+
+Query  179  EIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVD  238
+             +     +  G LWWTY  S+ F+   +  F+Y+F+  Y  +++  +VKC+A PCPNTVD
+Sbjct  113  YLYPNPGKKRGGLWWTYVFSLSFKATIDIIFLYLFHAFYPRYTLPSMVKCHAEPCPNTVD  172
+
+Query  239  CFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCS  278
+            CF+++P+EK +F VFM+  + ICILLN+ EL YL+I+ CS
+Sbjct  173  CFIAKPSEKNIFIVFMVVTAVICILLNLVELIYLVIKRCS  212
+
+
+>O95377.2 RecName: Full=Gap junction beta-5 protein; AltName: 
+Full=Connexin-31.1; Short=Cx31.1 [Homo sapiens]
+Length=273
+
+ Score = 242 bits (618),  Expect = 3e-73, Method: Compositional matrix adjust.
+ Identities = 110/218 (50%), Positives = 153/218 (70%), Gaps = 5/218 (2%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+W   + +L GVNK+ST+ G+IWL+++FIFR+++ +V A+ VW D+  DF CNT QPGC
+Sbjct  1    MNWSIFEGLLSGVNKYSTAFGRIWLSLVFIFRVLVYLVTAERVWSDDHKDFDCNTRQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+             NVC+D +FP+SH+RLWALQLI V+ P+LLV MHVAYR  ++KR     E   E      
+Sbjct  61   SNVCFDEFFPVSHVRLWALQLILVTCPSLLVVMHVAYREVQEKR---HREAHGENSGRLY  117
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            +   K R  G LWWTY  S+ F+   + AF+YVF+  Y  + +  +VKC+A PCPN VDC
+Sbjct  118  LNPGKKR--GGLWWTYVCSLVFKASVDIAFLYVFHSFYPKYILPPVVKCHADPCPNIVDC  175
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYC  277
+            F+S+P+EK +FT+FM+A + ICILLN+ EL YL+ + C
+Sbjct  176  FISKPSEKNIFTLFMVATAAICILLNLVELIYLVSKRC  213
+
+
+>P48165.3 RecName: Full=Gap junction alpha-8 protein; AltName: 
+Full=Connexin-50; Short=Cx50; AltName: Full=Lens fiber protein 
+MP70 [Homo sapiens]
+Length=433
+
+ Score = 246 bits (627),  Expect = 2e-72, Method: Compositional matrix adjust.
+ Identities = 125/239 (52%), Positives = 160/239 (67%), Gaps = 15/239 (6%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  IL  VN+HST IG++WLTVLFIFRI+IL  AA+ VWGDEQ+DFVCNT QPGC+
+Sbjct  3    DWSFLGNILEEVNEHSTVIGRVWLTVLFIFRILILGTAAEFVWGDEQSDFVCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMH-VAYRRHEKKRKFIKGEIKSEFK----  175
+            NVCYD  FPISHIRLW LQ+IFVSTP+L+   H V Y R E+KRK  + E   +      
+Sbjct  63   NVCYDEAFPISHIRLWVLQIIFVSTPSLMYVGHAVHYVRMEEKRKSREAEELGQQAGTNG  122
+
+Query  176  --DIEEIK-------TQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLV  226
+              D   +K       T+K R+EG+L  TY   I F+ +FE  F+   Y +Y GF +  L 
+Sbjct  123  GPDQGSVKKSSGSKGTKKFRLEGTLLRTYICHIIFKTLFEVGFIVGHYFLY-GFRILPLY  181
+
+Query  227  KCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKKPV  285
+            +C+ WPCPN VDCFVSRPTEKT+F +FM++V+ + + LNV EL +L ++      K+PV
+Sbjct  182  RCSRWPCPNVVDCFVSRPTEKTIFILFMLSVASVSLFLNVMELGHLGLKGIRSALKRPV  240
+
+
+>Q6PEY0.1 RecName: Full=Gap junction beta-7 protein; AltName: 
+Full=Connexin-25; Short=Cx25 [Homo sapiens]
+Length=223
+
+ Score = 230 bits (586),  Expect = 2e-69, Method: Compositional matrix adjust.
+ Identities = 106/216 (49%), Positives = 150/216 (69%), Gaps = 12/216 (6%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M W  L+ +L GVNK+ST  G IWL V+F+FR+++ +VAA+ VW DEQ +F CN+ QPGC
+Sbjct  1    MSWMFLRDLLSGVNKYSTGTGWIWLAVVFVFRLLVYMVAAEHVWKDEQKEFECNSRQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+            KNVC+D +FPIS +RLWALQLI VSTP+LLV +HVAY    +KR              ++
+Sbjct  61   KNVCFDDFFPISQVRLWALQLIMVSTPSLLVVLHVAYHEGREKR------------HRKK  108
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            +      ++G LW+ Y  S+  +  FE  F+ +FY +YDGFS+  L+KC+  PCPNTVDC
+Sbjct  109  LYVSPGTMDGGLWYAYLISLIVKTGFEIGFLVLFYKLYDGFSVPYLIKCDLKPCPNTVDC  168
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+            F+S+PTEKT+F +F++  S +CI+LN  EL +L+++
+Sbjct  169  FISKPTEKTIFILFLVITSCLCIVLNFIELSFLVLK  204
+
+
+>P28232.1 RecName: Full=Gap junction beta-5 protein; AltName: 
+Full=Connexin-31.1; Short=Cx31.1 [Rattus norvegicus]
+Length=271
+
+ Score = 230 bits (586),  Expect = 1e-68, Method: Compositional matrix adjust.
+ Identities = 107/227 (47%), Positives = 161/227 (71%), Gaps = 9/227 (4%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M+W   + +L GVNK+ST+ G+IWL+++F+FR+++ +V A+ VWGD+Q DF CNT QPGC
+Sbjct  1    MNWSVFEGLLSGVNKYSTAFGRIWLSLVFVFRVLVYLVTAERVWGDDQKDFDCNTRQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+             NVCYD +FP+SH+RLWALQLI V+ P+LLV MHVAYR+  +K+   + E+   +     
+Sbjct  61   TNVCYDEFFPVSHVRLWALQLILVTCPSLLVVMHVAYRKAREKK--YQQEVGKGY-----  113
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDC  239
+            +     +  G LWWTY  S+ F+   +  F+Y+F+  Y  +++  +VKC++ PCPNTVDC
+Sbjct  114  LYPNPGKKRGGLWWTYVCSLLFKATIDIIFLYLFHAFYPRYTLPSMVKCHSAPCPNTVDC  173
+
+Query  240  FVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCS--GKSKKP  284
+            F+++P+EK +F VFM+  + +CILLN+ EL YL+I+ CS    +K+P
+Sbjct  174  FIAKPSEKNIFIVFMLVTAIVCILLNLVELLYLVIKRCSECAPAKRP  220
+
+
+>P28236.2 RecName: Full=Gap junction alpha-8 protein; AltName: 
+Full=Connexin-50; Short=Cx50; AltName: Full=Lens fiber protein 
+MP70 [Mus musculus]
+Length=440
+
+ Score = 233 bits (595),  Expect = 6e-68, Method: Compositional matrix adjust.
+ Identities = 121/246 (49%), Positives = 159/246 (65%), Gaps = 22/246 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  IL  VN+HST IG++WLTVLFIFRI+IL  AA+ VWGDEQ+DFVCNT QPGC+
+Sbjct  3    DWSFLGNILEEVNEHSTVIGRVWLTVLFIFRILILGTAAEFVWGDEQSDFVCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR-RHEKKRKFIKGE---IKSEFKD  176
+            NVCYD  FPISHIRLW LQ+IFVSTP+L+   H  +  R E+KRK  + E    +S    
+Sbjct  63   NVCYDEAFPISHIRLWVLQIIFVSTPSLMYVGHAVHHVRMEEKRKDREAEELCQQSRSNG  122
+
+Query  177  IEEI-----------------KTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDG  219
+             E +                  T+K R+EG+L  TY   I F+ +FE  F+   Y +Y G
+Sbjct  123  GERVPIAPDQASIRKSSSSSKGTKKFRLEGTLLRTYVCHIIFKTLFEVGFIVGHYFLY-G  181
+
+Query  220  FSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSG  279
+            F +  L +C+ WPCPN VDCFVSRPTEKT+F +FM++V+ + + LN+ E+ +L ++    
+Sbjct  182  FRILPLYRCSRWPCPNVVDCFVSRPTEKTIFILFMLSVAFVSLFLNIMEMSHLGMKGIRS  241
+
+Query  280  KSKKPV  285
+              K+PV
+Sbjct  242  AFKRPV  247
+
+
+>Q8K4Q9.1 RecName: Full=Gap junction alpha-8 protein; AltName: 
+Full=Connexin-50; Short=Cx50 [Rattus norvegicus]
+Length=440
+
+ Score = 232 bits (592),  Expect = 2e-67, Method: Compositional matrix adjust.
+ Identities = 120/246 (49%), Positives = 158/246 (64%), Gaps = 22/246 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  IL  VN+HST IG++WLTVLFIFRI+IL  AA+ VWGDEQ+DFVCNT QPGC+
+Sbjct  3    DWSFLGNILEEVNEHSTVIGRVWLTVLFIFRILILGTAAEFVWGDEQSDFVCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR-RHEKKRKFIKGE---IKSEFKD  176
+            NVCYD  FPISHIRLW LQ+IFVSTP+L+   H  +  R E+KRK  + E    +S    
+Sbjct  63   NVCYDEAFPISHIRLWVLQIIFVSTPSLMYVGHAVHHVRMEEKRKDREAEELCQQSRSNG  122
+
+Query  177  IEEI-----------------KTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDG  219
+             E +                  T+K R+EG+L  TY   I F+ +FE  F+   Y +Y G
+Sbjct  123  GERVPIAPDQASIRKSSSSSKGTKKFRLEGTLLRTYVCHIIFKTLFEVGFIVGHYFLY-G  181
+
+Query  220  FSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSG  279
+            F +  L +C+ WPCPN VDCFVSRPTEKT+F +FM++V+ + + LN+ E+ +L ++    
+Sbjct  182  FRILPLYRCSRWPCPNVVDCFVSRPTEKTIFILFMLSVAFVSLFLNIMEMSHLGMKGIRS  241
+
+Query  280  KSKKPV  285
+              K+P 
+Sbjct  242  AFKRPA  247
+
+
+>Q9TU17.3 RecName: Full=Gap junction alpha-3 protein; AltName: 
+Full=Connexin-44; Short=Cx44 [Ovis aries]
+Length=413
+
+ Score = 230 bits (586),  Expect = 8e-67, Method: Compositional matrix adjust.
+ Identities = 112/221 (51%), Positives = 149/221 (67%), Gaps = 10/221 (5%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L    +HST IGK+WLTVLFIFRI++L  AA+EVWGDEQ+DF CNT QPGC+
+Sbjct  3    DWSFLGRLLENAQEHSTVIGKVWLTVLFIFRILVLGAAAEEVWGDEQSDFTCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY-------RRHEKKRKFIKGEIKSE  173
+            NVCYD  FPISH+R W LQ+IFVSTP L+   HV +       R+  ++          E
+Sbjct  63   NVCYDRAFPISHVRFWVLQIIFVSTPTLIYLGHVLHLVRMEEKRKEREEEPPKAAGPAEE  122
+
+Query  174  FKDIEEIKTQ--KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAW  231
+             +D   ++    KVRI G+L  TY  +I F+ +FE  F+   Y +Y GF ++ L +C+ W
+Sbjct  123  HQDPAPVRDDRGKVRIAGALLRTYVFNIIFKTLFEVGFIAGQYFLY-GFQLKPLYRCDRW  181
+
+Query  232  PCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            PCPNTVDCF+SRPTEKT+F +FM+AV+ + +LLNV E+ +L
+Sbjct  182  PCPNTVDCFISRPTEKTIFILFMLAVACVSLLLNVLEIYHL  222
+
+
+>P41987.3 RecName: Full=Gap junction alpha-3 protein; AltName: 
+Full=Connexin-44; Short=Cx44 [Bos taurus]
+Length=407
+
+ Score = 227 bits (578),  Expect = 7e-66, Method: Compositional matrix adjust.
+ Identities = 113/220 (51%), Positives = 151/220 (69%), Gaps = 9/220 (4%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L    +HST IGK+WLTVLFIFRI++L  AA+EVWGDEQ+DF CNT QPGC+
+Sbjct  3    DWSFLGRLLENAQEHSTVIGKVWLTVLFIFRILVLGAAAEEVWGDEQSDFTCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY------RRHEKKRKFIKGEIKSEF  174
+            NVCYD  FPISH+R W LQ+IFVSTP L+   HV +      +R E++ +  K       
+Sbjct  63   NVCYDRAFPISHVRFWVLQIIFVSTPTLIYLGHVLHLVRMEEKRKEREEEPPKAAGPEGH  122
+
+Query  175  KDIEEIKTQ--KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWP  232
+            +D   ++    KVRI G+L  TY  +I F+ +FE  F+   Y +Y GF ++ L +C+ WP
+Sbjct  123  QDPAPVRDDRGKVRIAGALLRTYVFNIIFKTLFEVGFIAGQYFLY-GFQLKPLYRCDRWP  181
+
+Query  233  CPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            CPNTVDCF+SRPTEKT+F +FM+AV+ + +LLNV E+ +L
+Sbjct  182  CPNTVDCFISRPTEKTIFILFMLAVACVSLLLNVLEIYHL  221
+
+
+>P36381.2 RecName: Full=Gap junction alpha-8 protein; AltName: 
+Full=Connexin-45.6; Short=Cx45.6 [Gallus gallus]
+Length=400
+
+ Score = 226 bits (576),  Expect = 1e-65, Method: Compositional matrix adjust.
+ Identities = 114/244 (47%), Positives = 150/244 (61%), Gaps = 25/244 (10%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  IL  VN+ ST IG++WLTVLFIFRI+IL  AA+ VWGDEQ+DFVCNT QPGC+
+Sbjct  3    DWSFLGNILEQVNEQSTVIGRVWLTVLFIFRILILGTAAELVWGDEQSDFVCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRH--------------------E  160
+            NVCYD  FPISHIRLW LQ+IFVSTP+L+   H  +                       E
+Sbjct  63   NVCYDEAFPISHIRLWVLQIIFVSTPSLVYFGHAVHHVRMEEKRKEREEAERRQQAEVDE  122
+
+Query  161  KKRKFIKGEIKSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGF  220
+            +K      + K    D     T+K R+EG+L  TY   I F+ +FE  F+   Y +Y GF
+Sbjct  123  EKLPLAPNQNKGNNPD----GTKKFRLEGTLLRTYILHIIFKTLFEVGFIVGQYFLY-GF  177
+
+Query  221  SMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGK  280
+             +  L +C  WPCPN VDCFVSRPTEKT+F +FM+ V+ + + LN+ E+ +L+++     
+Sbjct  178  RILPLYRCGRWPCPNLVDCFVSRPTEKTIFIMFMLVVAAVSLFLNLVEISHLILKRIRRA  237
+
+Query  281  SKKP  284
+             ++P
+Sbjct  238  LRRP  241
+
+
+>P29414.2 RecName: Full=Gap junction alpha-3 protein; AltName: 
+Full=Connexin-46; Short=Cx46 [Rattus norvegicus]
+Length=416
+
+ Score = 226 bits (576),  Expect = 2e-65, Method: Compositional matrix adjust.
+ Identities = 113/232 (49%), Positives = 148/232 (64%), Gaps = 23/232 (10%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L    +HST IGK+WLTVLFIFRI++L  AA+EVWGDEQ+DF CNT QPGC+
+Sbjct  3    DWSFLGRLLENAQEHSTVIGKVWLTVLFIFRILVLGAAAEEVWGDEQSDFTCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--------------------RRHE  160
+            NVCYD  FPISHIR WALQ+IFVSTP L+   HV +                     +H 
+Sbjct  63   NVCYDRAFPISHIRFWALQIIFVSTPTLIYLGHVLHIVRMEEKKKEREEELLRRDNPQHG  122
+
+Query  161  KKRKFIKGEIKSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGF  220
+            + R+ ++    S           KVRI G+L  TY  +I F+ +FE  F+   Y +Y GF
+Sbjct  123  RGREPMR--TGSPRDPPLRDDRGKVRIAGALLRTYVFNIIFKTLFEVGFIAGQYFLY-GF  179
+
+Query  221  SMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+             +Q L +C+ WPCPNTVDCF+SRPTEKT+F +FM+AV+   ++LN+ E+ +L
+Sbjct  180  QLQPLYRCDRWPCPNTVDCFISRPTEKTIFVIFMLAVACASLVLNMLEIYHL  231
+
+
+>Q64448.4 RecName: Full=Gap junction alpha-3 protein; AltName: 
+Full=Connexin-46; Short=Cx46 [Mus musculus]
+Length=417
+
+ Score = 226 bits (575),  Expect = 3e-65, Method: Compositional matrix adjust.
+ Identities = 113/232 (49%), Positives = 148/232 (64%), Gaps = 23/232 (10%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L    +HST IGK+WLTVLFIFRI++L  AA+EVWGDEQ+DF CNT QPGC+
+Sbjct  3    DWSFLGRLLENAQEHSTVIGKVWLTVLFIFRILVLGAAAEEVWGDEQSDFTCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--------------------RRHE  160
+            NVCYD  FPISHIR WALQ+IFVSTP L+   HV +                     +H 
+Sbjct  63   NVCYDRAFPISHIRFWALQIIFVSTPTLIYLGHVLHIVRMEEKKKEREEELLRRDNPQHG  122
+
+Query  161  KKRKFIKGEIKSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGF  220
+            + R+ ++    S           KVRI G+L  TY  +I F+ +FE  F+   Y +Y GF
+Sbjct  123  RGREPMR--TGSPRDPPLRDDRGKVRIAGALLRTYVFNIIFKTLFEVGFIAGQYFLY-GF  179
+
+Query  221  SMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+             +Q L +C+ WPCPNTVDCF+SRPTEKT+F +FM+AV+   ++LN+ E+ +L
+Sbjct  180  QLQPLYRCDRWPCPNTVDCFISRPTEKTIFVIFMLAVACASLVLNMLEIYHL  231
+
+
+>P55917.2 RecName: Full=Gap junction alpha-8 protein; AltName: 
+Full=Connexin-49; Short=Cx49; AltName: Full=Lens fiber protein 
+MP70; AltName: Full=MP38; AltName: Full=MP64 [Ovis aries]
+Length=440
+
+ Score = 226 bits (575),  Expect = 6e-65, Method: Compositional matrix adjust.
+ Identities = 113/246 (46%), Positives = 151/246 (61%), Gaps = 22/246 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  IL  VN+HST IG++WLTVLFIFRI+IL  AA+ VWGDEQ+DFVCNT QPGC+
+Sbjct  3    DWSFLGNILEEVNEHSTVIGRVWLTVLFIFRILILGTAAEFVWGDEQSDFVCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR---------------------RH  159
+            NVCYD  FPISHIRLW LQ+IFVSTP+L+   H  +                        
+Sbjct  63   NVCYDEAFPISHIRLWVLQIIFVSTPSLVYVGHAVHHVRMEEKRKEREAEELSQQSPGNG  122
+
+Query  160  EKKRKFIKGEIKSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDG  219
+             ++      +   +        T+K R+EG+L  TY   I F+ +FE  F+   Y +Y G
+Sbjct  123  GERAPLAADQGSVKKSSSSSKGTKKFRLEGTLLRTYVCHIIFKTLFEVGFIVGHYFLY-G  181
+
+Query  220  FSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSG  279
+            F +  L +C+ WPCPN VDCFVSRPTEKT+F +FM++V+ + + LN+ E+ +L ++    
+Sbjct  182  FRILPLYRCSRWPCPNVVDCFVSRPTEKTIFILFMLSVASVSLFLNILEMSHLGLKKIRS  241
+
+Query  280  KSKKPV  285
+              K+PV
+Sbjct  242  AFKRPV  247
+
+
+>P51914.2 RecName: Full=Gap junction alpha-4 protein; AltName: 
+Full=Connexin-41; Short=Cx41 [Xenopus laevis]
+Length=352
+
+ Score = 223 bits (567),  Expect = 7e-65, Method: Compositional matrix adjust.
+ Identities = 114/233 (49%), Positives = 150/233 (64%), Gaps = 20/233 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L+ +L  V +HSTSIGKIWL VLFIFRI+IL +A + VWGDEQ+DF CNT QPGC 
+Sbjct  3    DWEFLEKLLDQVQEHSTSIGKIWLMVLFIFRILILGLAGESVWGDEQSDFTCNTEQPGCT  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY-RRHEKKRKFIKGEIKSEFKDIEE  179
+            NVCYD  FPISH+R W LQ +FVSTP L    HV Y  R E+K K  + E+++   D E+
+Sbjct  63   NVCYDKAFPISHVRYWVLQFLFVSTPTLFYLGHVIYLSRKEEKLKQKESELRA-LDDKEQ  121
+
+Query  180  IKTQ-----------------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            ++                    V+I+G+L +TY +S+ F+ IFEA F+   + +Y GF M
+Sbjct  122  VEQAIAIIEKKKLKLYIQEDGTVKIKGALMYTYLTSVIFKSIFEAGFLLGQWYLY-GFVM  180
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCFVSRP EKT+F +FM+ VS I + LNV EL +L+ +
+Sbjct  181  TPIYVCERVPCPHKVDCFVSRPMEKTIFIIFMLVVSLISLFLNVLELIHLICK  233
+
+
+>Q0V990.1 RecName: Full=Gap junction alpha-4 protein; AltName: 
+Full=Connexin-41; Short=Cx41 [Xenopus tropicalis]
+Length=352
+
+ Score = 221 bits (564),  Expect = 2e-64, Method: Compositional matrix adjust.
+ Identities = 114/233 (49%), Positives = 150/233 (64%), Gaps = 20/233 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L+ +L  V +HSTSIGKIWL VLFIFRI+IL +A + VWGDEQ+DF+CNT QPGC 
+Sbjct  3    DWEFLEKLLDQVQEHSTSIGKIWLMVLFIFRILILGLAGESVWGDEQSDFICNTEQPGCT  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY-RRHEKKRKFIKGEIKSEFKDIEE  179
+            NVCYD  FPISH+R W LQ +FVSTP L    HV Y  R E+K K  + E+++   D E+
+Sbjct  63   NVCYDKAFPISHVRYWVLQFLFVSTPTLFYLGHVIYLSRREEKLKQKESELRA-LDDKEQ  121
+
+Query  180  IKTQ-----------------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            ++                    V+I+G+L  TY +S+ F+ +FEA F+   + +Y GF M
+Sbjct  122  VEQAIAIIEKKKMKLYIQEDGTVKIKGALMCTYLTSVIFKSLFEAGFLLGQWYLY-GFVM  180
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCFVSRP EKT+F VFM+ VS I + LNV EL +L+ +
+Sbjct  181  TPIYVCERVPCPHKVDCFVSRPMEKTIFIVFMLVVSLISLFLNVLELIHLVCK  233
+
+
+>Q9Y6H8.4 RecName: Full=Gap junction alpha-3 protein; AltName: 
+Full=Connexin-46; Short=Cx46 [Homo sapiens]
+Length=435
+
+ Score = 224 bits (570),  Expect = 2e-64, Method: Compositional matrix adjust.
+ Identities = 112/224 (50%), Positives = 149/224 (67%), Gaps = 13/224 (6%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L    +HST IGK+WLTVLFIFRI++L  AA++VWGDEQ+DF CNT QPGC+
+Sbjct  3    DWSFLGRLLENAQEHSTVIGKVWLTVLFIFRILVLGAAAEDVWGDEQSDFTCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY----------RRHEKKRKFIKGEI  170
+            NVCYD  FPISHIR WALQ+IFVSTP L+   HV +          R  E++ K      
+Sbjct  63   NVCYDRAFPISHIRFWALQIIFVSTPTLIYLGHVLHIVRMEEKKKEREEEEQLKRESPSP  122
+
+Query  171  KSEFKDIEEIKTQ--KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKC  228
+            K   +D    +    +VR+ G+L  TY  +I F+ +FE  F+   Y +Y GF ++ L +C
+Sbjct  123  KEPPQDNPSSRDDRGRVRMAGALLRTYVFNIIFKTLFEVGFIAGQYFLY-GFELKPLYRC  181
+
+Query  229  NAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            + WPCPNTVDCF+SRPTEKT+F +FM+AV+   +LLN+ E+ +L
+Sbjct  182  DRWPCPNTVDCFISRPTEKTIFIIFMLAVACASLLLNMLEIYHL  225
+
+
+>Q9WUS4.2 RecName: Full=Gap junction alpha-10 protein; AltName: 
+Full=Connexin-57; Short=Cx57 [Mus musculus]
+Length=505
+
+ Score = 222 bits (565),  Expect = 7e-63, Method: Compositional matrix adjust.
+ Identities = 109/235 (46%), Positives = 151/235 (64%), Gaps = 21/235 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  IL  V+ HST +GKIWLT+LFIFR+++L VAA++VW DEQ+ F CNT QPGC 
+Sbjct  3    DWNLLGGILEEVHSHSTIVGKIWLTILFIFRMLVLGVAAEDVWDDEQSAFACNTQQPGCN  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR------RHEKKRKFIKGEIKSEF  174
+            N+CYD  FPIS IR W LQ+IFVS+P+L+   H  YR      + +KK+ +++ ++++  
+Sbjct  63   NICYDDAFPISLIRFWVLQIIFVSSPSLVYMGHALYRLRDFEKQRQKKKLYLRAQMENPE  122
+
+Query  175  KDIEEI--------------KTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGF  220
+             D+EE               +  KV ++G L  TY   I  R + E  FM   Y++Y GF
+Sbjct  123  LDLEEQQRVDKELRRLEEQKRIHKVPLKGCLLRTYVLHILTRSVLEVGFMIGQYILY-GF  181
+
+Query  221  SMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+             M  + KC   PCPN+VDCFVSRPTEKT+F +FM +++ I +LLN+ E+ +L IR
+Sbjct  182  QMHPIYKCTQAPCPNSVDCFVSRPTEKTIFMLFMHSIAAISLLLNILEIFHLGIR  236
+
+
+>P51915.2 RecName: Full=Gap junction Cx32.2 protein; AltName: 
+Full=Connexin-32.2 [Micropogonias undulatus]
+Length=285
+
+ Score = 211 bits (538),  Expect = 1e-61, Method: Compositional matrix adjust.
+ Identities = 107/217 (49%), Positives = 145/217 (67%), Gaps = 5/217 (2%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            D G L  +L  V  HST IGKIW+TVLF+FRIM+L   A+ VWGDEQ+DF CNT QPGC+
+Sbjct  3    DLGFLSKLLDQVQSHSTVIGKIWMTVLFLFRIMVLGAGAESVWGDEQSDFTCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLV---AMHVAYRRHEKKRKFIKGEIKSEFKDI  177
+            NVCYD  FPISHIR W LQ+IFVSTP L+    AMH+  +  + + +          K  
+Sbjct  63   NVCYDWTFPISHIRFWVLQIIFVSTPTLIYLGHAMHIIQQETKLRARLSSPGGSRLCKQP  122
+
+Query  178  EEIKTQ-KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNT  236
+            +    Q KV+I+G+L  +Y + + F++I EAAF+   Y +Y GF M  +  C+  PCP T
+Sbjct  123  KYTNEQGKVKIKGNLLGSYLTQLVFKIIIEAAFIVGQYYLY-GFIMVPMFPCSKKPCPFT  181
+
+Query  237  VDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLL  273
+            V+C++SRPTEKT+F +FM+ V+ + +LLNV E+ YL+
+Sbjct  182  VECYMSRPTEKTIFIIFMLVVACVSLLLNVIEVFYLI  218
+
+
+>P57773.2 RecName: Full=Gap junction alpha-9 protein; AltName: 
+Full=Connexin-58; Short=Cx58; AltName: Full=Connexin-59; Short=Cx59; 
+AltName: Full=Gap junction alpha-10 protein [Homo 
+sapiens]
+Length=515
+
+ Score = 218 bits (554),  Expect = 3e-61, Method: Compositional matrix adjust.
+ Identities = 108/232 (47%), Positives = 152/232 (66%), Gaps = 21/232 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L   L  V+ HST IGKIWLT+LFIFR+++L VAA++VW DEQ+ F+CNT QPGC+
+Sbjct  3    DWNLLGDTLEEVHIHSTMIGKIWLTILFIFRMLVLGVAAEDVWNDEQSGFICNTEQPGCR  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRH--EKKRKFIKGEIKSEFKDIE  178
+            NVCYD  FPIS IR W LQ+IFVS+P+L+   H  YR    E++R+ +K +++ E +++E
+Sbjct  63   NVCYDQAFPISLIRYWVLQVIFVSSPSLVYMGHALYRLRVLEEERQRMKAQLRVELEEVE  122
+
+Query  179  -EIKTQKVRIE-----------------GSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGF  220
+             E+   + R+E                 G+L  TY   IF R + E  FM   Y++Y GF
+Sbjct  123  FEMPRDRRRLEQELCQLEKRKLNKAPLRGTLLCTYVIHIFTRSVVEVGFMIGQYLLY-GF  181
+
+Query  221  SMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+             ++ L KC+  PCPN +DCFVSRPTEKT+F +FM +++ I + LN+ E+ +L
+Sbjct  182  HLEPLFKCHGHPCPNIIDCFVSRPTEKTIFLLFMQSIATISLFLNILEIFHL  233
+
+
+>Q969M2.1 RecName: Full=Gap junction alpha-10 protein; AltName: 
+Full=Connexin-62; Short=Cx62 [Homo sapiens]
+Length=543
+
+ Score = 218 bits (554),  Expect = 6e-61, Method: Compositional matrix adjust.
+ Identities = 109/235 (46%), Positives = 148/235 (63%), Gaps = 21/235 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  IL  V+ HST +GKIWLT+LFIFR+++L VAA++VW DEQ+ F CNT QPGC 
+Sbjct  3    DWNLLGGILEEVHSHSTIVGKIWLTILFIFRMLVLRVAAEDVWDDEQSAFACNTRQPGCN  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR------RHEKKRKFIKGEIKSEF  174
+            N+CYD  FPIS IR W LQ+IFVS+P+L+   H  YR        ++K+  ++ ++++  
+Sbjct  63   NICYDDAFPISLIRFWVLQIIFVSSPSLVYMGHALYRLRAFEKDRQRKKSHLRAQMENPD  122
+
+Query  175  KDIEEI--------------KTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGF  220
+             D+EE               +  KV ++G L  TY   I  R + E  FM   Y++Y GF
+Sbjct  123  LDLEEQQRIDRELRRLEEQKRIHKVPLKGCLLRTYVLHILTRSVLEVGFMIGQYILY-GF  181
+
+Query  221  SMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+             M  L KC   PCPN VDCFVSRPTEKT+F +FM +++ I +LLN+ E+ +L IR
+Sbjct  182  QMHPLYKCTQPPCPNAVDCFVSRPTEKTIFMLFMHSIAAISLLLNILEIFHLGIR  236
+
+
+>P16863.2 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43 [Xenopus laevis]
+Length=379
+
+ Score = 212 bits (539),  Expect = 1e-60, Method: Compositional matrix adjust.
+ Identities = 109/233 (47%), Positives = 145/233 (62%), Gaps = 19/233 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ FVCNT QPGC+
+Sbjct  3    DWSALGRLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFVCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--------RRHEKKRKFIK---GE  169
+            NVCYD  FPISH+R W LQ+IFVSTP LL   HV Y         R E++ K ++   G 
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSTPTLLYLAHVFYLMRKEEKLNRKEEELKMVQNEGGN  122
+
+Query  170  IKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            +    K IE  K +       KV++ G L  TY  SI F+ +FE  F+ + + MY GFS+
+Sbjct  123  VDMHLKQIEIKKFKYGLEEHGKVKMRGGLLRTYIISILFKSVFEVGFIIIQWYMY-GFSL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCF+SRPTEKT+F  FM+ VS + + LN+ EL Y+  +
+Sbjct  182  SAIYTCKRDPCPHQVDCFLSRPTEKTIFIWFMLIVSIVSLALNIIELFYVTYK  234
+
+
+>P35212.3 RecName: Full=Gap junction alpha-4 protein; AltName: 
+Full=Connexin-37; Short=Cx37 [Homo sapiens]
+Length=333
+
+ Score = 210 bits (535),  Expect = 1e-60, Method: Compositional matrix adjust.
+ Identities = 106/219 (48%), Positives = 141/219 (64%), Gaps = 21/219 (10%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DWG L+ +L  V +HST +GKIWLTVLFIFRI+IL +A + VWGDEQ+DF CNT QPGC 
+Sbjct  3    DWGFLEKLLDQVQEHSTVVGKIWLTVLFIFRILILGLAGESVWGDEQSDFECNTAQPGCT  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--RRHEKKRKFIKGEIKS------  172
+            NVCYD  FPISHIR W LQ +FVSTP L+   HV Y  RR E+ R+  +GE+++      
+Sbjct  63   NVCYDQAFPISHIRYWVLQFLFVSTPTLVYLGHVIYLSRREERLRQ-KEGELRALPAKDP  121
+
+Query  173  -----------EFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFS  221
+                       +   I   +  ++RI G+L  TY +S+  + + EA F+Y  + +Y G++
+Sbjct  122  QVERALAAVERQMAKISVAEDGRLRIRGALMGTYVASVLCKSVLEAGFLYGQWRLY-GWT  180
+
+Query  222  MQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGI  260
+            M+ +  C   PCP  VDCFVSRPTEKT+F +FM+ V  I
+Sbjct  181  MEPVFVCQRAPCPYLVDCFVSRPTEKTIFIIFMLVVGLI  219
+
+
+>A4IFL1.1 RecName: Full=Gap junction alpha-4 protein; AltName: 
+Full=Connexin-37; Short=Cx37 [Bos taurus]
+Length=333
+
+ Score = 210 bits (534),  Expect = 2e-60, Method: Compositional matrix adjust.
+ Identities = 106/222 (48%), Positives = 142/222 (64%), Gaps = 21/222 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DWG L+ +L  V +HST +GKIWLTVLFIFRI+IL +A + VWGDEQ+DF CNT QPGC 
+Sbjct  3    DWGFLEKLLDQVQEHSTVVGKIWLTVLFIFRILILGLAGESVWGDEQSDFECNTAQPGCT  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--RRHEKKRKFIKGEIKS------  172
+            NVCYD  FPISHIR W LQ +FVSTP L+   HV Y  RR E+ R+  +GE+++      
+Sbjct  63   NVCYDQAFPISHIRYWVLQFLFVSTPTLVYLGHVIYLSRREERLRQ-KEGELRALPAKDP  121
+
+Query  173  -----------EFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFS  221
+                       +   I   +   +RI G+L  TY +S+  + + EA F+Y  + +Y G++
+Sbjct  122  RVERALASIERQMAKISVAEDGHLRIRGALMGTYVASVLCKSVLEAGFLYGQWRLY-GWT  180
+
+Query  222  MQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICIL  263
+            M+ +  C   PCP  VDCFVSRPTEKT+F +FM+ V  I ++
+Sbjct  181  MEPVFVCQRSPCPYLVDCFVSRPTEKTIFIIFMLVVGLISLV  222
+
+
+>P28235.2 RecName: Full=Gap junction alpha-4 protein; AltName: 
+Full=Connexin-37; Short=Cx37 [Mus musculus]
+Length=333
+
+ Score = 209 bits (533),  Expect = 3e-60, Method: Compositional matrix adjust.
+ Identities = 105/219 (48%), Positives = 141/219 (64%), Gaps = 21/219 (10%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DWG L+ +L  V +HST +GKIWLTVLFIFRI+IL +A + VWGDEQ+DF CNT QPGC 
+Sbjct  3    DWGFLEKLLDQVQEHSTVVGKIWLTVLFIFRILILGLAGESVWGDEQSDFECNTAQPGCT  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--RRHEKKRKFIKGEIKS------  172
+            NVCYD  FPISHIR W LQ +FVSTP L+   HV Y  RR E+ R+  +GE+++      
+Sbjct  63   NVCYDQAFPISHIRYWVLQFLFVSTPTLIYLGHVIYLSRREERLRQ-KEGELRALPSKDL  121
+
+Query  173  -----------EFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFS  221
+                       +   I   +  ++RI G+L  TY  S+  + + EA F+Y  + +Y G++
+Sbjct  122  HVERALAAIEHQMAKISVAEDGRLRIRGALMGTYVVSVLCKSVLEAGFLYGQWRLY-GWT  180
+
+Query  222  MQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGI  260
+            M+ +  C   PCP+ VDC+VSRPTEKT+F +FM+ V  I
+Sbjct  181  MEPVFVCQRAPCPHIVDCYVSRPTEKTIFIIFMLVVGVI  219
+
+
+>P14154.3 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43 [Gallus gallus]
+Length=381
+
+ Score = 211 bits (536),  Expect = 4e-60, Method: Compositional matrix adjust.
+ Identities = 106/233 (45%), Positives = 145/233 (62%), Gaps = 19/233 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--------RRHEKKRKFIKGE---  169
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y         + E++ K ++ +   
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKREEELKVVQNDGVN  122
+
+Query  170  IKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            +    K IE  K +       KV++ G L  TY  SI F+ +FE AF+ + + +Y GFS+
+Sbjct  123  VDMHLKQIESKKFKYGIEEHGKVKMRGGLLRTYIISILFKSVFEVAFLLIQWYIY-GFSL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCF+SRPTEKT+F VFM+ VS + + LN+ EL Y+  +
+Sbjct  182  SAIYTCERDPCPHRVDCFLSRPTEKTIFIVFMLVVSLVSLALNIIELFYVFFK  234
+
+
+>Q03190.2 RecName: Full=Gap junction alpha-4 protein; AltName: 
+Full=Connexin-37; Short=Cx37 [Rattus norvegicus]
+Length=333
+
+ Score = 209 bits (531),  Expect = 5e-60, Method: Compositional matrix adjust.
+ Identities = 105/219 (48%), Positives = 141/219 (64%), Gaps = 21/219 (10%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DWG L+ +L  V +HST +GKIWLTVLFIFRI+IL +A + VWGDEQ+DF CNT QPGC 
+Sbjct  3    DWGFLEKLLDQVQEHSTVVGKIWLTVLFIFRILILGLAGESVWGDEQSDFECNTAQPGCT  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--RRHEKKRKFIKGEIKS------  172
+            NVCYD  FPISHIR W LQ +FVSTP L+   HV Y  RR E+ R+  +GE+++      
+Sbjct  63   NVCYDQAFPISHIRYWVLQFLFVSTPTLIYLGHVIYLSRREERLRQ-KEGELRALPSKDP  121
+
+Query  173  -----------EFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFS  221
+                       +   I   +  ++RI G+L  TY  S+  + + EA F+Y  + +Y G++
+Sbjct  122  HVERALAAIEHQMAKISVAEDGRLRIRGALMGTYVISVLCKSVLEAGFLYGQWRLY-GWT  180
+
+Query  222  MQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGI  260
+            M+ +  C   PCP+ VDC+VSRPTEKT+F +FM+ V  I
+Sbjct  181  MEPVFVCQRAPCPHVVDCYVSRPTEKTIFIIFMLVVGVI  219
+
+
+>Q0VCR2.1 RecName: Full=Gap junction alpha-5 protein; AltName: 
+Full=Connexin-40; Short=Cx40 [Bos taurus]
+Length=359
+
+ Score = 209 bits (532),  Expect = 9e-60, Method: Compositional matrix adjust.
+ Identities = 109/230 (47%), Positives = 147/230 (64%), Gaps = 20/230 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L   L  V+KHST IGK+WLTVLFIFR+++L  AA+  WGDEQADF+C+T+QPGC+
+Sbjct  3    DWSFLGEFLEEVHKHSTVIGKVWLTVLFIFRMLVLGTAAESSWGDEQADFLCDTMQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR-RHEKKRKFIKGEI---------  170
+            NVCYD  FPISHIR W LQ+IFVSTP+L+   H  +  R ++KRK ++            
+Sbjct  63   NVCYDQAFPISHIRYWVLQVIFVSTPSLVYLGHAVHMVRVQEKRKLLREAERAKEARAAG  122
+
+Query  171  --------KSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+                    K+E    EE+   ++ ++GSL  TY  SI  R   E AF+   Y++Y G  +
+Sbjct  123  SYEYPVAEKTELSCWEEVNG-RIALQGSLLNTYVCSILIRTTMEVAFIVGQYLLY-GVFL  180
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+              L  C   PCP+ V+C+VSRPTEK VF VFM+AV+G+ + L++ EL +L
+Sbjct  181  DTLHVCRRSPCPHPVNCYVSRPTEKNVFIVFMLAVAGLSLFLSLAELYHL  230
+
+
+>P28234.2 RecName: Full=Gap junction alpha-5 protein; AltName: 
+Full=Connexin-40; Short=Cx40 [Rattus norvegicus]
+Length=356
+
+ Score = 209 bits (531),  Expect = 1e-59, Method: Compositional matrix adjust.
+ Identities = 108/228 (47%), Positives = 146/228 (64%), Gaps = 18/228 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L   L  V+KHST IGK+WLTVLFIFR+++L  AA+  WGDEQADF C+T+QPGC+
+Sbjct  3    DWSFLGEFLEEVHKHSTVIGKVWLTVLFIFRMLVLGTAAESSWGDEQADFRCDTIQPGCQ  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR-RHEKKRKFIKGEI---------  170
+            NVCYD  FPISHIR W LQ+IFVSTP+L+   H  +  R ++K+K  + E          
+Sbjct  63   NVCYDQAFPISHIRYWVLQIIFVSTPSLVYMGHAMHTVRMQEKQKLREAEKAKEAGGTGT  122
+
+Query  171  ------KSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQR  224
+                  K+E    +E+   K+ ++G+L  TY  +I  R   E AFM   Y++Y G  +  
+Sbjct  123  YEYLAEKAELSCWKEVNG-KIVLQGTLLNTYVCTILIRTAMEVAFMVGQYLLY-GIFLDT  180
+
+Query  225  LVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            L  C   PCP+ V+C+VSRPTEK VF VFM+AV+G+ + L++ EL +L
+Sbjct  181  LHVCRRSPCPHPVNCYVSRPTEKNVFIVFMMAVAGLSLFLSLAELYHL  228
+
+
+>Q01231.2 RecName: Full=Gap junction alpha-5 protein; AltName: 
+Full=Connexin-40; Short=Cx40 [Mus musculus]
+Length=358
+
+ Score = 208 bits (529),  Expect = 2e-59, Method: Compositional matrix adjust.
+ Identities = 113/245 (46%), Positives = 153/245 (62%), Gaps = 22/245 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L   L  V+KHST IGK+WLTVLFIFR+++L  AA+  WGDEQADF C+T+QPGC+
+Sbjct  3    DWSFLGEFLEEVHKHSTVIGKVWLTVLFIFRMLVLGTAAESSWGDEQADFRCDTIQPGCQ  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR-RHEKKRKFIKGEI---------  170
+            NVCYD  FPISHIR W LQ+IFVSTP+L+   H  +  R ++K+K    E          
+Sbjct  63   NVCYDQAFPISHIRYWVLQIIFVSTPSLVYMGHAMHTVRMQEKQKLRDAEKAKEAHRTGA  122
+
+Query  171  -------KSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQ  223
+                   K+E    +E+   K+ ++G+L  TY  +I  R   E AF+   Y++Y G  + 
+Sbjct  123  YEYPVAEKAELSCWKEVDG-KIVLQGTLLNTYVCTILIRTTMEVAFIVGQYLLY-GIFLD  180
+
+Query  224  RLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL---LIRYCSGK  280
+             L  C   PCP+ V+C+VSRPTEK VF VFM+AV+G+ + L++ EL +L    IR   GK
+Sbjct  181  TLHVCRRSPCPHPVNCYVSRPTEKNVFIVFMMAVAGLSLFLSLAELYHLGWKKIRQRFGK  240
+
+Query  281  SKKPV  285
+            S++ V
+Sbjct  241  SRQGV  245
+
+
+>P33725.4 RecName: Full=Gap junction alpha-5 protein; AltName: 
+Full=Connexin-40; Short=Cx40 [Canis lupus familiaris]
+Length=358
+
+ Score = 206 bits (525),  Expect = 6e-59, Method: Compositional matrix adjust.
+ Identities = 108/229 (47%), Positives = 144/229 (63%), Gaps = 19/229 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L   L  V+KHST IGK+WLTVLFIFR+++L  AA+  WGDEQADF C+T+QPGC 
+Sbjct  3    DWSFLGEFLEEVHKHSTVIGKVWLTVLFIFRMLVLGTAAESSWGDEQADFQCDTMQPGCG  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR-RHEKKRKFIKGE----------  169
+            NVCYD  FPISHIR W LQ+IFVSTP+L+   H  +  R ++KRK  + E          
+Sbjct  63   NVCYDQAFPISHIRYWVLQIIFVSTPSLVYMGHAMHTVRMQEKRKLREAERAKEARGAGS  122
+
+Query  170  ------IKSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQ  223
+                   K+E    EE+   ++ ++G+L  TY  SI  R   E AF+   Y++Y G  + 
+Sbjct  123  YEYPVAEKAELSCWEEVNG-RIVLQGTLLNTYVCSILIRTTMEVAFIVGQYLLY-GIFLD  180
+
+Query  224  RLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+             L  C   PCP+ V+C+VSRPTEK VF VFM+AV+ + + L++ EL +L
+Sbjct  181  TLHVCRRSPCPHPVNCYVSRPTEKNVFIVFMLAVAALSLFLSLAELYHL  229
+
+
+>Q7T047.4 RecName: Full=Gap junction Cx32.2 protein; AltName: 
+Full=Connexin-32.2 [Danio rerio]
+Length=277
+
+ Score = 203 bits (517),  Expect = 1e-58, Method: Compositional matrix adjust.
+ Identities = 109/253 (43%), Positives = 155/253 (61%), Gaps = 12/253 (5%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DWG L  +L  V  HST IGKIW++VLFIFRI++L   A+ VWGDE+++ VCNT  PGC 
+Sbjct  3    DWGFLSALLDKVQSHSTVIGKIWMSVLFIFRILVLGAGAENVWGDERSNLVCNTNTPGCD  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHE--KKRKFIKGEIKSEFKDIE  178
+            N+CYD  FPISHIR W +Q+IF+STP L+   HV +  H+  K+R+ +K    ++     
+Sbjct  63   NLCYDWQFPISHIRFWVMQIIFISTPTLVYLGHVVHIIHQENKQRELLKSNPMAKSPKYT  122
+
+Query  179  EIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVD  238
+            + +  KV I+GS+  +Y + +F ++I E AF+   Y ++ GF +     C   PC    +
+Sbjct  123  D-ENGKVEIKGSMLGSYLTQLFIKIILEVAFIVGQYYLF-GFIIDHKFICERSPCMRA-E  179
+
+Query  239  CFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSKK-------PV*RIAQL  291
+            CFVSRPTEK++F +FM+ V+ + + LNV E+ YLL R  S +SKK          R    
+Sbjct  180  CFVSRPTEKSIFIIFMLVVACVSLALNVLEIFYLLCRRISRRSKKCRQAMYNGESRYPGH  239
+
+Query  292  LD*EIDSMRGMRQ  304
+               E++SM GMR 
+Sbjct  240  FTTELESMNGMRH  252
+
+
+>Q6S5G4.2 RecName: Full=Gap junction alpha-6 protein; AltName: 
+Full=Connexin-33; Short=Cx33 [Mus musculus]
+Length=283
+
+ Score = 202 bits (515),  Expect = 2e-58, Method: Compositional matrix adjust.
+ Identities = 108/241 (45%), Positives = 150/241 (62%), Gaps = 19/241 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+W+ VLFIFRI++L  A +  W DEQ +F CNT QPGC+
+Sbjct  3    DWSALHQLLEKVQPYSTAGGKVWIKVLFIFRILLLGTAIESAWSDEQFEFHCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--RRHEKKRK---------FIKGE  169
+            NVCYDH FPISH+RLW LQ+IFVS P LL   HV Y  R+++K  K         F +  
+Sbjct  63   NVCYDHAFPISHVRLWVLQVIFVSVPILLYLAHVYYVVRQNKKLNKQEEELEAAHFNEAS  122
+
+Query  170  IKSEFKDI--EEIK-----TQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            ++   + I  E+ K       KV++ G L  TY +SIFF+ +FE AF+ + + +Y GF++
+Sbjct  123  VERHLETIAGEQFKCGSEEQSKVKMRGRLLLTYMASIFFKSVFEMAFLLIQWYIY-GFTL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIRYCSGKSK  282
+              L  C   PCP  VDCF+SRPTEKT+F +FM  VS +  +L++ EL Y+L +    + +
+Sbjct  182  SALYICEQSPCPRRVDCFLSRPTEKTIFILFMFVVSVVSFVLDIIELFYVLFKAIKNRMR  241
+
+Query  283  K  283
+            K
+Sbjct  242  K  242
+
+
+>P29415.3 RecName: Full=Gap junction alpha-3 protein; AltName: 
+Full=Connexin-56; Short=Cx56 [Gallus gallus]
+Length=511
+
+ Score = 209 bits (531),  Expect = 5e-58, Method: Compositional matrix adjust.
+ Identities = 111/247 (45%), Positives = 153/247 (62%), Gaps = 37/247 (15%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L    +HST IGK+WLTVLFIFRI++L  AA+EVWGDEQ+DF CNT QPGC+
+Sbjct  3    DWSFLGRLLENAQEHSTVIGKVWLTVLFIFRILVLGAAAEEVWGDEQSDFTCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY-------RRHEKKRKFIKGEIK--  171
+            NVCYD  FPISHIR W LQ+IFVSTP L+   HV +       R+ +++    +G +K  
+Sbjct  63   NVCYDKAFPISHIRFWVLQIIFVSTPTLIYLGHVLHIVRMEEKRKEKEEELKKRGSVKDN  122
+
+Query  172  ---------------SEFKDIEEIKTQK-----------VRIEGSLWWTYTSSIFFRVIF  205
+                           + FKD   IK  K           +R+ G+L  TY  +I F+ +F
+Sbjct  123  NYPGAATSGGGSGGGNNFKD-PPIKMGKEKLPIRDERGRIRMGGALLRTYIFNIIFKTLF  181
+
+Query  206  EAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLN  265
+            E  F+   Y +Y GF ++ + +C+  PCP+TVDCF+SRPTEKT+F +FM+ V+ + +LLN
+Sbjct  182  EVGFIVGQYFLY-GFELKPVYQCSRPPCPHTVDCFISRPTEKTIFIIFMLVVASVSLLLN  240
+
+Query  266  VTELCYL  272
+            + E+ +L
+Sbjct  241  MLEIYHL  247
+
+
+>O57474.3 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43; AltName: Full=Short fin protein 
+[Danio rerio]
+Length=381
+
+ Score = 204 bits (520),  Expect = 7e-58, Method: Compositional matrix adjust.
+ Identities = 110/233 (47%), Positives = 149/233 (64%), Gaps = 19/233 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGRLLDKVQAYSTAGGKVWLSVLFIFRILVLGTAVESAWGDEQSAFKCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--------RRHEKKRKFIK---GE  169
+            NVCYD  FPISH+R W LQ+IFVSTP LL   HV Y         R E++ K ++   G+
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSTPTLLYLAHVFYLMRKEEKLNRKEEELKAVQNDGGD  122
+
+Query  170  IKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            ++   K IE  K +       KV+++GSL  TY  SI F+ I E  F+ + + +Y GFS+
+Sbjct  123  VELHLKKIELKKFKHGLEEHGKVKMKGSLLRTYIFSIIFKSICEVVFLVIQWYLY-GFSL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS   +LLN+ EL Y+L +
+Sbjct  182  SAVYTCERTPCPHRVDCFLSRPTEKTIFIIFMLVVSLFSLLLNIIELFYVLFK  234
+
+
+>P18860.2 RecName: Full=Gap junction alpha-5 protein; AltName: 
+Full=Connexin-42; Short=Cx42 [Gallus gallus]
+Length=369
+
+ Score = 204 bits (519),  Expect = 8e-58, Method: Compositional matrix adjust.
+ Identities = 106/233 (45%), Positives = 146/233 (63%), Gaps = 22/233 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L   L  V+KHST +GK+WLTVLFIFR+++L  AA  +WGDEQ+DF+C+T QPGC+
+Sbjct  3    DWSFLGEFLEEVHKHSTVVGKVWLTVLFIFRMLVLGTAAGPLWGDEQSDFMCDTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR-RHEKKRKFIKGEIKS-EFKDIE  178
+            NVCYD  FPISH+R W LQ+IFVSTP+L+   H  +  R E+KRK  + E ++ E K+  
+Sbjct  63   NVCYDKAFPISHVRFWVLQIIFVSTPSLVYMGHAMHTVRMEEKRKMKEAEREAQEMKNSG  122
+
+Query  179  EIKTQ-------------------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDG  219
+            +   Q                   K+ + GSL  TY  SI  R   E AF+   Y++Y G
+Sbjct  123  DTYYQQKCPVAEKTELSCWDESGGKIILRGSLLNTYVYSILIRTAMEIAFIVGQYILY-G  181
+
+Query  220  FSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+              ++ L  C   PCP+ V+C+VSRPTEK VF +FM+AV+ + + L++ EL +L
+Sbjct  182  IFLETLYICQRAPCPHPVNCYVSRPTEKNVFIIFMLAVAVLSLFLSLAELYHL  234
+
+
+>P16864.1 RecName: Full=Gap junction alpha-2 protein; AltName: 
+Full=Connexin-38; Short=Cx38 [Xenopus laevis]
+Length=334
+
+ Score = 201 bits (512),  Expect = 2e-57, Method: Compositional matrix adjust.
+ Identities = 108/220 (49%), Positives = 144/220 (65%), Gaps = 13/220 (6%)
+
+Query  62   WGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCKN  121
+            W  L+ +L  V +HST IGK+WLTVLFIFRI IL VA + VW DEQ+DF+CNT QPGC N
+Sbjct  4    WELLKLLLDDVQEHSTLIGKVWLTVLFIFRIFILSVAGESVWTDEQSDFICNTQQPGCTN  63
+
+Query  122  VCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY---------RRHEKKRKFIKGEIKS  172
+            VCYD  FPISH+R W LQ +FVSTP L+   H+ Y         ++  + R  +  E ++
+Sbjct  64   VCYDQAFPISHVRYWVLQFLFVSTPTLIYLGHMVYLSKKEEKERQKENESRILVANEAQT  123
+
+Query  173  EFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWP  232
+            E   +    T+K+RI+G L  TYT+S+ F+ IFEA F+   + +Y GF M  +  C   P
+Sbjct  124  E---VHSSATKKIRIQGPLMCTYTTSVVFKSIFEAGFLLGQWYIY-GFVMSPIFVCERIP  179
+
+Query  233  CPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            C + V+CFVSRP EKT+F +FM+ VS I +LLN+ EL +L
+Sbjct  180  CKHKVECFVSRPMEKTIFIIFMLVVSLISLLLNLMELIHL  219
+
+
+>Q6TYA8.1 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43 [Erinaceus europaeus]
+Length=382
+
+ Score = 202 bits (514),  Expect = 5e-57, Method: Compositional matrix adjust.
+ Identities = 104/233 (45%), Positives = 142/233 (61%), Gaps = 19/233 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIK-----------GE  169
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++++   K             
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVAQTDGAN  122
+
+Query  170  IKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            +    K IE  K +       KV++ G L  TY  SI F+ +FE AF+ + + +Y GFS+
+Sbjct  123  VDMHLKQIEIKKFKYGIEEHGKVKMRGGLLRTYIISILFKSVFEVAFLLIQWYIY-GFSL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y+  +
+Sbjct  182  SAVYTCKRDPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYVFFK  234
+
+
+>Q4R4S7.1 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43 [Macaca fascicularis]
+Length=382
+
+ Score = 202 bits (514),  Expect = 6e-57, Method: Compositional matrix adjust.
+ Identities = 105/233 (45%), Positives = 143/233 (61%), Gaps = 19/233 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKG-----------E  169
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++++   K             
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVAQTDGVN  122
+
+Query  170  IKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            ++   K IE  K +       KV++ G L  TY  SI F+ IFE AF+ + + +Y GFS+
+Sbjct  123  VEMHLKQIEIKKFKYGIEEHGKVKMRGGLLRTYIISILFKSIFEVAFLLIQWYIY-GFSL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y+  +
+Sbjct  182  SAVYTCKRDPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYVFFK  234
+
+
+>Q6TYA9.1 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43 [Chlorocebus aethiops]
+Length=382
+
+ Score = 202 bits (513),  Expect = 7e-57, Method: Compositional matrix adjust.
+ Identities = 105/233 (45%), Positives = 143/233 (61%), Gaps = 19/233 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKG-----------E  169
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++++   K             
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVAQTDGVN  122
+
+Query  170  IKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            ++   K IE  K +       KV++ G L  TY  SI F+ IFE AF+ + + +Y GFS+
+Sbjct  123  VEMHLKQIEIKKFKYGIEEHGKVKMRGGLLRTYIISILFKSIFEVAFLLIQWYIY-GFSL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y+  +
+Sbjct  182  SAVYTCKRDPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYVFFK  234
+
+
+>Q6TYA7.1 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43 [Oryctolagus cuniculus]
+Length=382
+
+ Score = 201 bits (512),  Expect = 9e-57, Method: Compositional matrix adjust.
+ Identities = 104/233 (45%), Positives = 143/233 (61%), Gaps = 19/233 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKG-----------E  169
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++++   K             
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVAQTDGVN  122
+
+Query  170  IKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            ++   K IE  K +       KV++ G L  TY  SI F+ +FE AF+ + + +Y GFS+
+Sbjct  123  VEMHLKQIEIKKFKYGIEEHGKVKMRGGLLRTYIISILFKSVFEVAFLLIQWYIY-GFSL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y+  +
+Sbjct  182  SAVYTCKRDPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYVFFK  234
+
+
+>A6XKM2.1 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43 [Ursus americanus]
+Length=382
+
+ Score = 201 bits (512),  Expect = 9e-57, Method: Compositional matrix adjust.
+ Identities = 104/233 (45%), Positives = 143/233 (61%), Gaps = 19/233 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKG-----------E  169
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++++   K             
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVAQTDGVN  122
+
+Query  170  IKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            ++   K IE  K +       KV++ G L  TY  SI F+ +FE AF+ + + +Y GFS+
+Sbjct  123  VEMHLKQIEIKKFKYGIEEHGKVKMRGGLLRTYIISILFKSVFEVAFLLIQWYIY-GFSL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y+  +
+Sbjct  182  SAVYTCKRDPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYVFFK  234
+
+
+>P17302.2 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43; AltName: Full=Gap junction 43 
+kDa heart protein [Homo sapiens]
+Length=382
+
+ Score = 201 bits (512),  Expect = 9e-57, Method: Compositional matrix adjust.
+ Identities = 105/233 (45%), Positives = 142/233 (61%), Gaps = 19/233 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKG-----------E  169
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++++   K             
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVAQTDGVN  122
+
+Query  170  IKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            +    K IE  K +       KV++ G L  TY  SI F+ IFE AF+ + + +Y GFS+
+Sbjct  123  VDMHLKQIEIKKFKYGIEEHGKVKMRGGLLRTYIISILFKSIFEVAFLLIQWYIY-GFSL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y+  +
+Sbjct  182  SAVYTCKRDPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYVFFK  234
+
+
+>P18246.2 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43; AltName: Full=Vascular smooth 
+muscle connexin-43 [Bos taurus]
+Length=383
+
+ Score = 201 bits (512),  Expect = 1e-56, Method: Compositional matrix adjust.
+ Identities = 104/234 (44%), Positives = 142/234 (61%), Gaps = 20/234 (9%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIK------------G  168
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++++   K             
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVVAQTDGA  122
+
+Query  169  EIKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFS  221
+             +    K IE  K +       KV++ G L  TY  SI F+ +FE AF+ + + +Y GFS
+Sbjct  123  NVDMHLKQIEIKKFKYGIEEHGKVKMRGGLLRTYIISILFKSVFEVAFLLIQWYIY-GFS  181
+
+Query  222  MQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+            +  +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y+  +
+Sbjct  182  LSAVYTCKRDPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYVFFK  235
+
+
+>P23242.2 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43; AltName: Full=Gap junction 43 
+kDa heart protein [Mus musculus]
+Length=382
+
+ Score = 201 bits (512),  Expect = 1e-56, Method: Compositional matrix adjust.
+ Identities = 105/235 (45%), Positives = 141/235 (60%), Gaps = 23/235 (10%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEK-------------------  161
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++                   
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVAQTDGVN  122
+
+Query  162  -KRKFIKGEIKSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGF  220
+             +    + EIK     IEE    KV++ G L  TY  SI F+ +FE AF+ + + +Y GF
+Sbjct  123  VEMHLKQIEIKKFKYGIEE--HGKVKMRGGLLRTYIISILFKSVFEVAFLLIQWYIY-GF  179
+
+Query  221  SMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+            S+  +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y+  +
+Sbjct  180  SLSAVYTCKRDPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYVFFK  234
+
+
+>P08050.2 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43; AltName: Full=Gap junction 43 
+kDa heart protein [Rattus norvegicus]
+Length=382
+
+ Score = 201 bits (511),  Expect = 1e-56, Method: Compositional matrix adjust.
+ Identities = 105/235 (45%), Positives = 141/235 (60%), Gaps = 23/235 (10%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEK-------------------  161
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++                   
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVAQTDGVN  122
+
+Query  162  -KRKFIKGEIKSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGF  220
+             +    + EIK     IEE    KV++ G L  TY  SI F+ +FE AF+ + + +Y GF
+Sbjct  123  VEMHLKQIEIKKFKYGIEE--HGKVKMRGGLLRTYIISILFKSVFEVAFLLIQWYIY-GF  179
+
+Query  221  SMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+            S+  +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y+  +
+Sbjct  180  SLSAVYTCKRDPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYVFFK  234
+
+
+>Q29101.2 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43 [Sus scrofa]
+Length=382
+
+ Score = 201 bits (510),  Expect = 2e-56, Method: Compositional matrix adjust.
+ Identities = 104/233 (45%), Positives = 142/233 (61%), Gaps = 19/233 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+
+Sbjct  3    DWSALGKLLDKVQAYSTAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKG-----------E  169
+            NVCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++++   K             
+Sbjct  63   NVCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVAQTDGVN  122
+
+Query  170  IKSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSM  222
+            ++   K IE  K +       KV++ G L  TY  SI F+ +FE AF+ + + +Y GFS+
+Sbjct  123  VEMHLKQIEIKKFKYGIEEHGKVKMRGGLLRTYIISILFKSVFEVAFLLIQWYIY-GFSL  181
+
+Query  223  QRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y   +
+Sbjct  182  SAVYTCKRDPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYAFFK  234
+
+
+>Q6S9C0.3 RecName: Full=Gap junction alpha-1 protein; AltName: 
+Full=Connexin-43; Short=Cx43 [Canis lupus familiaris]
+Length=382
+
+ Score = 200 bits (509),  Expect = 2e-56, Method: Compositional matrix adjust.
+ Identities = 103/232 (44%), Positives = 141/232 (61%), Gaps = 19/232 (8%)
+
+Query  62   WGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCKN  121
+            W  L  +LG V  +S + GK+WL+VLFIFRI++L  A +  WGDEQ+ F CNT QPGC+N
+Sbjct  4    WSALAKLLGKVQAYSPAGGKVWLSVLFIFRILLLGTAVESAWGDEQSAFRCNTQQPGCEN  63
+
+Query  122  VCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIK-----------GEI  170
+            VCYD  FPISH+R W LQ+IFVS P LL   HV Y   ++++   K             +
+Sbjct  64   VCYDKSFPISHVRFWVLQIIFVSVPTLLYLAHVFYVMRKEEKLNKKEEELKVAQTDGANV  123
+
+Query  171  KSEFKDIEEIKTQ-------KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQ  223
+                K IE  K +       KV++ G L  TY  SI F+ +FE AF+ + + +Y GFS+ 
+Sbjct  124  DMHLKQIEIKKFKYGIEEHGKVKMRGGLLRTYIISILFKSVFEVAFLLIQWYIY-GFSLS  182
+
+Query  224  RLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+             +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS + + LN+ EL Y+  +
+Sbjct  183  AVYTCKREPCPHQVDCFLSRPTEKTIFIIFMLVVSLVSLALNIIELFYVFFK  234
+
+
+>P28233.1 RecName: Full=Gap junction alpha-6 protein; AltName: 
+Full=Connexin-33; Short=Cx33 [Rattus norvegicus]
+Length=286
+
+ Score = 196 bits (497),  Expect = 1e-55, Method: Compositional matrix adjust.
+ Identities = 104/236 (44%), Positives = 141/236 (60%), Gaps = 24/236 (10%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L  +L  V  +ST+ GK+W+ VLFIFRI++L  A +  W DEQ +F CNT QPGC+
+Sbjct  3    DWSALHQLLEKVQPYSTAGGKVWIKVLFIFRILLLGTAIESAWSDEQFEFHCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEK-------------------  161
+            NVCYD  FPISH+RLW LQ+IFVS P LL   HV Y   +                    
+Sbjct  63   NVCYDQAFPISHVRLWVLQVIFVSVPTLLHLAHVYYVIRQNEKLKKQEEEELKVAHFNGA  122
+
+Query  162  --KRKFIKGEIKSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDG  219
+              +R+  K   K      +E   +K+R  G L  TY +SIFF+ +FE AF+ + + +Y G
+Sbjct  123  SGERRLQKHTGKHIKCGSKEHGNRKMR--GRLLLTYMASIFFKSVFEVAFLLIQWYLY-G  179
+
+Query  220  FSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+            F++  +  C   PCP+ VDCF+SRPTEKT+F +FM+ VS +  +LNV EL Y+L +
+Sbjct  180  FTLSAVYICEQSPCPHRVDCFLSRPTEKTIFILFMLVVSMVSFVLNVIELFYVLFK  235
+
+
+>P51916.3 RecName: Full=Gap junction Cx32.7 protein; AltName: 
+Full=Connexin-32.7 [Micropogonias undulatus]
+Length=282
+
+ Score = 191 bits (484),  Expect = 6e-54, Method: Compositional matrix adjust.
+ Identities = 97/228 (43%), Positives = 138/228 (61%), Gaps = 14/228 (6%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            +W  L  +L  V  HST IGK+WLTVLF+FRI++L   A  VWGDEQ+DFVCNT QPGC+
+Sbjct  3    EWDLLGRLLDKVQSHSTVIGKVWLTVLFVFRILVLRTGADRVWGDEQSDFVCNTQQPGCE  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEEI  180
+            NVCYD  FPISH+R W LQ+I V+TP LL   HV +  H +K+   + + ++E  D   +
+Sbjct  63   NVCYDLAFPISHVRFWFLQIIAVATPKLLYLGHVLHVIHAEKKMKERMKKQAELDDQTNL  122
+
+Query  181  -------------KTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVK  227
+                          + K+ I G L  +Y   +  ++I E  F+   Y +Y GF++     
+Sbjct  123  FLRKAYKVPKYTKSSGKISIRGRLLRSYVYHLVAKIILEVLFIVGQYFLY-GFTLDTRYV  181
+
+Query  228  CNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+            C  +PCP+ VDCF+SRPTEK+V   FM+  + + + L++ EL YL ++
+Sbjct  182  CTRFPCPHKVDCFLSRPTEKSVIIWFMLVAAFVSLFLSLVELFYLCVK  229
+
+
+>P36382.3 RecName: Full=Gap junction alpha-5 protein; AltName: 
+Full=Connexin-40; Short=Cx40 [Homo sapiens]
+Length=358
+
+ Score = 190 bits (483),  Expect = 6e-53, Method: Compositional matrix adjust.
+ Identities = 99/210 (47%), Positives = 129/210 (61%), Gaps = 17/210 (8%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DW  L   L  V+KHST +GK+WLTVLFIFR+++L  AA+  WGDEQADF C+T+QPGC+
+Sbjct  3    DWSFLGNFLEEVHKHSTVVGKVWLTVLFIFRMLVLGTAAESSWGDEQADFRCDTIQPGCQ  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR-RHEKKRKF--------IKGEIK  171
+            NVCYD  FPISHIR W LQ+IFVSTP+L+   H  +  R ++KRK         ++G   
+Sbjct  63   NVCYDQAFPISHIRYWVLQIIFVSTPSLVYMGHAMHTVRMQEKRKLREAERAKEVRGSGS  122
+
+Query  172  SEFKDIE-------EIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQR  224
+             E+   E       E    ++ ++G+L  TY  SI  R   E  F+   Y +Y G  +  
+Sbjct  123  YEYPVAEKAELSCWEEGNGRIALQGTLLNTYVCSILIRTTMEVGFIVGQYFIY-GIFLTT  181
+
+Query  225  LVKCNAWPCPNTVDCFVSRPTEKTVFTVFM  254
+            L  C   PCP+ V+C+VSRPTEK VF VFM
+Sbjct  182  LHVCRRSPCPHPVNCYVSRPTEKNVFIVFM  211
+
+
+>Q7ZXS7.1 RecName: Full=Gap junction gamma-1 protein; AltName: 
+Full=Gap junction alpha-7 protein [Xenopus laevis]
+Length=377
+
+ Score = 184 bits (467),  Expect = 2e-50, Method: Compositional matrix adjust.
+ Identities = 101/255 (40%), Positives = 141/255 (55%), Gaps = 41/255 (16%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M W  L  +L  +N HST +GKIWLTVL IFRI++  V  + ++ DEQ+ F CNT QPGC
+Sbjct  1    MSWSFLTRLLEEINNHSTFVGKIWLTVLIIFRIVLTAVGGESIYYDEQSKFTCNTHQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALL---VAMH-VAYRRHEKKRKFIKGEIKSE--  173
+            +NVCYD + P+SH+R W  Q+I ++TP+++    AMH +A +  E+ R+  K + K    
+Sbjct  61   ENVCYDAFAPLSHVRFWVFQIILITTPSIMYLGFAMHRIARQPDEQIRRLEKTKSKKRAP  120
+
+Query  174  ------FKDIEEI---------------------KTQKVRIEG-------SLWWTYTSSI  199
+                   +D EE                      K  K + +G        L   Y   +
+Sbjct  121  IIHRGAMRDYEEAEDNQEEDPMICEEEEPEKDSEKGDKKKHDGRRRIKQDGLMKVYVLQL  180
+
+Query  200  FFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSG  259
+             FR +FE  F+   YV+Y GF +     C+  PCP+TVDCFVSRPTEKT+F + M AVS 
+Sbjct  181  LFRSVFEVGFLMGQYVLY-GFEVIPFFVCSRNPCPHTVDCFVSRPTEKTIFLLIMYAVSA  239
+
+Query  260  ICILLNVTELCYLLI  274
+            +C+ LN+ EL +L I
+Sbjct  240  LCLFLNLCELFHLGI  254
+
+
+>Q6NZH5.1 RecName: Full=Gap junction gamma-1 protein; AltName: 
+Full=Gap junction alpha-7 protein [Xenopus tropicalis]
+Length=377
+
+ Score = 184 bits (466),  Expect = 2e-50, Method: Compositional matrix adjust.
+ Identities = 99/255 (39%), Positives = 140/255 (55%), Gaps = 41/255 (16%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M W  L  +L  +N HST +GK+WLTVL IFRI++  V  + ++ DEQ+ F CNT QPGC
+Sbjct  1    MSWSFLTRLLEEINNHSTFVGKVWLTVLIIFRIVLTAVGGESIYYDEQSKFTCNTQQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALL---VAMH-------VAYRRHEKKRKFIKGE  169
+            +NVCYD + P+SH+R W  Q+I ++TP+++    AMH       +  RR EK +   +  
+Sbjct  61   ENVCYDAFAPLSHVRFWVFQIILITTPSIMYLGFAMHRIARQPEMQIRRSEKTKSKKRAP  120
+
+Query  170  I--KSEFKDIEEI---------------------KTQKVRIEG-------SLWWTYTSSI  199
+            I  +   +D EE                      K  K + +G        L   Y   +
+Sbjct  121  IIHRGAMRDYEEAEDNQEEDPMICEEEEPEKDSEKGDKKKHDGRRRIKQDGLMKVYVLQL  180
+
+Query  200  FFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSG  259
+             FR +FE  F+   Y++Y GF +     C+  PCP+TVDCFVSRPTEKT+F + M AVS 
+Sbjct  181  LFRSVFEVGFLMGQYILY-GFEVIPFFVCSRKPCPHTVDCFVSRPTEKTIFLLIMYAVSA  239
+
+Query  260  ICILLNVTELCYLLI  274
+            +C+ LN+ EL +L I
+Sbjct  240  LCLFLNLCELFHLGI  254
+
+
+>P69998.1 RecName: Full=Gap junction delta-2 protein; AltName: 
+Full=Connexin-35; Short=Cx35; AltName: Full=Gap junction alpha-9 
+protein [Leucoraja erinacea] P69999.1 RecName: Full=Gap 
+junction delta-2 protein; AltName: Full=Connexin-35; Short=Cx35; 
+AltName: Full=Gap junction alpha-9 protein [Leucoraja 
+ocellata]
+Length=302
+
+ Score = 180 bits (456),  Expect = 8e-50, Method: Compositional matrix adjust.
+ Identities = 99/254 (39%), Positives = 143/254 (56%), Gaps = 43/254 (17%)
+
+Query  61   DWGTLQTIL-GGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            +W  L+ +L   V +HST IG+I LTV+ IFRI+++ +  + V+ DEQ  FVCNTLQPGC
+Sbjct  3    EWTILERLLEAAVQQHSTMIGRILLTVVVIFRILVVAIVGETVYDDEQTMFVCNTLQPGC  62
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPAL---LVAMHVAYRRHE-------------KKR  163
+               CYD  FPISHIR W  Q+I V TP+L     ++H + ++ E             KKR
+Sbjct  63   NQACYDKAFPISHIRYWVFQIIMVCTPSLCFITYSVHQSSKQRERQYSTVFITLDKDKKR  122
+
+Query  164  K-----------------FIKGEIKSEFKDIEEI--------KTQKVRIEGSLWWTYTSS  198
+            +                 F   E++S+F +++E+        K  K+R +  +   Y   
+Sbjct  123  EDNKIKNTTVNGVLQNSEFFTKEMQSDFLEVKEMQNSAARNSKMSKIRRQEGISRFYIIQ  182
+
+Query  199  IFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVS  258
+            + FR   E  F+   Y +Y GF +  + +CN +PC   V+C+VSRPTEKTVF VFM AVS
+Sbjct  183  VVFRNALEIGFLMGQYFLY-GFKVPSMYECNRYPCVKMVECYVSRPTEKTVFLVFMFAVS  241
+
+Query  259  GICILLNVTELCYL  272
+            G+C++LN+ EL +L
+Sbjct  242  GLCVILNLAELNHL  255
+
+
+>Q92052.1 RecName: Full=Gap junction gamma-1 protein; AltName: 
+Full=Connexin-43.4; Short=Cx43.4; AltName: Full=Gap junction 
+alpha-7 protein [Danio rerio]
+Length=380
+
+ Score = 177 bits (449),  Expect = 6e-48, Method: Compositional matrix adjust.
+ Identities = 99/250 (40%), Positives = 140/250 (56%), Gaps = 38/250 (15%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M W  L  +L  ++ HST +GKIWLT+  IFRI++ VV  + ++ DEQ+ FVCNT QPGC
+Sbjct  1    MSWSFLTRLLDEISNHSTFVGKIWLTLFIIFRIVLTVVGGESIYYDEQSKFVCNTQQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALL---VAMH-------VAYRRHEKK-------  162
+            +NVCYD + P+SH+R W  Q+I ++TP ++    AMH       V YR   +K       
+Sbjct  61   ENVCYDAFAPLSHVRFWVFQIILITTPTIMYLGFAMHKIARSNDVEYRPVNRKRMPMINR  120
+
+Query  163  ---RKFIKGEIKSEFKD--IEEIKTQK--------VRIEG-------SLWWTYTSSIFFR  202
+               R + + E   E     +EEI  +K        V+ +G        L   Y   +  R
+Sbjct  121  GRNRDYEEAEDNGEEDPMIMEEIVPEKEKAPEKSAVKHDGRRRIKRDGLMKVYILQLLSR  180
+
+Query  203  VIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSGICI  262
+            +IFE  F++  Y++Y GF +     C   PCP+TVDCFVSRPTEKT+F + M AVS +C+
+Sbjct  181  IIFEVGFLFGQYILY-GFEVAPSYVCTRSPCPHTVDCFVSRPTEKTIFLLIMYAVSCLCL  239
+
+Query  263  LLNVTELCYL  272
+             L V E+ +L
+Sbjct  240  SLTVLEILHL  249
+
+
+>A4GG66.1 RecName: Full=Gap junction gamma-1 protein; AltName: 
+Full=Connexin-45; Short=Cx45; AltName: Full=Gap junction alpha-7 
+protein [Rattus norvegicus] P28229.1 RecName: Full=Gap 
+junction gamma-1 protein; AltName: Full=Connexin-45; Short=Cx45; 
+AltName: Full=Gap junction alpha-7 protein [Mus musculus] 
+Q6PYT3.1 RecName: Full=Gap junction gamma-1 protein; AltName: 
+Full=Connexin-45; Short=Cx45; AltName: Full=Gap junction 
+alpha-7 protein [Mesocricetus auratus] Q6R4A8.1 RecName: 
+Full=Gap junction gamma-1 protein; AltName: Full=Connexin-45; 
+Short=Cx45; AltName: Full=Gap junction alpha-7 protein [Cricetulus 
+griseus]
+Length=396
+
+ Score = 173 bits (438),  Expect = 3e-46, Method: Compositional matrix adjust.
+ Identities = 92/254 (36%), Positives = 142/254 (56%), Gaps = 42/254 (17%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M W  L  +L  ++ HST +GKIWLTVL +FRI++  V  + ++ DEQ+ FVCNT QPGC
+Sbjct  1    MSWSFLTRLLEEIHNHSTFVGKIWLTVLIVFRIVLTAVGGESIYYDEQSKFVCNTEQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALL---VAMH-VAYRRHEKKRK-----------  164
+            +NVCYD + P+SH+R W  Q+I V+TP+++    A+H +A   H +  K           
+Sbjct  61   ENVCYDAFAPLSHVRFWVFQIILVATPSVMYLGYAIHKIAKMEHGEADKKAARSKPYAMR  120
+
+Query  165  --------------------FIKGEIKSEFKDIEEIKTQ-----KVRI-EGSLWWTYTSS  198
+                                + + E++SE ++ E+ + +     + RI E  L   Y   
+Sbjct  121  WKQHRALEETEEDHEEDPMMYPEMELESEKENKEQSQPKPKHDGRRRIREDGLMKIYVLQ  180
+
+Query  199  IFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVS  258
+            +  R +FE  F+   Y +Y GF +     C+  PCP+ +DCF+SRPTEKT+F + M  V+
+Sbjct  181  LLARTVFEVGFLIGQYFLY-GFQVHPFYVCSRLPCPHKIDCFISRPTEKTIFLLIMYGVT  239
+
+Query  259  GICILLNVTELCYL  272
+            G+C+LLN+ E+ +L
+Sbjct  240  GLCLLLNIWEMLHL  253
+
+
+>A4GVD1.1 RecName: Full=Gap junction gamma-1 protein; AltName: 
+Full=Connexin-45; Short=Cx45; AltName: Full=Gap junction alpha-7 
+protein [Sus scrofa]
+Length=396
+
+ Score = 172 bits (437),  Expect = 3e-46, Method: Compositional matrix adjust.
+ Identities = 92/254 (36%), Positives = 143/254 (56%), Gaps = 42/254 (17%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M W  L  +L  ++ HST +GKIWLTVL +FRI++  V  + ++ DEQ+ FVCNT QPGC
+Sbjct  1    MSWSFLTRLLEEIHNHSTFVGKIWLTVLIVFRIVLTAVGGESIYYDEQSKFVCNTEQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALL---VAMH-VAYRRHEKKRK-----------  164
+            +NVCYD + P+SH+R W  Q+I V+TP+++    A+H +A   H +  K           
+Sbjct  61   ENVCYDAFAPLSHVRFWVFQIILVATPSVMYLGYAIHKIAKMEHGEADKKAARSKPYAMR  120
+
+Query  165  --------------------FIKGEIKSEFKDIEEIKTQ-----KVRI-EGSLWWTYTSS  198
+                                + + E++SE ++ E+ +++     + RI E  L   Y   
+Sbjct  121  WKQHRALEETEEDHEEDPMMYPEMELESEKENKEQNQSKPKHDGRRRIREDGLMKIYVLQ  180
+
+Query  199  IFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVS  258
+            +  R +FE  F+   Y +Y GF +     C+  PCP+ +DCF+SRPTEKT+F + M  V+
+Sbjct  181  LLARTMFEVGFLIGQYFLY-GFQVHPFYVCSRVPCPHKIDCFISRPTEKTIFLLIMYGVT  239
+
+Query  259  GICILLNVTELCYL  272
+            G+C+LLN+ E+ +L
+Sbjct  240  GLCLLLNIWEMLHL  253
+
+
+>Q2HJ66.1 RecName: Full=Gap junction gamma-1 protein; AltName: 
+Full=Gap junction alpha-7 protein [Bos taurus]
+Length=396
+
+ Score = 172 bits (436),  Expect = 5e-46, Method: Compositional matrix adjust.
+ Identities = 91/254 (36%), Positives = 142/254 (56%), Gaps = 42/254 (17%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M W  L  +L  ++ HST +GKIWLTVL +FRI++  V  + ++ DEQ+ FVCNT QPGC
+Sbjct  1    MSWSFLTRLLEEIHNHSTFVGKIWLTVLIVFRIVLTAVGGESIYYDEQSKFVCNTEQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALL---VAMH-VAYRRHEKKRK-----------  164
+            +NVCYD + P+SH+R W  Q+I V+TP+++    A+H +A   H    K           
+Sbjct  61   ENVCYDAFAPLSHVRFWVFQIILVATPSVMYLGYAIHKIAKMEHGDADKKAARSKPYAMR  120
+
+Query  165  --------------------FIKGEIKSEFKDIEEIKTQ-----KVRI-EGSLWWTYTSS  198
+                                + + E++SE ++ ++ +++     + RI E  L   Y   
+Sbjct  121  WKQHRALEETEEDHEEDPMMYPEMELESEKENKDQNQSKPKHDGRRRIREDGLMKIYVLQ  180
+
+Query  199  IFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVS  258
+            +  R +FE  F+   Y +Y GF +     C+  PCP+ +DCF+SRPTEKT+F + M  V+
+Sbjct  181  LLARTVFEVGFLVGQYFLY-GFQVHPFYVCSRLPCPHKIDCFISRPTEKTIFLLIMYGVT  239
+
+Query  259  GICILLNVTELCYL  272
+            G+C+LLN+ E+ +L
+Sbjct  240  GLCLLLNIWEMLHL  253
+
+
+>P36383.2 RecName: Full=Gap junction gamma-1 protein; AltName: 
+Full=Connexin-45; Short=Cx45; AltName: Full=Gap junction alpha-7 
+protein [Homo sapiens]
+Length=396
+
+ Score = 172 bits (435),  Expect = 6e-46, Method: Compositional matrix adjust.
+ Identities = 91/254 (36%), Positives = 142/254 (56%), Gaps = 42/254 (17%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M W  L  +L  ++ HST +GKIWLTVL +FRI++  V  + ++ DEQ+ FVCNT QPGC
+Sbjct  1    MSWSFLTRLLEEIHNHSTFVGKIWLTVLIVFRIVLTAVGGESIYYDEQSKFVCNTEQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALL---VAMH-VAYRRHEKKRK-----------  164
+            +NVCYD + P+SH+R W  Q+I V+TP+++    A+H +A   H +  K           
+Sbjct  61   ENVCYDAFAPLSHVRFWVFQIILVATPSVMYLGYAIHKIAKMEHGEADKKAARSKPYAMR  120
+
+Query  165  --------------------FIKGEIKSEFKDIEEIKTQ-----KVRI-EGSLWWTYTSS  198
+                                + + E++S+ ++ E+ + +     + RI E  L   Y   
+Sbjct  121  WKQHRALEETEEDNEEDPMMYPEMELESDKENKEQSQPKPKHDGRRRIREDGLMKIYVLQ  180
+
+Query  199  IFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVS  258
+            +  R +FE  F+   Y +Y GF +     C+  PCP+ +DCF+SRPTEKT+F + M  V+
+Sbjct  181  LLARTVFEVGFLIGQYFLY-GFQVHPFYVCSRLPCPHKIDCFISRPTEKTIFLLIMYGVT  239
+
+Query  259  GICILLNVTELCYL  272
+            G+C+LLN+ E+ +L
+Sbjct  240  GLCLLLNIWEMLHL  253
+
+
+>P28228.1 RecName: Full=Gap junction gamma-1 protein; AltName: 
+Full=Connexin-45; Short=Cx45; AltName: Full=Gap junction alpha-7 
+protein [Canis lupus familiaris]
+Length=396
+
+ Score = 171 bits (433),  Expect = 1e-45, Method: Compositional matrix adjust.
+ Identities = 92/254 (36%), Positives = 140/254 (55%), Gaps = 42/254 (17%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M W  L  +L  ++ HST +GKIWLTVL  FRI +  V  + ++ DEQ+ FVCNT QPGC
+Sbjct  1    MSWSFLTRLLEEIHNHSTFVGKIWLTVLIAFRIALTAVGGESIYYDEQSKFVCNTEQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALL---VAMH-VAYRRHEKKRK-----------  164
+            +NVCYD + P+SH+R W  Q+I V+TP+++    A+H +A   H +  K           
+Sbjct  61   ENVCYDAFAPLSHVRFWVFQIILVATPSVMYLGYAIHKIAKMEHGEADKKAARSKPYAMR  120
+
+Query  165  --------------------FIKGEIKSEFKDIEEIKTQ-----KVRI-EGSLWWTYTSS  198
+                                + + E++SE ++ E+ + +     + RI E  L   Y   
+Sbjct  121  WKQHRALEETEEDHEEDPMMYPEMELESEKENKEQNQPKPKHDGRRRIREDGLMKIYVLQ  180
+
+Query  199  IFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVS  258
+            +  R +FE  F+   Y +Y GF +     C+  PCP+ +DCF+SRPTEKT+F + M  V+
+Sbjct  181  LLARTVFEVGFLIGQYFLY-GFQVHPFYVCSRLPCPHKIDCFISRPTEKTIFLLIMYGVT  239
+
+Query  259  GICILLNVTELCYL  272
+            G+C+LLN+ E+ +L
+Sbjct  240  GLCLLLNIWEMLHL  253
+
+
+>P18861.1 RecName: Full=Gap junction gamma-1 protein; AltName: 
+Full=Connexin-45; Short=Cx45; AltName: Full=Gap junction alpha-7 
+protein [Gallus gallus]
+Length=394
+
+ Score = 168 bits (426),  Expect = 1e-44, Method: Compositional matrix adjust.
+ Identities = 92/255 (36%), Positives = 138/255 (54%), Gaps = 43/255 (17%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M W  L  +L  ++ HST +GKIWL+VL +FRI++  V  + ++ DEQ+ FVCNT QPGC
+Sbjct  1    MSWSFLTRLLEEIHNHSTFVGKIWLSVLIVFRIVLTAVGGESIYYDEQSKFVCNTEQPGC  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALL---VAMHVAYRRHEK---KRKFIKG-----  168
+            +NVCYD + P+SH+R W  Q+I V+TP+++    A+H   R  E     R+F        
+Sbjct  61   ENVCYDAFAPLSHVRFWVFQIILVATPSVMYLGYAIHKIARMVEHSDVDRRFRSKSFSTR  120
+
+Query  169  ------------------------EIKSEFKDIEEIKTQKVRIEG-------SLWWTYTS  197
+                                    E++SE ++ E+    K + +G        L   Y  
+Sbjct  121  WKQHRGLEEAEDDHEEDPMMYPEIELESERENKEQQPPAKAKHDGRRRIREDGLMRIYVL  180
+
+Query  198  SIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAV  257
+             +  R  FE  F+   Y++Y GF +  +  C+  PCP+ +DCF+SRPTEKT+F + M  V
+Sbjct  181  QLLVRATFEVGFLIGQYLLY-GFEVSPVFVCSRKPCPHKIDCFISRPTEKTIFLLIMYGV  239
+
+Query  258  SGICILLNVTELCYL  272
+            S +C+LLNV E+ +L
+Sbjct  240  SCMCLLLNVWEMLHL  254
+
+
+>O70610.1 RecName: Full=Gap junction delta-2 protein; AltName: 
+Full=Connexin-36; Short=Cx36; AltName: Full=Gap junction alpha-9 
+protein [Rattus norvegicus]
+Length=321
+
+ Score = 165 bits (418),  Expect = 3e-44, Method: Compositional matrix adjust.
+ Identities = 99/274 (36%), Positives = 137/274 (50%), Gaps = 63/274 (23%)
+
+Query  61   DWGTLQTIL-GGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            +W  L+ +L   V +HST IG+I LTV+ IFRI+I+ +  + V+ DEQ  FVCNTLQPGC
+Sbjct  3    EWTILERLLEAAVQQHSTMIGRILLTVVVIFRILIVAIVGETVYDDEQTMFVCNTLQPGC  62
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPAL---LVAMHVAYRRHEKKRKFIKGEIKSE---  173
+               CYD  FPISHIR W  Q+I V TP+L     ++H + ++ E++   +   +  +   
+Sbjct  63   NQACYDRAFPISHIRYWVFQIIMVCTPSLCFITYSVHQSAKQRERRYSTVFLALDRDPAE  122
+
+Query  174  --------------FKDIEEIKTQKVRIEGSLWWTYTSS---------------------  198
+                              E+ K Q   + G L  T T+S                     
+Sbjct  123  SIGGPGGTGGGGSGGSKREDKKLQNAIVNGVLQNTETTSKETEPDCLEVKELAPHPSGLR  182
+
+Query  199  --------------------IFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVD  238
+                                + FR   E  F+   Y +Y GFS+  L +CN +PC   V+
+Sbjct  183  TAARSKLRRQEGISRFYIIQVVFRNALEIGFLVGQYFLY-GFSVPGLYECNRYPCIKEVE  241
+
+Query  239  CFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            C+VSRPTEKTVF VFM AVSGIC++LN+ EL +L
+Sbjct  242  CYVSRPTEKTVFLVFMFAVSGICVVLNLAELNHL  275
+
+
+>O54851.2 RecName: Full=Gap junction delta-2 protein; AltName: 
+Full=Connexin-36; Short=Cx36; AltName: Full=Gap junction alpha-9 
+protein [Mus musculus]
+Length=321
+
+ Score = 165 bits (418),  Expect = 3e-44, Method: Compositional matrix adjust.
+ Identities = 99/274 (36%), Positives = 137/274 (50%), Gaps = 63/274 (23%)
+
+Query  61   DWGTLQTIL-GGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            +W  L+ +L   V +HST IG+I LTV+ IFRI+I+ +  + V+ DEQ  FVCNTLQPGC
+Sbjct  3    EWTILERLLEAAVQQHSTMIGRILLTVVVIFRILIVAIVGETVYDDEQTMFVCNTLQPGC  62
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPAL---LVAMHVAYRRHEKKRKFIKGEIKSE---  173
+               CYD  FPISHIR W  Q+I V TP+L     ++H + ++ E++   +   +  +   
+Sbjct  63   NQACYDRAFPISHIRYWVFQIIMVCTPSLCFITYSVHQSAKQRERRYSTVFLALDRDPAE  122
+
+Query  174  --------------FKDIEEIKTQKVRIEGSLWWTYTSS---------------------  198
+                              E+ K Q   + G L  T T+S                     
+Sbjct  123  SIGGPGGTGGGGSGGSKREDKKLQNAIVNGVLQNTETTSKETEPDCLEVKELTPHPSGLR  182
+
+Query  199  --------------------IFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVD  238
+                                + FR   E  F+   Y +Y GFS+  L +CN +PC   V+
+Sbjct  183  TAARSKLRRQEGISRFYIIQVVFRNALEIGFLVGQYFLY-GFSVPGLYECNRYPCIKEVE  241
+
+Query  239  CFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            C+VSRPTEKTVF VFM AVSGIC++LN+ EL +L
+Sbjct  242  CYVSRPTEKTVFLVFMFAVSGICVVLNLAELNHL  275
+
+
+>Q91YD1.1 RecName: Full=Gap junction delta-3 protein; AltName: 
+Full=Connexin-30.2; Short=Cx30.2; AltName: Full=Gap junction 
+alpha-11 protein; AltName: Full=Gap junction chi-1 protein 
+[Mus musculus]
+Length=278
+
+ Score = 156 bits (394),  Expect = 2e-41, Method: Compositional matrix adjust.
+ Identities = 82/215 (38%), Positives = 117/215 (54%), Gaps = 6/215 (3%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            +W  L ++L  V   S  +G++WL ++ IFRI++L      V+ DEQ +FVCNTLQPGC+
+Sbjct  3    EWAFLGSLLDAVQLQSPLVGRLWLVIMLIFRILVLATVGGAVFEDEQEEFVCNTLQPGCR  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFK--DIE  178
+              CYD  FP+SH R W   ++ +S P +L    V Y  H+  ++    ++         E
+Sbjct  63   QTCYDRAFPVSHYRFWLFHILLLSAPPVLF---VIYSMHQASKEAGGAQLAPPCARGRAE  119
+
+Query  179  EIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVD  238
+               +            Y  S+  R++ E AF+    ++Y GF +     C   PCP+TVD
+Sbjct  120  APCSPCALRARRARRCYLLSVALRLLAELAFLGGQALLY-GFRVDPHYACAGPPCPHTVD  178
+
+Query  239  CFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLL  273
+            CFVSRPTEKTVF VF  AV  +  LL+V EL +LL
+Sbjct  179  CFVSRPTEKTVFVVFYFAVGLLSALLSVAELGHLL  213
+
+
+>Q29559.1 RecName: Full=Gap junction alpha-4 protein; AltName: 
+Full=Connexin-37; Short=Cx37 [Sus scrofa]
+Length=138
+
+ Score = 145 bits (366),  Expect = 1e-39, Method: Compositional matrix adjust.
+ Identities = 69/114 (61%), Positives = 85/114 (75%), Gaps = 3/114 (3%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            DWG L+ +L  V +HST +GKIWLTVLFIFRI+IL +A + VWGDEQ+DF CNT QPGC 
+Sbjct  1    DWGFLEKLLDQVQEHSTVVGKIWLTVLFIFRILILGLAGESVWGDEQSDFECNTAQPGCT  60
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAY--RRHEKKRKFIKGEIKS  172
+            NVCYD  FPISHI  W LQ +FVSTP L+   HV Y  RR E+ R+  +GE+++
+Sbjct  61   NVCYDQAFPISHIPYWVLQFLFVSTPTLVYLGHVIYLSRREERLRQ-KEGELRA  113
+
+
+>Q8N144.1 RecName: Full=Gap junction delta-3 protein; AltName: 
+Full=Connexin-31.9; Short=Cx31.9; AltName: Full=Gap junction 
+alpha-11 protein; AltName: Full=Gap junction chi-1 protein 
+[Homo sapiens]
+Length=294
+
+ Score = 150 bits (378),  Expect = 3e-39, Method: Compositional matrix adjust.
+ Identities = 82/215 (38%), Positives = 118/215 (55%), Gaps = 6/215 (3%)
+
+Query  61   DWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCK  120
+            +W  L ++L  V   S  +G++WL V+ IFRI++L      V+ DEQ +FVCNTLQPGC+
+Sbjct  3    EWAFLGSLLDAVQLQSPLVGRLWLVVMLIFRILVLATVGGAVFEDEQEEFVCNTLQPGCR  62
+
+Query  121  NVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFK-DIEE  179
+              CYD  FP+SH R W   ++ +S P +L    V Y  H   ++    E  ++    + E
+Sbjct  63   QTCYDRAFPVSHYRFWLFHILLLSAPPVLF---VVYSMHRAGKEAGGAEAAAQCAPGLPE  119
+
+Query  180  IKTQKVRIEGSLWW-TYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVD  238
+             +     +        Y  S+  R++ E  F+    ++Y GF +     C   PCP+TVD
+Sbjct  120  AQCAPCALRARRARRCYLLSVALRLLAELTFLGGQALLY-GFRVAPHFACAGPPCPHTVD  178
+
+Query  239  CFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLL  273
+            CFVSRPTEKTVF +F  AV  +  LL+V EL +LL
+Sbjct  179  CFVSRPTEKTVFVLFYFAVGLLSALLSVAELGHLL  213
+
+
+>Q8NFK1.1 RecName: Full=Gap junction gamma-3 protein; AltName: 
+Full=Connexin-30.2; Short=Cx30.2; AltName: Full=Connexin-31.3; 
+Short=Cx31.3; AltName: Full=Gap junction epsilon-1 protein 
+[Homo sapiens]
+Length=279
+
+ Score = 135 bits (341),  Expect = 2e-34, Method: Compositional matrix adjust.
+ Identities = 73/212 (34%), Positives = 116/212 (55%), Gaps = 8/212 (4%)
+
+Query  65   LQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCKNVCY  124
+            L+ +L   ++ ST +G++ L VL  FR+++L  +   V+GDEQ++FVC+T QPGCK  C+
+Sbjct  6    LRRLLAEESRRSTPVGRLLLPVLLGFRLVLLAASGPGVYGDEQSEFVCHTQQPGCKAACF  65
+
+Query  125  DHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEEIKTQK  184
+            D + P+S +R W  Q+I V+ P+ L      Y  H      + G+ K E + + + +   
+Sbjct  66   DAFHPLSPLRFWVFQVILVAVPSALYMGFTLY--HVIWHWELSGKGKEE-ETLIQGREGN  122
+
+Query  185  VRIEGS----LWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCF  240
+              + G+    L W Y + +  R++ E A + + Y +Y GF M     C   PC  ++ C 
+Sbjct  123  TDVPGAGSLRLLWAYVAQLGARLVLEGAALGLQYHLY-GFQMPSSFACRREPCLGSITCN  181
+
+Query  241  VSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            +SRP+EKT+F   M  VSG C+L    EL  L
+Sbjct  182  LSRPSEKTIFLKTMFGVSGFCLLFTFLELVLL  213
+
+
+>Q96KN9.1 RecName: Full=Gap junction delta-4 protein; AltName: 
+Full=Connexin-40.1; Short=Cx40.1 [Homo sapiens]
+Length=370
+
+ Score = 137 bits (345),  Expect = 4e-34, Method: Compositional matrix adjust.
+ Identities = 71/208 (34%), Positives = 112/208 (54%), Gaps = 15/208 (7%)
+
+Query  72   VNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCKNVCYDHYFPIS  131
+            +N + T +GK+W  +  + R++++V+A + V+ DEQ  FVCNTLQPGC NVCYD + P+S
+Sbjct  14   LNCNVTMVGKLWFVLTMLLRMLVIVLAGRPVYQDEQERFVCNTLQPGCANVCYDVFSPVS  73
+
+Query  132  HIRLWALQLIFVSTPALLVAMHVAY----------RRHEKKRKFIKGEIKSEFKDIEEIK  181
+            H+R W +Q + V  P+ + +++V +          RR    R+   G+ +      E   
+Sbjct  74   HLRFWLIQGVCVLLPSAVFSVYVLHRGATLAALGPRRCPDPREPASGQRRCPRPFGERGG  133
+
+Query  182  TQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFV  241
+             Q           Y   +  R + EAAF  + Y ++ GF   +   C   PC   VDC+V
+Sbjct  134  LQVPDFSAG----YIIHLLLRTLLEAAFGALHYFLF-GFLAPKKFPCTRPPCTGVVDCYV  188
+
+Query  242  SRPTEKTVFTVFMIAVSGICILLNVTEL  269
+            SRPTEK++  +F+ AVS +  LL + +L
+Sbjct  189  SRPTEKSLLMLFLWAVSALSFLLGLADL  216
+
+
+>Q9N0B3.2 RecName: Full=Gap junction delta-4 protein; AltName: 
+Full=Connexin-40.1; Short=Cx40.1 [Macaca fascicularis]
+Length=370
+
+ Score = 135 bits (341),  Expect = 2e-33, Method: Compositional matrix adjust.
+ Identities = 76/226 (34%), Positives = 118/226 (52%), Gaps = 18/226 (8%)
+
+Query  72   VNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCKNVCYDHYFPIS  131
+            +N + T  GK+W  +  + R++++V+A + V+ DEQ  FVCNTLQPGC NVCYD + P+S
+Sbjct  14   LNCNVTMXGKLWFVLTMLLRMLVIVLAGRPVYQDEQERFVCNTLQPGCANVCYDVFSPVS  73
+
+Query  132  HIRLWALQLIFVSTPALLVAMHVAY----------RRHEKKRKFIKGEIKSEFKDIEEIK  181
+            H+R W +Q + V  P+ + +++V +          RR  + R    G+ +      E   
+Sbjct  74   HLRFWLIQGVCVLLPSAVFSVYVLHRGATLAALGPRRCPEPRDTASGQRRCPGSCRERGG  133
+
+Query  182  TQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFV  241
+             +           Y   +  R + EAAF  + Y+++ GF       C   PC   VDC+V
+Sbjct  134  LEVPDFSAG----YIIHLLLRTLLEAAFGALNYLLF-GFLAPNKFPCTRPPCTGVVDCYV  188
+
+Query  242  SRPTEKTVFTVFMIAVSGICILLNVTEL-CYL--LIRYCSGKSKKP  284
+            SRPTEK++  +F+ AVS +  LL + +L C L  L+R   G    P
+Sbjct  189  SRPTEKSLLMLFLWAVSALSFLLGLADLVCSLRRLMRRRPGPPTSP  234
+
+
+>Q921C1.2 RecName: Full=Gap junction gamma-3 protein; AltName: 
+Full=Connexin-29; Short=Cx29; AltName: Full=Gap junction epsilon-1 
+protein [Mus musculus]
+Length=269
+
+ Score = 130 bits (328),  Expect = 1e-32, Method: Compositional matrix adjust.
+ Identities = 72/219 (33%), Positives = 113/219 (52%), Gaps = 21/219 (10%)
+
+Query  65   LQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCKNVCY  124
+            L+ +L   ++HST +G+  L +L  FR++ILV +   V+G+++ +F+C+  QPGCK +CY
+Sbjct  17   LRQLLAQESQHSTPVGRFLLPMLMGFRLLILVSSGPGVFGNDENEFICHLGQPGCKTICY  76
+
+Query  125  DHYFPISHIRLWALQLIFVSTPALLVAMHVAY-----------RRHEKKRKFIKGEIKSE  173
+            D + P+S +R WA Q+I ++ P+ +      Y              E++ +  KG+    
+Sbjct  77   DVFRPLSPLRFWAFQVILMAVPSAIYVAFTLYHVIGYWEVPGKENKEQETQISKGD---H  133
+
+Query  174  FKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPC  233
+             KD+   K+ K      L W Y + +  R+  E A + V Y +Y GF M     C   PC
+Sbjct  134  SKDVSGAKSLK------LLWAYVAHLGVRLALEGAALGVQYNLY-GFKMSSTFICREDPC  186
+
+Query  234  PNTVDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+              +  CF S P+EKT+F   M  +SG C L    EL  L
+Sbjct  187  IGSTTCFQSHPSEKTIFLNIMFGISGACFLFIFLELALL  225
+
+
+>Q8BSD4.1 RecName: Full=Gap junction delta-4 protein; AltName: 
+Full=Connexin-39; Short=Cx39 [Mus musculus]
+Length=364
+
+ Score = 119 bits (297),  Expect = 8e-28, Method: Compositional matrix adjust.
+ Identities = 68/204 (33%), Positives = 114/204 (56%), Gaps = 17/204 (8%)
+
+Query  72   VNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGCKNVCYDHYFPIS  131
+            +N + T +G IWL V  + R++++V+A   ++ DEQ  F+CNTLQPGC NVCYD + P+S
+Sbjct  14   LNCNVTIMGMIWLIVEVLLRMLVVVLAGSPIYEDEQERFICNTLQPGCANVCYDLFSPVS  73
+
+Query  132  HIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEEIKTQKVRIEGSL  191
+             +R W +Q + +  P+++   +  +R    K   + G  + +  D+              
+Sbjct  74   PLRFWLVQSLALLLPSVVFGTYTLHRG--AKLAAVGGACRPQVPDLST------------  119
+
+Query  192  WWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEKTVFT  251
+               Y   +  R++ EA   ++ Y ++ GFS+   V C+  PC   VDC+VSRPTEK++  
+Sbjct  120  --AYLVHLLLRMLLEAGLAFLHYFLF-GFSVPARVSCSHVPCSGAVDCYVSRPTEKSLLI  176
+
+Query  252  VFMIAVSGICILLNVTELCYLLIR  275
+            +F  AVS +  LL++ +L ++L R
+Sbjct  177  LFFWAVSALSFLLSLADLLWILPR  200
+
+
+>Q5T442.1 RecName: Full=Gap junction gamma-2 protein; AltName: 
+Full=Connexin-46.6; Short=Cx46.6; AltName: Full=Connexin-47; 
+Short=Cx47; AltName: Full=Gap junction alpha-12 protein [Homo 
+sapiens]
+Length=439
+
+ Score = 115 bits (288),  Expect = 4e-26, Method: Compositional matrix adjust.
+ Identities = 48/105 (46%), Positives = 69/105 (66%), Gaps = 3/105 (3%)
+
+Query  59   KMDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPG  118
+             M W  L  +L  ++ HST +GK+WLTVL +FRI++  V  + ++ DEQA F CNT QPG
+Sbjct  3    NMSWSFLTRLLEEIHNHSTFVGKVWLTVLVVFRIVLTAVGGEAIYSDEQAKFTCNTRQPG  62
+
+Query  119  CKNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKR  163
+            C NVCYD + P+SH+R W  Q++ +STP++   M++ Y  H   R
+Sbjct  63   CDNVCYDAFAPLSHVRFWVFQIVVISTPSV---MYLGYAVHRLAR  104
+
+
+ Score = 69.3 bits (168),  Expect = 4e-11, Method: Compositional matrix adjust.
+ Identities = 40/90 (44%), Positives = 59/90 (66%), Gaps = 2/90 (2%)
+
+Query  183  QKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVS  242
+            ++++ EG L   Y + +  R  FE AF+   Y++Y GF ++    C+  PCP+ VDCFVS
+Sbjct  202  RRIQREG-LMRVYVAQLVARAAFEVAFLVGQYLLY-GFEVRPFFPCSRQPCPHVVDCFVS  259
+
+Query  243  RPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            RPTEKTVF + M  VS +C+LLN+ E+ +L
+Sbjct  260  RPTEKTVFLLVMYVVSCLCLLLNLCEMAHL  289
+
+
+>Q8BQU6.2 RecName: Full=Gap junction gamma-2 protein; AltName: 
+Full=Connexin-47; Short=Cx47; AltName: Full=Gap junction alpha-12 
+protein [Mus musculus]
+Length=440
+
+ Score = 115 bits (287),  Expect = 5e-26, Method: Compositional matrix adjust.
+ Identities = 47/105 (45%), Positives = 69/105 (66%), Gaps = 3/105 (3%)
+
+Query  59   KMDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPG  118
+             M W  L  +L  ++ HST +GK+WLTVL +FRI++  V  + ++ DEQ+ F CNT QPG
+Sbjct  3    NMSWSFLTRLLEEIHNHSTFVGKVWLTVLVVFRIVLTAVGGESIYSDEQSKFTCNTRQPG  62
+
+Query  119  CKNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKR  163
+            C NVCYD + P+SH+R W  Q++ +STP++   M++ Y  H   R
+Sbjct  63   CDNVCYDAFAPLSHVRFWVFQIVVISTPSV---MYLGYAVHRLAR  104
+
+
+ Score = 69.3 bits (168),  Expect = 5e-11, Method: Compositional matrix adjust.
+ Identities = 40/90 (44%), Positives = 58/90 (64%), Gaps = 2/90 (2%)
+
+Query  183  QKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVS  242
+            ++++ EG L   Y + +  R  FE AF+   Y++Y GF +     C+  PCP+ VDCFVS
+Sbjct  201  RRIQREG-LMRVYVAQLVVRAAFEVAFLVGQYLLY-GFEVPPFFACSRQPCPHVVDCFVS  258
+
+Query  243  RPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            RPTEKTVF + M  VS +C+LLN+ E+ +L
+Sbjct  259  RPTEKTVFLLVMYVVSCLCLLLNLCEMAHL  288
+
+
+>Q80XF7.2 RecName: Full=Gap junction gamma-2 protein; AltName: 
+Full=Connexin-47; Short=Cx47; AltName: Full=Gap junction alpha-12 
+protein [Rattus norvegicus]
+Length=440
+
+ Score = 115 bits (287),  Expect = 6e-26, Method: Compositional matrix adjust.
+ Identities = 47/105 (45%), Positives = 69/105 (66%), Gaps = 3/105 (3%)
+
+Query  59   KMDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPG  118
+             M W  L  +L  ++ HST +GK+WLTVL +FRI++  V  + ++ DEQ+ F CNT QPG
+Sbjct  3    NMSWSFLTRLLEEIHNHSTFVGKVWLTVLVVFRIVLTAVGGESIYSDEQSKFTCNTRQPG  62
+
+Query  119  CKNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKR  163
+            C NVCYD + P+SH+R W  Q++ +STP++   M++ Y  H   R
+Sbjct  63   CDNVCYDAFAPLSHVRFWVFQIVVISTPSV---MYLGYAVHRLAR  104
+
+
+ Score = 68.9 bits (167),  Expect = 6e-11, Method: Compositional matrix adjust.
+ Identities = 40/90 (44%), Positives = 58/90 (64%), Gaps = 2/90 (2%)
+
+Query  183  QKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVS  242
+            ++++ EG L   Y + +  R  FE AF+   Y++Y GF +     C+  PCP+ VDCFVS
+Sbjct  201  RRIQREG-LMRVYVAQLVVRAAFEVAFLVGQYLLY-GFEVPPFFACSRQPCPHVVDCFVS  258
+
+Query  243  RPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            RPTEKTVF + M  VS +C+LLN+ E+ +L
+Sbjct  259  RPTEKTVFLLVMYVVSCLCLLLNLCEMAHL  288
+
+
+>Q29RK8.1 RecName: Full=Gap junction gamma-2 protein; AltName: 
+Full=Gap junction alpha-12 protein [Bos taurus]
+Length=429
+
+ Score = 114 bits (284),  Expect = 1e-25, Method: Compositional matrix adjust.
+ Identities = 47/105 (45%), Positives = 68/105 (65%), Gaps = 3/105 (3%)
+
+Query  59   KMDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPG  118
+             M W  L  +L  ++ HST +GK+WLTVL +FRI++  V  + ++ DEQ  F CNT QPG
+Sbjct  3    NMSWSFLTRLLEEIHNHSTFVGKVWLTVLVVFRIVLTAVGGESIYSDEQTKFTCNTRQPG  62
+
+Query  119  CKNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKR  163
+            C NVCYD + P+SH+R W  Q++ +STP++   M++ Y  H   R
+Sbjct  63   CDNVCYDAFAPLSHVRFWVFQIVVISTPSV---MYLGYAVHRLAR  104
+
+
+ Score = 70.1 bits (170),  Expect = 2e-11, Method: Compositional matrix adjust.
+ Identities = 40/90 (44%), Positives = 59/90 (66%), Gaps = 2/90 (2%)
+
+Query  183  QKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVS  242
+            ++++ EG L   Y + +  R  FE AF+   Y++Y GF ++    C+  PCP+ VDCFVS
+Sbjct  200  RRIQREG-LMRVYVAQLVARAAFEVAFLVGQYLLY-GFEVRPFFACSRQPCPHVVDCFVS  257
+
+Query  243  RPTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            RPTEKTVF + M  VS +C+LLN+ E+ +L
+Sbjct  258  RPTEKTVFLLVMYVVSCLCLLLNLCEMAHL  287
+
+
+>Q866T7.1 RecName: Full=Gap junction delta-2 protein; AltName: 
+Full=Connexin-36; Short=Cx36; AltName: Full=Gap junction alpha-9 
+protein [Bos taurus]
+Length=321
+
+ Score = 111 bits (278),  Expect = 1e-25, Method: Compositional matrix adjust.
+ Identities = 51/106 (48%), Positives = 71/106 (67%), Gaps = 4/106 (4%)
+
+Query  61   DWGTLQTIL-GGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            +W  L+ +L   V +HST IG+I LTV+ IFRI+I+ +  + V+ DEQ  FVCNTLQPGC
+Sbjct  3    EWTILERLLEAAVQQHSTMIGRILLTVVVIFRILIVAIVGETVYDDEQTMFVCNTLQPGC  62
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPAL---LVAMHVAYRRHEKK  162
+               CYD  FPISHIR W  Q+I V TP+L     ++H + ++ E++
+Sbjct  63   NQACYDRAFPISHIRYWVFQIIMVCTPSLCFITYSVHQSAKQRERR  108
+
+
+ Score = 83.6 bits (205),  Expect = 4e-16, Method: Compositional matrix adjust.
+ Identities = 42/89 (47%), Positives = 58/89 (65%), Gaps = 1/89 (1%)
+
+Query  184  KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSR  243
+            K+R +  +   Y   + FR   E  F+   Y +Y GFS+  L +C+ +PC   V+C+VSR
+Sbjct  188  KLRRQEGISRFYIIQVVFRNALEIGFLVGQYFLY-GFSVPGLYECDRYPCIKEVECYVSR  246
+
+Query  244  PTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            PTEKTVF VFM AVSGIC++LN+ EL +L
+Sbjct  247  PTEKTVFLVFMFAVSGICVVLNLAELNHL  275
+
+
+>Q9UKL4.1 RecName: Full=Gap junction delta-2 protein; AltName: 
+Full=Connexin-36; Short=Cx36; AltName: Full=Gap junction alpha-9 
+protein [Homo sapiens]
+Length=321
+
+ Score = 111 bits (278),  Expect = 1e-25, Method: Compositional matrix adjust.
+ Identities = 51/106 (48%), Positives = 71/106 (67%), Gaps = 4/106 (4%)
+
+Query  61   DWGTLQTIL-GGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            +W  L+ +L   V +HST IG+I LTV+ IFRI+I+ +  + V+ DEQ  FVCNTLQPGC
+Sbjct  3    EWTILERLLEAAVQQHSTMIGRILLTVVVIFRILIVAIVGETVYDDEQTMFVCNTLQPGC  62
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPAL---LVAMHVAYRRHEKK  162
+               CYD  FPISHIR W  Q+I V TP+L     ++H + ++ E++
+Sbjct  63   NQACYDRAFPISHIRYWVFQIIMVCTPSLCFITYSVHQSAKQRERR  108
+
+
+ Score = 85.1 bits (209),  Expect = 1e-16, Method: Compositional matrix adjust.
+ Identities = 43/89 (48%), Positives = 58/89 (65%), Gaps = 1/89 (1%)
+
+Query  184  KVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSR  243
+            K+R +  +   Y   + FR   E  F+   Y +Y GFS+  L +CN +PC   V+C+VSR
+Sbjct  188  KLRRQEGISRFYIIQVVFRNALEIGFLVGQYFLY-GFSVPGLYECNRYPCIKEVECYVSR  246
+
+Query  244  PTEKTVFTVFMIAVSGICILLNVTELCYL  272
+            PTEKTVF VFM AVSGIC++LN+ EL +L
+Sbjct  247  PTEKTVFLVFMFAVSGICVVLNLAELNHL  275
+
+
+>A3KN25.1 RecName: Full=Gap junction gamma-3 protein; AltName: 
+Full=Gap junction epsilon-1 protein [Bos taurus]
+Length=275
+
+ Score = 97.1 bits (240),  Expect = 5e-21, Method: Compositional matrix adjust.
+ Identities = 55/158 (35%), Positives = 83/158 (53%), Gaps = 6/158 (4%)
+
+Query  105  DEQADFVCNTLQPGCKNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYR--RHEKK  162
+            +EQ++FVC+T Q GCK VCYD + P+S +R WA Q+  V+ P+ L    + Y    H + 
+Sbjct  48   EEQSEFVCHTQQAGCKAVCYDAFHPLSPLRFWAFQVTLVAVPSALYMGFILYHVIWHWEA  107
+
+Query  163  RKFIKGEIKSEFKDIEEIKTQKVRIEGS-LWWTYTSSIFFRVIFEAAFMYVFYVMYDGFS  221
+             + +K E   E     E   +  R   S L W Y + +  R+  E A +   Y +Y GF 
+Sbjct  108  SEKVKTE--EETLSQGEKGGEASRAGSSRLLWAYVAQLGVRLALEGAALGGQYHLY-GFR  164
+
+Query  222  MQRLVKCNAWPCPNTVDCFVSRPTEKTVFTVFMIAVSG  259
+            M     C   PC  + +C++SRP+EK++F   M  V+G
+Sbjct  165  MPSSFVCRLEPCLGSTNCYLSRPSEKSIFLKTMFGVTG  202
+
+
+>Q9CX92.1 RecName: Full=Gap junction epsilon-1 protein; AltName: 
+Full=Connexin-23; Short=Cx23 [Mus musculus]
+Length=205
+
+ Score = 51.2 bits (121),  Expect = 5e-06, Method: Compositional matrix adjust.
+ Identities = 50/219 (23%), Positives = 83/219 (38%), Gaps = 25/219 (11%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M    ++    G  K  T IG+         R+  L V    V+G+E   F C+  +   
+Sbjct  1    MSLNYIKNFYEGCVKPPTVIGQFHTLFFGSVRMFFLGVLGFAVYGNEALHFSCDPDKREI  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+               CY+ + PI+    WALQL+ V  P                     G I   +   + 
+Sbjct  61   NLFCYNQFRPITPQVFWALQLVIVLLP---------------------GAIFHLYAACKS  99
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPC---PNT  236
+            I    +  +      Y  S+  R+  E  F +   +   GF ++ +  C+       PN 
+Sbjct  100  INQDCILQKPVYTVIYVLSVLLRISLE-VFAFWLQIHLFGFQVKPIYLCDTESLGKKPNI  158
+
+Query  237  VDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+            + C V    EKT+F + M   + I ++L V E+  ++ R
+Sbjct  159  LKCMVPEHFEKTIFLIAMYTFTVITMVLCVAEVFEIIFR  197
+
+
+>A6NN92.1 PUTATIVE PSEUDOGENE: RecName: Full=Putative gap junction 
+epsilon-1 protein; AltName: Full=Connexin-23; Short=Cx23 
+[Homo sapiens]
+Length=205
+
+ Score = 48.9 bits (115),  Expect = 4e-05, Method: Compositional matrix adjust.
+ Identities = 56/220 (25%), Positives = 87/220 (40%), Gaps = 27/220 (12%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M    ++    G  K  T IG+         RI  L V    V+G+E   F+C+  +   
+Sbjct  1    MSLNYIKNFYEGCVKPPTVIGQFHTLFFGSIRIFFLGVLGFAVYGNEALHFICDPDKREV  60
+
+Query  120  KNVCYDHYFPIS-HIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIE  178
+               CY+ + PI+  +   ALQL+ V  P  L  ++ A +            I  E    +
+Sbjct  61   NLFCYNQFRPITPQVSFSALQLVIVLVPGALFHLYAACK-----------SINQECILQK  109
+
+Query  179  EIKTQKVRIEGSLWWTYTSSIFFRVIFEA-AFMYVFYVMYDGFSMQRLVKCNAWPCPNT-  236
+             I T            Y  S+  R+   A AF    Y+   GF ++ L  C+A       
+Sbjct  110  PIYT----------IIYILSVLLRISLAAIAFWLQIYLF--GFQVKSLYLCDARSLGENM  157
+
+Query  237  -VDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+             + C V    EKT+F + +   + I ILL V E+  ++ R
+Sbjct  158  IIRCMVPEHFEKTIFLIAINTFTTITILLFVAEIFEIIFR  197
+
+
+>U3JA75.1 RecName: Full=Gap junction epsilon-1 protein; AltName: 
+Full=Connexin-23 [Danio rerio]
+Length=207
+
+ Score = 47.8 bits (112),  Expect = 8e-05, Method: Compositional matrix adjust.
+ Identities = 52/219 (24%), Positives = 84/219 (38%), Gaps = 25/219 (11%)
+
+Query  60   MDWGTLQTILGGVNKHSTSIGKIWLTVLFIFRIMILVVAAKEVWGDEQADFVCNTLQPGC  119
+            M    ++    G  +  T IG+         R   L V    V+G+E   F C+  +   
+Sbjct  1    MSLNYIKNFYEGCLRPPTVIGQFHTLFFGSVRTFFLGVLGFAVYGNEALHFSCDPDKREL  60
+
+Query  120  KNVCYDHYFPISHIRLWALQLIFVSTPALLVAMHVAYRRHEKKRKFIKGEIKSEFKDIEE  179
+               CY+ + PI+    WALQL+ V  P  +  ++ A +                  D EE
+Sbjct  61   NLYCYNQFRPITPQVFWALQLVTVLVPGAVFHLYAACKN----------------IDQEE  104
+
+Query  180  IKTQKVRIEGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNA---WPCPNT  236
+            I  + +         Y  S+  R+I E    ++   ++ GF +  +  C+        N 
+Sbjct  105  ILHRPMSTV-----FYIISVLLRIILEVLAFWLQSHLF-GFLVDPIFMCDVTGLGKILNV  158
+
+Query  237  VDCFVSRPTEKTVFTVFMIAVSGICILLNVTELCYLLIR  275
+              C V    EKT+F   M   + I ILL + E+  +L R
+Sbjct  159  SKCMVPEHFEKTIFLSAMYTFTIITILLCIAEIFEILFR  197
+
+
+>C4ZEK2.1 RecName: Full=Carbamoyl phosphate synthase large chain; 
+AltName: Full=Carbamoyl phosphate synthetase ammonia chain 
+[Agathobacter rectalis ATCC 33656]
+Length=1068
+
+ Score = 34.7 bits (78),  Expect = 3.7, Method: Compositional matrix adjust.
+ Identities = 32/130 (25%), Positives = 50/130 (38%), Gaps = 22/130 (17%)
+
+Query  94   ILVVAAKEVWGDEQADFVCNTLQPGCKNVCYDHYFPISHIRLWALQLIFVSTPALLVAMH  153
+            + VV  + +W       +   L+ G K   Y+H   I+ I LW     F+   A+LV M 
+Sbjct  424  LAVVDDRRIW------VIAEALRRGVK---YEHIHEITKIDLW-----FIDKIAILVEME  469
+
+Query  154  VAYRRH--------EKKRKFIKGEIKSEFKDIEEIKTQKVRIEGSLWWTYTSSIFFRVIF  205
+               +          E KR      + S+  DI+E   +K+R +  +   Y         F
+Sbjct  470  NRLKTEELTVDLLKEAKRIEFPDNVISQLTDIDEADIKKMRYDNGIVAAYKMVDTCAAEF  529
+
+Query  206  EAAFMYVFYV  215
+            EA   Y + V
+Sbjct  530  EAETPYYYSV  539
+
+
+>P07657.4 RecName: Full=Cytochrome c oxidase subunit 1; AltName: 
+Full=Cytochrome c oxidase polypeptide I [Schizosaccharomyces 
+pombe 972h-]
+Length=537
+
+ Score = 34.3 bits (77),  Expect = 4.1, Method: Compositional matrix adjust.
+ Identities = 21/60 (35%), Positives = 32/60 (53%), Gaps = 1/60 (2%)
+
+Query  188  EGSLWWTYTSSIFFRVIFEAAFMYVFYVMYDGFSMQRLVKCNAWPCPNTVDCFVSRPTEK  247
+            E  + W + SSI   +   + F+++ YVMYD F+  R+VK N +  P+  D  V    EK
+Sbjct  451  EAFVGWNFVSSIGSVISILSLFLFM-YVMYDQFTSNRVVKTNPYLIPSYFDDNVIFVNEK  509
+
+
+>Q8K585.3 RecName: Full=High mobility group protein HMG-I/HMG-Y; 
+Short=HMG-I(Y); AltName: Full=High mobility group AT-hook 
+protein 1; Short=High mobility group protein A1 [Rattus norvegicus]
+Length=107
+
+ Score = 31.6 bits (70),  Expect = 7.6, Method: Composition-based stats.
+ Identities = 16/43 (37%), Positives = 24/43 (56%), Gaps = 2/43 (5%)
+
+Query  12  PTRSPSAAPGPGPA*ERRSPSAETPTP-RPPPRPRRASSRRRA  53
+           P + PS +PG      ++ PS E PTP RP  RP+ + ++  A
+Sbjct  29  PRKQPSVSPGTALVGSQKEPS-EVPTPKRPRGRPKGSKNKGTA  70
+
+
+
+Lambda      K        H        a         alpha
+   0.349    0.155    0.543    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 78579335076
+
+
+  Database: swissprot
+    Posted date:  Oct 16, 2026  9:43 PM
+  Number of letters in database: 183,502,227
+  Number of sequences in database:  482,697
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40
+
+######################################################################
+# Consulta 3: NM_004004.6_Frame_+3
+######################################################################
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: swissprot
+           482,697 sequences; 183,502,227 total letters
+
+
+
+Query= NM_004004.6_Frame_+3
+
+Length=762
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+A8GDM9.1 RecName: Full=RNA chaperone ProQ [Serratia proteamaculan...  34.3    2.6  
+Q27750.3 RecName: Full=Histone H2B.2, sperm [Psammechinus miliaris]   33.1    3.8  
+Q8WZ42.4 RecName: Full=Titin; AltName: Full=Connectin; AltName: F...  33.5    8.7  
+Q5B8K7.1 RecName: Full=Histone transcription regulator 3 homolog ...  33.5    8.9  
+
+
+>A8GDM9.1 RecName: Full=RNA chaperone ProQ [Serratia proteamaculans 
+568]
+Length=236
+
+ Score = 34.3 bits (77),  Expect = 2.6, Method: Composition-based stats.
+ Identities = 21/49 (43%), Positives = 25/49 (51%), Gaps = 5/49 (10%)
+
+Query  16   PRR-RPAQDPP---RSAGA-PAQRPQRRDPRPGPAALPPDAEQTAQSRR  59
+            PRR RPA   P   R  GA P  R  R   RP PA  P + ++ +Q RR
+Sbjct  133  PRRPRPAGKKPAARREGGAAPENRKPRPQTRPQPARQPREVKEESQQRR  181
+
+
+>Q27750.3 RecName: Full=Histone H2B.2, sperm [Psammechinus miliaris]
+Length=143
+
+ Score = 33.1 bits (74),  Expect = 3.8, Method: Composition-based stats.
+ Identities = 14/33 (42%), Positives = 22/33 (67%), Gaps = 1/33 (3%)
+
+Query  3   PAAPARSSPRLGAPRR-RPAQDPPRSAGAPAQR  34
+           P +P++SSPR G+PR+  P +  P+  G  A+R
+Sbjct  2   PKSPSKSSPRKGSPRKGSPRKGSPKRGGKGAKR  34
+
+
+>Q8WZ42.4 RecName: Full=Titin; AltName: Full=Connectin; AltName: 
+Full=Rhabdomyosarcoma antigen MU-RMS-40.14 [Homo sapiens]
+Length=34350
+
+ Score = 33.5 bits (75),  Expect = 8.7, Method: Composition-based stats.
+ Identities = 14/46 (30%), Positives = 22/46 (48%), Gaps = 0/46 (0%)
+
+Query  3      PAAPARSSPRLGAPRRRPAQDPPRSAGAPAQRPQRRDPRPGPAALP  48
+              PA       +L    ++P   P +    P + P++R+P P P ALP
+Sbjct  10984  PAKVPEVPKKLIPEEKKPTPVPKKVEAPPPKVPKKREPVPVPVALP  11029
+
+
+>Q5B8K7.1 RecName: Full=Histone transcription regulator 3 homolog 
+[Aspergillus nidulans FGSC A4]
+Length=2061
+
+ Score = 33.5 bits (75),  Expect = 8.9, Method: Compositional matrix adjust.
+ Identities = 32/110 (29%), Positives = 46/110 (42%), Gaps = 14/110 (13%)
+
+Query  98    LQRRCGEMSRPTLSATPCSQAARTCATITTSPSPTSGYGPCS*SSCPRQRS*WPCTWPTG  157
+             L  +  E ++  +        A   AT  TS  PTS   P S +  PR R        T 
+Sbjct  1740  LLEQVDEENKEKMKVDHILMTADGAATADTSTPPTSA--PASEAPAPRGR--------TK  1789
+
+Query  158   DMRRRGSSSRGR*RVNLRTSRRSKPRRSASKAPCGGPTQAASSSGSSSKP  207
+              + RR    R    V    SR+  PR  A+KAP    T++A+++ +S  P
+Sbjct  1790  GIARRDIQKRAEAIV----SRKVPPRAPATKAPTTTETESATNATNSVGP  1835
+
+
+
+Lambda      K        H        a         alpha
+   0.354    0.155    0.573    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 78456169974
+
+
+  Database: swissprot
+    Posted date:  Oct 16, 2026  9:43 PM
+  Number of letters in database: 183,502,227
+  Number of sequences in database:  482,697
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40
+
+######################################################################
+# Consulta 4: NM_004004.6_Frame_-1
+######################################################################
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: swissprot
+           482,697 sequences; 183,502,227 total letters
+
+
+
+Query= NM_004004.6_Frame_-1
+
+Length=763
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+Q66I12.1 RecName: Full=PAT complex subunit CCDC47; AltName: Full=...  36.6    0.76 
+Q8N8E1.1 RecName: Full=Putative uncharacterized protein encoded b...  34.3    1.5  
+Q9D024.2 RecName: Full=PAT complex subunit CCDC47; AltName: Full=...  34.3    4.7  
+Q8S091.1 RecName: Full=Thioredoxin F, chloroplastic; Short=OsTrxf...  32.3    9.7  
+Q3ZC50.1 RecName: Full=PAT complex subunit CCDC47; AltName: Full=...  33.1    9.9  
+
+
+>Q66I12.1 RecName: Full=PAT complex subunit CCDC47; AltName: Full=Coiled-coil 
+domain-containing protein 47; Flags: Precursor 
+[Danio rerio]
+Length=486
+
+ Score = 36.6 bits (83),  Expect = 0.76, Method: Compositional matrix adjust.
+ Identities = 20/48 (42%), Positives = 28/48 (58%), Gaps = 2/48 (4%)
+
+Query  322  LKLPKQMKEPMFTFNVGKVGKKNPRRTPKPSLCPLWNLAFFSCPQRKK  369
+            LKLP+  K  +FTFNV  +G  +P+     SL PL N+  +S  + KK
+Sbjct  353  LKLPETKKTLLFTFNVPGMGNTSPKDM--DSLLPLMNMVIYSIDKVKK  398
+
+
+>Q8N8E1.1 RecName: Full=Putative uncharacterized protein encoded 
+by MAPKAPK5-AS1; AltName: Full=MAPKAPK5 antisense RNA 1; 
+AltName: Full=MAPKAPK5 antisense gene protein 1 [Homo sapiens]
+Length=139
+
+ Score = 34.3 bits (77),  Expect = 1.5, Method: Composition-based stats.
+ Identities = 20/46 (43%), Positives = 21/46 (46%), Gaps = 4/46 (9%)
+
+Query  721  PGRGSRRWG----LCAGAPALLGGSWAGRRRGAPSRGEERAGAAGP  762
+            PG  S  W     L A +PA   GSW   RRG P  G    G AGP
+Sbjct  85   PGDRSLCWAPRGRLLASSPAGEAGSWGRARRGGPRPGAPCKGLAGP  130
+
+
+>Q9D024.2 RecName: Full=PAT complex subunit CCDC47; AltName: Full=Adipocyte-specific 
+protein 4; AltName: Full=Calumin; AltName: 
+Full=Coiled-coil domain-containing protein 47; Flags: 
+Precursor [Mus musculus]
+Length=483
+
+ Score = 34.3 bits (77),  Expect = 4.7, Method: Compositional matrix adjust.
+ Identities = 19/48 (40%), Positives = 25/48 (52%), Gaps = 2/48 (4%)
+
+Query  322  LKLPKQMKEPMFTFNVGKVGKKNPRRTPKPSLCPLWNLAFFSCPQRKK  369
+            LKLP   +  +FTFNV   G   P+     SL PL N+  +S  + KK
+Sbjct  350  LKLPDTKRTLLFTFNVPGSGNTYPKDM--ESLLPLMNMVIYSIDKAKK  395
+
+
+>Q8S091.1 RecName: Full=Thioredoxin F, chloroplastic; Short=OsTrxf; 
+AltName: Full=OsTrx03; Flags: Precursor [Oryza sativa 
+Japonica Group]
+Length=187
+
+ Score = 32.3 bits (72),  Expect = 9.7, Method: Composition-based stats.
+ Identities = 16/36 (44%), Positives = 20/36 (56%), Gaps = 0/36 (0%)
+
+Query  712  SASGGSAAGPGRGSRRWGLCAGAPALLGGSWAGRRR  747
+            S+S G A+ P   + R   C   PALLGG  A +RR
+Sbjct  8    SSSHGPASSPAISTCRPAACGRFPALLGGGVASQRR  43
+
+
+>Q3ZC50.1 RecName: Full=PAT complex subunit CCDC47; AltName: Full=Coiled-coil 
+domain-containing protein 47; Flags: Precursor 
+[Bos taurus]
+Length=483
+
+ Score = 33.1 bits (74),  Expect = 9.9, Method: Compositional matrix adjust.
+ Identities = 18/48 (38%), Positives = 25/48 (52%), Gaps = 2/48 (4%)
+
+Query  322  LKLPKQMKEPMFTFNVGKVGKKNPRRTPKPSLCPLWNLAFFSCPQRKK  369
+            LKLP   +  +FTFNV   G   P+     +L PL N+  +S  + KK
+Sbjct  350  LKLPDTKRTLLFTFNVPGSGNTYPKDM--EALLPLMNMVIYSIDKAKK  395
+
+
+
+Lambda      K        H        a         alpha
+   0.343    0.152    0.528    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 78579335076
+
+
+  Database: swissprot
+    Posted date:  Oct 16, 2026  9:43 PM
+  Number of letters in database: 183,502,227
+  Number of sequences in database:  482,697
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40
+
+######################################################################
+# Consulta 5: NM_004004.6_Frame_-2
+######################################################################
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: swissprot
+           482,697 sequences; 183,502,227 total letters
+
+
+
+Query= NM_004004.6_Frame_-2
+
+Length=763
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+Q09284.2 RecName: Full=PDZ domain-containing protein C52A11.3 [Ca...  32.3    6.0  
+
+
+>Q09284.2 RecName: Full=PDZ domain-containing protein C52A11.3 
+[Caenorhabditis elegans]
+Length=131
+
+ Score = 32.3 bits (72),  Expect = 6.0, Method: Composition-based stats.
+ Identities = 20/42 (48%), Positives = 26/42 (62%), Gaps = 1/42 (2%)
+
+Query  721  RGGGLGVGVSALGLLRS*AGPGPGAAEGLRVGERSARALRGR  762
+            R  G+GVGV   G+L +   PG  AAE L+VG+R   A+ GR
+Sbjct  60   RKIGMGVGVRDRGILITTVVPGSVAAEKLKVGDR-ILAVNGR  100
+
+
+
+Lambda      K        H        a         alpha
+   0.347    0.151    0.515    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 78579335076
+
+
+  Database: swissprot
+    Posted date:  Oct 16, 2026  9:43 PM
+  Number of letters in database: 183,502,227
+  Number of sequences in database:  482,697
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40
+
+######################################################################
+# Consulta 6: NM_004004.6_Frame_-3
+######################################################################
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: swissprot
+           482,697 sequences; 183,502,227 total letters
+
+
+
+Query= NM_004004.6_Frame_-3
+
+Length=762
+
+
+***** No hits found *****
+
+
+
+Lambda      K        H        a         alpha
+   0.349    0.151    0.544    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 78456169974
+
+
+  Database: swissprot
+    Posted date:  Oct 16, 2026  9:43 PM
+  Number of letters in database: 183,502,227
+  Number of sequences in database:  482,697
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40
+
