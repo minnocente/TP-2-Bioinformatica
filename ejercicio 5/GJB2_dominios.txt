@@ -1,0 +1,962 @@
+### NM_004004_1 [315 - 419] Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_1     from: 1   to: 35
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
+### NM_004004_2 [179 - 856] Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_2     from: 1   to: 226
+# HitCount: 2
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+Length = 14
+Start = position 53 of sequence
+End = position 66 of sequence
+
+Motif = CONNEXINS_1
+
+QADFVCNTLQPGCKNVCYDHYFPI
+     |            |
+    53            66
+
+Length = 17
+Start = position 169 of sequence
+End = position 185 of sequence
+
+Motif = CONNEXINS_2
+
+QRLVKCNAWPCPNTVDCFVSRPTEKTV
+     |               |
+   169               185
+
+
+#---------------------------------------
+#
+# Motif: CONNEXINS_1
+# Count: 1
+# 
+# ************************
+# * Connexins signatures *
+# ************************
+# 
+# Gap junctions [1] are specialized regions of the plasma membrane which consist
+# of closely  packed  pairs  of  transmembrane  channels, the connexons, through
+# which small molecules diffuse from a cell to a neighboring cell. Each connexon
+# is composed  of  an  hexamer  of  an  integral membrane protein which is often
+# referred to  as  connexin. In a given species there are a number of different,
+# yet structurally  related,  tissue specific, forms of connexins.  The types of
+# connexins which are currently known are listed below.
+# 
+#  - Connexin 56   (Cx56).
+#  - Connexin 50   (Cx50)   (lens fiber protein MP70).
+#  - Connexin 46   (Cx46)   (alpha-3).
+#  - Connexin 45   (Cx45)   (alpha-6).
+#  - Connexin 43   (Cx43)   (alpha-1).
+#  - Connexin 40   (Cx40)   (alpha-5).
+#  - Connexin 38   (Cx38)   (alpha-2).
+#  - Connexin 37   (Cx37)   (alpha-4).
+#  - Connexin 33   (Cx33)   (alpha-7).
+#  - Connexin 32   (Cx32)   (beta-1).
+#  - Connexin 31.1 (Cx31.1) (beta-4).
+#  - Connexin 31   (Cx31)   (beta-3).
+#  - Connexin 30.3 (Cx30.3) (beta-5).
+#  - Connexin 26   (Cx26)   (beta-2).
+# 
+# Structurally the connexins  consist of a  short cytoplasmic N-terminal domain,
+# followed by four  transmembrane  segments  that delimit  two extracellular and
+# one cytoplasmic loops; the C-terminal domain is cytoplasmic  and its length is
+# variable  (from 20 residues in Cx26  to  260 residues in Cx56).  The schematic
+# representation of this structure is shown below.
+# 
+#        NH2-***        ***          *************-COOH
+#              **     **   **      **
+#              **    **     **    **   Cytoplasmic
+#           ---**----**-----**----**----------------
+#              **    **     **    **   Membrane
+#              **    **     **    **
+#           ---**----**-----**----**----------------
+#              **    **     **    **   Extracellular
+#               **  **       **  **
+#                 **           **
+# 
+# The sequences of the two extracellular loops are well conserved. In both loops
+# there are three conserved cysteines which are involved in disulfide bonds.  We
+# have built signature patterns from each of these two loop regions.
+# 
+# -Consensus pattern: C-[DNH]-[TL]-x-[QT]-P-G-C-x(2)-[VAIL]-C-[FY]-D
+#                     [The 3 C's are involved in disulfide bonds]
+# -Sequences known to belong to this class detected by the pattern: ALL.
+# -Other sequence(s) detected in Swiss-Prot: NONE.
+# 
+# -Consensus pattern: C-x(3,4)-P-C-x(2,3)-[LIVMTA]-[DENT]-C-[FYN]-[LIVMQ]-[SA]-
+#                     [KRH]-P
+#                     [The 3 C's are involved in disulfide bonds]
+# -Sequences known to belong to this class detected by the pattern: ALL.
+# -Other sequence(s) detected in Swiss-Prot: NONE.
+# 
+# -Last update: April 2006 / Patterns revised.
+# 
+# [ 1] Goodenough D.A., Goliger J.A., Paul D.L.
+#      "Connexins, connexons, and intercellular communication."
+#      Annu. Rev. Biochem. 65:475-502(1996).
+#      PubMed=8811187; DOI=10.1146/annurev.bi.65.070196.002355
+# 
+# ***************
+# 
+# Motif: CONNEXINS_2
+# Count: 1
+# 
+# ************************
+# * Connexins signatures *
+# ************************
+# 
+# Gap junctions [1] are specialized regions of the plasma membrane which consist
+# of closely  packed  pairs  of  transmembrane  channels, the connexons, through
+# which small molecules diffuse from a cell to a neighboring cell. Each connexon
+# is composed  of  an  hexamer  of  an  integral membrane protein which is often
+# referred to  as  connexin. In a given species there are a number of different,
+# yet structurally  related,  tissue specific, forms of connexins.  The types of
+# connexins which are currently known are listed below.
+# 
+#  - Connexin 56   (Cx56).
+#  - Connexin 50   (Cx50)   (lens fiber protein MP70).
+#  - Connexin 46   (Cx46)   (alpha-3).
+#  - Connexin 45   (Cx45)   (alpha-6).
+#  - Connexin 43   (Cx43)   (alpha-1).
+#  - Connexin 40   (Cx40)   (alpha-5).
+#  - Connexin 38   (Cx38)   (alpha-2).
+#  - Connexin 37   (Cx37)   (alpha-4).
+#  - Connexin 33   (Cx33)   (alpha-7).
+#  - Connexin 32   (Cx32)   (beta-1).
+#  - Connexin 31.1 (Cx31.1) (beta-4).
+#  - Connexin 31   (Cx31)   (beta-3).
+#  - Connexin 30.3 (Cx30.3) (beta-5).
+#  - Connexin 26   (Cx26)   (beta-2).
+# 
+# Structurally the connexins  consist of a  short cytoplasmic N-terminal domain,
+# followed by four  transmembrane  segments  that delimit  two extracellular and
+# one cytoplasmic loops; the C-terminal domain is cytoplasmic  and its length is
+# variable  (from 20 residues in Cx26  to  260 residues in Cx56).  The schematic
+# representation of this structure is shown below.
+# 
+#        NH2-***        ***          *************-COOH
+#              **     **   **      **
+#              **    **     **    **   Cytoplasmic
+#           ---**----**-----**----**----------------
+#              **    **     **    **   Membrane
+#              **    **     **    **
+#           ---**----**-----**----**----------------
+#              **    **     **    **   Extracellular
+#               **  **       **  **
+#                 **           **
+# 
+# The sequences of the two extracellular loops are well conserved. In both loops
+# there are three conserved cysteines which are involved in disulfide bonds.  We
+# have built signature patterns from each of these two loop regions.
+# 
+# -Consensus pattern: C-[DNH]-[TL]-x-[QT]-P-G-C-x(2)-[VAIL]-C-[FY]-D
+#                     [The 3 C's are involved in disulfide bonds]
+# -Sequences known to belong to this class detected by the pattern: ALL.
+# -Other sequence(s) detected in Swiss-Prot: NONE.
+# 
+# -Consensus pattern: C-x(3,4)-P-C-x(2,3)-[LIVMTA]-[DENT]-C-[FYN]-[LIVMQ]-[SA]-
+#                     [KRH]-P
+#                     [The 3 C's are involved in disulfide bonds]
+# -Sequences known to belong to this class detected by the pattern: ALL.
+# -Other sequence(s) detected in Swiss-Prot: NONE.
+# 
+# -Last update: April 2006 / Patterns revised.
+# 
+# [ 1] Goodenough D.A., Goliger J.A., Paul D.L.
+#      "Connexins, connexons, and intercellular communication."
+#      Annu. Rev. Biochem. 65:475-502(1996).
+#      PubMed=8811187; DOI=10.1146/annurev.bi.65.070196.002355
+# 
+# ***************
+# 
+#
+#---------------------------------------
+
+### NM_004004_3 [896 - 997] Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_3     from: 1   to: 34
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
+### NM_004004_4 [1399 - 1512] Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_4     from: 1   to: 38
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
+### NM_004004_5 [1643 - 1801] Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_5     from: 1   to: 53
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
+### NM_004004_6 [1713 - 1931] Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_6     from: 1   to: 73
+# HitCount: 1
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+Length = 25
+Start = position 1 of sequence
+End = position 25 of sequence
+
+Motif = TONB_DEPENDENT_REC_1
+
+MYHQLLPVMTGLSNTSPFSMTVVASIGKNA
+|                       |
+1                       25
+
+
+#---------------------------------------
+#
+# Motif: TONB_DEPENDENT_REC_1
+# Count: 1
+# 
+# ******************************************************************
+# * TonB-dependent receptor (TBDR) proteins signatures and profile *
+# *************************************************************"****
+# 
+# In addition  to a cytoplasmic membrane (CM), which is common to all organisms,
+# Gram-negative bacteria possess an outer membrane (OM) that acts as a selective
+# permeation barrier.  TonB-dependent  receptors  (TBDRs) are transport proteins
+# found at  the  OM  to  allow Gram-negative bacteria to uptake scarce resources
+# from competitive  environments with very high affinity. Early reports on TBDRs
+# focused on  the  uptake  of siderophore-iron complexes but recent studies have
+# showed that the spectrum of ligands includes sugars, vitamins, heme, and other
+# non-ferrous cations.  All  of  them  share  the  same basic architecture, a C-
+# terminal membrane-embedded  22-strand  antiparallel beta-barrel domain that is
+# sealed by a conserved N-terminal globular 'plug' domain (also called 'cork' or
+# 'hatch') (see  <PDB:3CSL>).  The  lengths  of the extracellular loops from the
+# plug and  barrel domain are the main structural differences between the TBDRs.
+# The extracellular  loops  are  involved in transport. Their flexibility allows
+# for the  ligand  recognition  before  binding  into  its binding pocket. TBDRs
+# typically act  as  channels  that open in response to outside ligands to allow
+# import of  extracellular  nutrients  into  the  periplasmic  space.  The TBDR-
+# dependent substrate  transport is an active process that requires energy input
+# from the  proton  motive force across the cytoplasmic membrane. Such a process
+# requires that  the  ligand-loaded TBDRs interact with the TonB protein complex
+# consisting of three inner membrane proteins (TonB/ExbB/ExbD) (see <PDOC52015>.
+# ExbB and  ExbD  are  accessory proteins anchored in the CM that convey the pmf
+# across the  CM to TonB. TonB protein mediates the energy transduction from the
+# CM to  TBDRs  [1,2,3,4,5,6,7].  The  TonB  protein  also  interacts  with some
+# colicins. The  proteins  that are currently known or presumed to interact with
+# TonB are:
+# 
+#   Gene   Function or name
+#   ----   -------------------------------------------------------------------
+#   btuB   Receptor for cobalamin.
+#   cirA   Receptor for colicin I (exact substrate not known).
+#   fatA   Receptor for ferric anguibactin (Vibrio anguillarum).
+#   fcuA   Receptor for ferrichrome (Yersinia enterocolitica).
+#   fecA   Receptor for iron dicitrate.
+#   fepA   Receptor for ferrienterobactin (ferric enterochelin).
+#   fhuA   Receptor for ferrichrome-iron.
+#   fhuE   Receptor for ferric coprogen, ferrioxamine B, and rhodotrulic acid.
+#   foxA   Receptor for ferrioxamine (Yersinia enterocolitica).
+#   fptA   Receptor for Fe(III)-pyochelin (Pseudomonas aeruginosa).
+#   fpvA   Receptor for ferripyoverdine (Pseudomonas aeruginosa).
+#   fyuA   Receptor for pesticin and yersiniabactin (Yersinia).
+#   hemR   Receptor for hemin (Yersinia enterocolitica).
+#   hxuC   Receptor for heme/hemopexin (Haemophilus influenzae).
+#   irgA   Receptor for ferric vibriobactin (Vibrio cholerae).
+#   iroA   Receptor for a siderophore (Neisseria meningitidis).
+#   iutA   Receptor for ferric aerobactin.
+#   pbuA   Receptor for ferric pseudobactin M114 (Pseudomonas strain M114).
+#   pfeA   Receptor for ferric enterobactin (Pseudomonas aeruginosa).
+#   pupA   Receptor for ferric pseudobactin 358 (Pseudomonas putida).
+#   pupB   Receptor for ferric pseudobactin BN7 and BN8 (Pseudomonas putida).
+#   tbp1   Receptor for transferrin (Neisseria and Haemophilus).
+# 
+#   Haemophilus influenzae hypothetical proteins HI0262, HI0661, HI0635, HI0712,
+#   HI1217, and HI1567.
+# 
+#   cba    Colicin B, a channel forming colicin.
+#   cda    Colicin D.
+#   cma    Colicin M, inhibitor of murein biosynthesis.
+# 
+# Most of  these proteins contain, at their N-terminus, a short conserved region
+# [8,9,10], called the TonB-box, involved in the interaction of the protein with
+# the TonB  protein [11]. With the exception of the colicin B, D and M receptors
+# they all  also contain, in their C-terminal extremity a short conserved domain
+# that contains  two invariant residues. We also developed a profile that covers
+# both the N-terminal plug domain and the C-terminal beta-barrel domain.
+# 
+# -Consensus pattern: <x(10,115)-[DENF]-[ST]-[LIVMF]-[LIVSTEQ]-V-{AGPN}-[AGP]-
+#                     [STANEQPK]
+# -Sequences known to belong to this class detected by the pattern: ALL,  except
+#  for 16 sequences.
+# -Other sequence(s) detected in Swiss-Prot: 169.
+# 
+# -Consensus pattern: [LYGSTANEQ]-x(3)-[GSTAENQ]-x-[PGE]-R-x-[LIVFYWA]-x-
+#                     [LIVMFTA]-[STAGNQ]-[LIVMFYGTA]-x-[LIVMFYWGTADQ]-x-F>
+# -Sequences known to belong to this class detected by the pattern: ALL,  except
+#  for hemR and cba/cda/cma.
+# -Other sequence(s) detected in Swiss-Prot: NONE.
+# 
+# -Sequences known to belong to this class detected by the profile: ALL.
+# -Other sequence(s) detected in Swiss-Prot: NONE.
+# 
+# -Last update: January 2023 / Text revised; profile added.
+# 
+# [ 1] Lim B.L.
+#      "TonB-dependent receptors in nitrogen-fixing nodulating bacteria."
+#      Microbes. Environ. 25:67-74(2010).
+#      PubMed=21576856; DOI=10.1264/jsme2.me10102
+# [ 2] de Amorim G.C., Prochnicka-Chalufour A., Delepelaire P., Lefevre J.,
+#      Simenel C., Wandersman C., Delepierre M., Izadi-Pruneyre N.
+#      "The structure of HasB reveals a new class of TonB protein fold."
+#      PLoS One. 8:E58964-E58964(2013).
+#      PubMed=23527057; DOI=10.1371/journal.pone.0058964
+# [ 3] Koedding J., Killig F., Polzer P., Howard S.P., Diederichs K.,
+#      Welte W.
+#      "Crystal structure of a 92-residue C-terminal fragment of TonB from
+#      Escherichia  coli reveals significant conformational changes compared
+#      to structures of smaller  TonB fragments."
+#      J. Biol. Chem. 280:3022-3028(2005).
+#      PubMed=15522863; DOI=10.1074/jbc.M411155200
+# [ 4] Wang R., Xu H., Du L., Chou S.-H., Liu H., Liu Y., Liu F., Qian G.
+#      "A TonB-dependent receptor regulates antifungal HSAF biosynthesis in
+#      Lysobacter."
+#      Sci. Rep. 6:26881-26881(2016).
+#      PubMed=27241275; DOI=10.1038/srep26881
+# [ 5] Krieg S., Huche F., Diederichs K., Izadi-Pruneyre N., Lecroisey A.,
+#      Wandersman C., Delepelaire P., Welte W.
+#      "Heme uptake across the outer membrane as revealed by crystal
+#      structures of the  receptor-hemophore complex."
+#      Proc. Natl. Acad. Sci. U. S. A. 106:1045-1050(2009).
+#      PubMed=19144921; DOI=10.1073/pnas.0809406106
+# [ 6] Cobessi D., Meksem A., Brillet K.
+#      "Structure of the heme/hemoglobin outer membrane receptor ShuA from
+#      Shigella  dysenteriae: heme binding by an induced fit mechanism."
+#      Proteins 78:286-294(2010).
+#      PubMed=19731368; DOI=10.1002/prot.22539
+# [ 7] Oeemig J.S., Ollila O.H.S., Iwai H.
+#      "NMR structure of the C-terminal domain of TonB protein from
+#      Pseudomonas  aeruginosa."
+#      PeerJ 6:E5412-E5412(2018).
+#      PubMed=30186676; DOI=10.7717/peerj.5412
+# [ 8] Lundrigan M.D., Kadner R.J.
+#      "Nucleotide sequence of the gene for the ferrienterochelin receptor
+#      FepA in Escherichia coli. Homology among outer membrane receptors that
+#      interact with TonB."
+#      J. Biol. Chem. 261:10797-10801(1986).
+#      PubMed=3015941
+# [ 9] Schramm E., Mende J., Braun V., Kamp R.M.
+#      "Nucleotide sequence of the colicin B activity gene cba: consensus
+#      pentapeptide among TonB-dependent colicins and receptors."
+#      J. Bacteriol. 169:3350-3357(1987).
+#      PubMed=2439491
+# [11] Nau C.D., Konisky J.
+#      "Evolutionary relationship between the TonB-dependent outer membrane
+#      transport proteins: nucleotide and amino acid sequences of the
+#      Escherichia coli colicin I receptor gene."
+#      J. Bacteriol. 171:1041-1047(1989).
+#      PubMed=2644220
+# [ 4] Gudmundsdottir A., Bell P.E., Lundrigan M.D., Bradbeer C., Kadner R.J.
+#      "Point mutations in a conserved region (TonB box) of Escherichia coli
+#      outer membrane protein BtuB affect vitamin B12 transport."
+#      J. Bacteriol. 171:6526-6533(1989).
+#      PubMed=2687240
+# 
+# ***************
+# 
+#
+#---------------------------------------
+
+### NM_004004_7 [2098 - 2205] Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_7     from: 1   to: 36
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
+### NM_004004_8 [2259 - 2041] (REVERSE SENSE) Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_8     from: 1   to: 73
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
+### NM_004004_9 [2177 - 1938] (REVERSE SENSE) Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_9     from: 1   to: 80
+# HitCount: 1
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+Length = 3
+Start = position 78 of sequence
+End = position 80 of sequence
+
+Motif = MICROBODIES_CTER
+
+FEVDKAHL
+     | |
+    78 80
+
+
+#---------------------------------------
+#
+# Motif: MICROBODIES_CTER
+# Count: 1
+# 
+# *******************************************
+# * Microbodies C-terminal targeting signal *
+# *******************************************
+# 
+# Microbodies are  a class of small, single membraned organelles to which belong
+# peroxisomes, glyoxysomes,  and  glycosomes. Microbody proteins are synthesized
+# on free polysomes and imported into the organelle post-translationally. Unlike
+# the import  of  proteins  into  mitochondria, chloroplasts or the ER/secretion
+# pathway, import  into  microbodies does not generally require the removal of a
+# presequence [1].  It  has  been  experimentally  shown  [2,3,4]  that, in some
+# peroxisomal proteins,  the  targeting  signal  (PTS) resides in the last three
+# amino acids  of  the  C-terminus.  This consensus sequence is known as 'S-K-L'
+# (Ser-Lys-Leu), although some variations are allowed in all three positions. As
+# the peroxisomal  targeting  signal  also  seems  to    be  recognized by other
+# microbodies, it  is now [1] known as the C-terminal microbody targeting signal
+# (CMTS).
+# 
+# It must  be noted that not all microbody proteins contain a CMTS; some seem to
+# contain an  internal  CMTS-like  sequence,  but  it  is not yet known if it is
+# active as such. Finally, a  few  proteins are  synthesized  with an N-terminal
+# presequence which is cleaved off during import.
+# 
+# Microbody proteins known or thought to contain a CMTS are listed below.
+# 
+#  - Mammalian D-amino acid oxidase.
+#  - Mammalian acyl-coenzyme A oxidase (but not the fungal enzymes).
+#  - Mammalian and yeast (S. cerevisiae) carnitine o-acetyltransferase.
+#  - Mammalian trifunctional fatty acid beta oxidation pathway enzyme.
+#  - Mammalian, insect, plants, and Aspergillus uricase.
+#  - Mammalian sterol carrier protein-2 high molecular form (SCP-X).
+#  - Mammalian long chain alpha-hydroxy acid oxidase.
+#  - Mammalian soluble epoxide hydrolase (sEH).
+#  - Firefly luciferase.
+#  - Plants glycolate oxidase.
+#  - Plants glyoxisomal isocitrate lyase.
+#  - Plants and fungal glyoxisomal malate synthase.
+#  - Trypanosoma glycosomal glucose-6-phosphate isomerase.
+#  - Trypanosoma glycosomal glyceraldehyde 3-phosphate dehydrogenase.
+#  - Yeast (H. polymorpha and Pichia pastoris) alcohol oxidase (AOX).
+#  - Yeast (H. polymorpha) dihydroxy-acetone synthase (DHAS).
+#  - Yeast (S. cerevisiae) catalase A.
+#  - Yeast (S. cerevisiae) citrate synthase.
+#  - Yeast (S. cerevisiae) peroxisomal malate dehydrogenase.
+#  - Yeast (C. boidinii) peroxisomal protein PMP20.
+#  - Yeast (C. tropicalis) hydratase-dehydrogenase-epimerase  (HDE)  from  fatty
+#    acid beta oxidation pathway.
+#  - Yeast (C. tropicalis) isocitrate lyase.
+#  - Aspergillus niger monoamine oxidase N.
+#  - Candida albicans vacuolar aspartic protease PRA1.
+# 
+# -Consensus pattern: [STAGCN]-[RKH]-[LIVMAFY]>
+# -Last update: November 1997 / Pattern and text revised.
+# 
+# [ 1] De Hoop M.J., Ab G.
+#      Biochem. J. 286:657-669(1992).
+# [ 2] Gould S.J., Keller G.-A., Subramani S.
+#      "Identification of peroxisomal targeting signals located at the
+#      carboxy terminus of four peroxisomal proteins."
+#      J. Cell Biol. 107:897-905(1988).
+#      PubMed=2901422
+# [ 3] Gould S.J., Keller G.-A., Hosken N., Wilkinson J., Subramani S.
+#      "A conserved tripeptide sorts proteins to peroxisomes."
+#      J. Cell Biol. 108:1657-1664(1989).
+#      PubMed=2654139
+# [ 4] Gould S.J., Keller G.-A., Schneider M., Howell S.H., Garrard L.J.,
+#      Goodman J.M., Distel B., Tabak H., Subramani S.
+#      "Peroxisomal protein import is conserved between yeast, plants,
+#      insects and mammals."
+#      EMBO J. 9:85-90(1990).
+#      PubMed=2104803
+# 
+# ***************
+# 
+#
+#---------------------------------------
+
+### NM_004004_10 [1789 - 1682] (REVERSE SENSE) Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_10     from: 1   to: 36
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
+### NM_004004_11 [1758 - 1669] (REVERSE SENSE) Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_11     from: 1   to: 30
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
+### NM_004004_12 [1601 - 1503] (REVERSE SENSE) Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_12     from: 1   to: 33
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
+### NM_004004_13 [1309 - 1163] (REVERSE SENSE) Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_13     from: 1   to: 49
+# HitCount: 1
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+Length = 4
+Start = position 13 of sequence
+End = position 16 of sequence
+
+Motif = AMIDATION
+
+FNVGKVGKKNPRRT
+     |  |
+    13  16
+
+
+#---------------------------------------
+#
+# Motif: AMIDATION
+# Count: 1
+# 
+# ******************
+# * Amidation site *
+# ******************
+# 
+# The precursor of  hormones  and other active  peptides  which are C-terminally
+# amidated is always directly followed [1,2] by a glycine residue which provides
+# the amide group, and  most often by at  least two  consecutive  basic residues
+# (Arg or Lys) which generally function as an active peptide  precursor cleavage
+# site.  Although all amino acids can be amidated,  neutral hydrophobic residues
+# such as Val or Phe are good substrates, while  charged residues such as Asp or
+# Arg  are much less reactive.  C-terminal  amidation has not  yet been shown to
+# occur in unicellular organisms or in plants.
+# 
+# -Consensus pattern: x-G-[RK]-[RK]
+#                     [x is the amidation site]
+# -Last update: June 1988 / First entry.
+# 
+# [ 1] Kreil G.
+#      "Occurrence, detection, and biosynthesis of carboxy-terminal amides."
+#      Methods Enzymol. 106:218-223(1984).
+#      PubMed=6548541
+# [ 2] Bradbury A.F., Smyth D.G.
+#      "Biosynthesis of the C-terminal amide in peptide hormones."
+#      Biosci. Rep. 7:907-916(1987).
+#      PubMed=3331120
+# 
+# ***************
+# 
+#
+#---------------------------------------
+
+### NM_004004_14 [786 - 643] (REVERSE SENSE) Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_14     from: 1   to: 48
+# HitCount: 1
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+Length = 8
+Start = position 39 of sequence
+End = position 46 of sequence
+
+Motif = TYR_PHOSPHO_SITE_1
+
+LHFTSRCMEKPSYMT
+     |      |
+    39      46
+
+
+#---------------------------------------
+#
+# Motif: TYR_PHOSPHO_SITE_1
+# Count: 1
+# 
+# *****************************************
+# * Tyrosine kinase phosphorylation sites *
+# *****************************************
+# 
+# Substrates of tyrosine protein kinases are generally characterized by a lysine
+# or an arginine seven residues  to  the N-terminal side  of  the phosphorylated
+# tyrosine.  An acidic residue (Asp  or Glu) is often  found at either  three or
+# four residues to  the N-terminal side  of  the tyrosine  [1,2,3].  There are a
+# number of exceptions to  this rule such as the  tyrosine phosphorylation sites
+# of enolase and lipocortin II.
+# 
+# We developed  two  signature  patterns for the tyrosine kinase phosphorylation
+# sites. The  first  pattern  is  directed  against  the  sites where the acidic
+# residue (Asp  or Glu) is found at three residues to the N-terminal side of the
+# tyrosine, and the second one against the site where it is at four.
+# 
+# -Consensus pattern: [RK]-x(2)-[DE]-x(3)-Y
+#                     [Y is the phosphorylation site]
+# 
+# -Consensus pattern: [RK]-x(3)-[DE]-x(2)-Y
+#                     [Y is the phosphorylation site]
+# 
+# -Last update: March 2019 / Text and pattern revised; pattern added.
+# 
+# [ 1] Patschinsky T., Hunter T., Esch F.S., Cooper J.A., Sefton B.M.
+#      "Analysis of the sequence of amino acids surrounding sites of tyrosine
+#      phosphorylation."
+#      Proc. Natl. Acad. Sci. U.S.A. 79:973-977(1982).
+#      PubMed=6280176
+# [ 2] Hunter T.
+#      "Synthetic peptide substrates for a tyrosine protein kinase."
+#      J. Biol. Chem. 257:4843-4848(1982).
+#      PubMed=6279650
+# [ 3] Cooper J.A., Esch F.S., Taylor S.S., Hunter T.
+#      "Phosphorylation sites in enolase and lactate dehydrogenase utilized
+#      by tyrosine protein kinases in vivo and in vitro."
+#      J. Biol. Chem. 259:7835-7841(1984).
+#      PubMed=6330085
+# 
+# ***************
+# 
+#
+#---------------------------------------
+
+### NM_004004_15 [561 - 469] (REVERSE SENSE) Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_15     from: 1   to: 31
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
+### NM_004004_16 [276 - 79] (REVERSE SENSE) Homo sapiens gap junction protein beta 2 (GJB2), transcript variant 1, mRNA.
+########################################
+# Program: patmatmotifs
+# Rundate: Sun 29 Nov 2026 13:02:29
+# Commandline: patmatmotifs
+#    -sequence GJB2.tmp_seq.fas
+#    -outfile GJB2.tmp_rep.txt
+#    -full
+#    -auto
+# Report_format: dbmotif
+# Report_file: GJB2.tmp_rep.txt
+########################################
+
+#=======================================
+#
+# Sequence: NM_004004_16     from: 1   to: 66
+# HitCount: 0
+#
+# Full: Yes
+# Prune: Yes
+# Data_file: /tmp/claude-1000/-home-isabella-Downloads-TP-Bioinformatica/5fa50738-e665-4ac0-bc2f-a33e26ee1302/scratchpad/run5/prosite_data/PROSITE/prosite.lines
+#
+#=======================================
+
+
+#---------------------------------------
+#---------------------------------------
+
