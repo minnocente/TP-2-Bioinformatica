@@ -1,5 +1,5 @@
 # TP-2-Bioinformatica
-Segunda entrega del TP cuatrimestral
+TP cuatrimestral
 
 Alumnos:
 - Ascorti, Federico (fascorti@frba.utn.edu.ar)
